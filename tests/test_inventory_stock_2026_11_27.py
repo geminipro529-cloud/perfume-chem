@@ -33,7 +33,9 @@ def test_blackcurrant_absolute_10pct_is_used_up_and_keeps_its_old_stock():
     assert record["source_quote"] == QUOTE
     assert record["used_up_stock"]["fraction"] == 0.1 and record["used_up_stock"]["carrier"] == "dpg"
     assert record["supersedes_parent_stocks"] == [{"source_row": 49, "fraction": 0.1}]
-    assert _owned("Blackcurrant Absolute 10%") == []
+    # Restocked 2 Dec 2026: STK-250 now owns the 10% and carries the row 49 requirement line.
+    assert record["requirement_overrides"] == []
+    assert [s.stock_id for s in _owned("Blackcurrant Absolute 10%")] != []
     assert _owned("Cassis Base 345B")
 
 
