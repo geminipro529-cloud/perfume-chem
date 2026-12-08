@@ -291,6 +291,9 @@ def test_v26_is_current_and_pinned_to_v25_and_live_inventory() -> None:
         "in stock now. Grapefruit FCF silician and hexysalicylate is waiting for shipping.",
         # 2026-11-27 10:19 UTC: his only AAG is the 10% in DPG (STK-084); the neat bottle STK-157 is gone.
         "Also, only have AAG in 10% DPG",
+        # 2026-12-02 15:01 UTC: a new Blackcurrant Absolute 10% in DPG bottle (STK-250) arrived;
+        # Hexyl Salicylate and Iso E Super were already owned neat.
+        "Hexyl salicylate is back in stock with iso e super and blackcurrant absolute 10%",
     ]
     superseded = [
         "INV-USER-20260830-010",
@@ -379,7 +382,7 @@ def test_v26_is_current_and_pinned_to_v25_and_live_inventory() -> None:
         NEAT_NEROLI_NOT_OWNED,
         *ADDED_20261015,
         *ADDED_20261015_PM,
-        *(f"INV-USER-20261014-STK-{n:03d}" for n in range(35, 250)),
+        *(f"INV-USER-20261014-STK-{n:03d}" for n in range(35, 251)),
     ]
     retired = {r["record_id"] for r in overlay["retired_records"]}
     assert set(superseded) <= retired
