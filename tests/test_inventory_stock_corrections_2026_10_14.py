@@ -294,6 +294,8 @@ def test_v26_is_current_and_pinned_to_v25_and_live_inventory() -> None:
         # 2026-12-02 15:01 UTC: a new Blackcurrant Absolute 10% in DPG bottle (STK-250) arrived;
         # Hexyl Salicylate and Iso E Super were already owned neat.
         "Hexyl salicylate is back in stock with iso e super and blackcurrant absolute 10%",
+        # 2026-12-08 17:10 UTC: neat Exaltolide is used up (STK-251); a new bottle is on its way.
+        "Exaltolide is currently out of stock, but exaltolide and ambrettolide will be in stock in 2 days.",
     ]
     superseded = [
         "INV-USER-20260830-010",
@@ -374,6 +376,8 @@ def test_v26_is_current_and_pinned_to_v25_and_live_inventory() -> None:
         "INV-USER-20261008-AMBNEAT-001",
         # 2026-10-30: the 7 Sep Evernyl Crystals record; he has no crystals (STK-234).
         "INV-USER-20260907-005",
+        # 2026-12-08: the 13 Oct neat Exaltolide record; he has used it up (STK-251).
+        "INV-USER-20261013-NEW-003",
     ]
     assert head["superseded_record_ids"] == superseded
     overlay = inventory.load_current_user_inventory_overlay(require_live_inventory_binding=True)
@@ -382,7 +386,7 @@ def test_v26_is_current_and_pinned_to_v25_and_live_inventory() -> None:
         NEAT_NEROLI_NOT_OWNED,
         *ADDED_20261015,
         *ADDED_20261015_PM,
-        *(f"INV-USER-20261014-STK-{n:03d}" for n in range(35, 251)),
+        *(f"INV-USER-20261014-STK-{n:03d}" for n in range(35, 252)),
     ]
     retired = {r["record_id"] for r in overlay["retired_records"]}
     assert set(superseded) <= retired

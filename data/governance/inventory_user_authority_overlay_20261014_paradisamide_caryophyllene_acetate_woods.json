@@ -647,6 +647,11 @@
         "message_timestamp_utc": "2026-12-02T15:01:52Z",
         "text": "Hexyl salicylate is back in stock with iso e super and blackcurrant absolute 10%",
         "context": "Kenny's own words in another thread of the project (third CHIMIE perfume), relayed to the Stock data thread. STK-250 records the new Blackcurrant Absolute 10% in DPG bottle (PerfumersWorld order 261127-01522986a); Hexyl Salicylate and Iso E Super were already owned neat, so their state is unchanged."
+      },
+      {
+        "message_timestamp_utc": "2026-12-08T17:10:54Z",
+        "text": "Exaltolide is currently out of stock, but exaltolide and ambrettolide will be in stock in 2 days.",
+        "context": "Kenny's own words in another thread of the project (Valentino Born in Roma candidate), relayed to the Stock data thread. STK-251 retires the neat Exaltolide bottle (INV-USER-20261013-NEW-003); the 10% in DPG stock is unchanged. The incoming Exaltolide and Ambrettolide are not recorded until they arrive."
       }
     ],
     "defaults_applied": "New dilutions are in DPG unless Kenny says otherwise; a strength with no recorded basis is w/w. Paradisamide (14 Oct) uses that default. On 15 Oct 19:27 UTC Kenny chose 'Load the rule' on the card 'Load your \"w/w in DPG\" rule for the 72 dilutions with nothing recorded?' (thread 'Update logs. Chimie Femme'), so the INV-USER-20261014-STK-0NN records that cite USER_WW_DPG_RULE_20261015 are w/w, in DPG or in the solvent his inventory line names. Every other record states where its strength and carrier came from."
@@ -820,7 +825,8 @@
     "INV-USER-20260915-STOCK-007",
     "INV-USER-20260907-013",
     "INV-USER-20261008-AMBNEAT-001",
-    "INV-USER-20260907-005"
+    "INV-USER-20260907-005",
+    "INV-USER-20261013-NEW-003"
   ],
   "records": [
     {
@@ -12724,6 +12730,32 @@
         "shipped_email_seen": true
       },
       "note": "PerfumersWorld order 261127-01522986a, THB 209.30, placed 27 Nov 2026 14:02 ICT (angels@perfumersworld.com, 07:02 UTC); PerfumersWorld's 30 Nov 2026 02:59 UTC mail says it shipped by Thai EMS, EQ291308050TH (same parcel as the Iso E Super order 261127-035259ba2). Kenny, 2 Dec 2026 15:01:52 UTC (another project thread, relayed to the Stock data thread): 'Hexyl salicylate is back in stock with iso e super and blackcurrant absolute 10%'. Listed as 'Blackcurrant Absolute 10% in DPG' (5FB20096), 2 g; the supplier names the 10% and DPG, and the basis is w/w under his 15 Oct 2026 rule. The restock after 'I have ran out of blackcurrant absolute' (27 Nov 2026, STK-040): this later record makes him own it again and replaces V5 row 49. No lot is recorded. Cassis Base 345B is a separate stock and is unchanged. The same parcel's Hexyl Salicylate (3OG00230, 10 g) and Iso E Super (3WY00244, 10 g) need no record: both were already owned neat (V5 row 133; STK record on V5 row 140) and the engine never marked them used up. inventory.txt is not edited."
+    },
+    {
+      "record_id": "INV-USER-20261014-STK-251",
+      "canonical_name": "Exaltolide",
+      "aliases": [
+        "Exaltolide neat",
+        "Pentadecanolide",
+        "Cyclopentadecanolide"
+      ],
+      "state": "NOT_OWNED",
+      "category": "musk",
+      "stock": null,
+      "supersedes_parent_stocks": [],
+      "requirement_overrides": [],
+      "effective_date": "2026-12-08",
+      "source_kind": "DIRECT_USER_CURRENT_STOCK_REMOVAL",
+      "source_quote": "Exaltolide is currently out of stock, but exaltolide and ambrettolide will be in stock in 2 days.",
+      "source_message_timestamp_utc": "2026-12-08T17:10:54Z",
+      "authority_limits": {
+        "availability_confirmed": false,
+        "formula_rebase_authorized": false,
+        "compounding_authorized": false,
+        "safety_asserted": false,
+        "release_authorized": false
+      },
+      "note": "Kenny, 8 Dec 2026 17:10:54 UTC (another project thread, relayed to the Stock data thread): 'Exaltolide is currently out of stock, but exaltolide and ambrettolide will be in stock in 2 days.' The neat bottle recorded on 13 Oct (INV-USER-20261013-NEW-003) is retired; no neat Exaltolide stock remains. The Exaltolide 10% in DPG stock (STK-051, V5 rows 106-107) is a separate bottle and is unchanged. Incoming, not owned until he confirms arrival: Exaltolide 5 g from MySkinRecipes order #2206838 (placed 8 Dec 2026 21:02 ICT, dispatch 9 Dec), and a new Ambrettolide (form, strength and supplier not yet known; STK-233 still records none owned). Historical formulas are unchanged. inventory.txt is not edited."
     }
   ]
 }

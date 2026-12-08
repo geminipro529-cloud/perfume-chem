@@ -17,6 +17,9 @@ RECORDS = {
     "INV-USER-20261013-NEW-002": "Ginger Lily Oil",
     "INV-USER-20261013-NEW-003": "Exaltolide",
 }
+# 2026-12-08: the neat Exaltolide bottle is used up (STK-251 retires NEW-003), so only
+# Pomelo and Ginger Lily are still current neat stocks from this overlay.
+CURRENT_RECORDS = {k: v for k, v in RECORDS.items() if k != "INV-USER-20261013-NEW-003"}
 V5_EXALTOLIDE_10_STOCK_IDS = {
     "inventory:v5:b061617eb60192cbeb5d",
     "inventory:v5:c17c932da02ecafc0c44",
@@ -76,7 +79,7 @@ def test_v25_is_pinned_to_v24_and_live_inventory() -> None:
     assert overlay["policy"]["safety_or_release_asserted"] is False
 
 
-@pytest.mark.parametrize("record_id,name", list(RECORDS.items()))
+@pytest.mark.parametrize("record_id,name", list(CURRENT_RECORDS.items()))
 def test_each_new_bottle_is_one_neat_execution_ready_stock(record_id: str, name: str) -> None:
     neat = [stock for stock in _stocks(name) if stock.dilution == 1.0]
     assert len(neat) == 1
@@ -88,6 +91,12 @@ def test_each_new_bottle_is_one_neat_execution_ready_stock(record_id: str, name:
     assert stock.execution_hold_reason == ""
     assert stock.authority == inventory.NEW_STOCK_20261013_USER_INVENTORY_AUTHORITY
     assert stock.source_ref == f"data/governance/{OVERLAY_NAME}#{record_id}"
+
+
+def test_neat_exaltolide_is_retired_by_the_8_dec_record() -> None:
+    assert [stock for stock in _stocks("Exaltolide") if stock.dilution == 1.0] == []
+    overlay = inventory.load_current_user_inventory_overlay()
+    assert "INV-USER-20261013-NEW-003" in overlay["superseded_record_ids"]
 
 
 def test_ginger_lily_strength_is_recorded_as_supplied_not_as_stated() -> None:
@@ -107,7 +116,7 @@ def test_existing_exaltolide_10pct_stocks_are_unchanged() -> None:
     assert (ten.fraction_basis, ten.carrier) == ("mass_fraction", "dpg")
 
 
-@pytest.mark.parametrize("name", list(RECORDS.values()))
+@pytest.mark.parametrize("name", list(CURRENT_RECORDS.values()))
 def test_preflight_passes_each_new_bottle_neat(name: str) -> None:
     (stock,) = [s for s in _stocks(name) if s.dilution == 1.0]
     check = _check(name)

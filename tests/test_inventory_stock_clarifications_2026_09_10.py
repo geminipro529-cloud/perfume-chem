@@ -64,7 +64,7 @@ def test_current_overlay_is_pinned_to_live_inventory_and_receipts() -> None:
     # Ambrettolide used up; 2026-10-30: STK-234 no Evernyl Crystals; STK-235..237 his three ylangs;
     # 2026-10-31: STK-238 BHT 5% w/v in ethanol, STK-239..246 the engine audit's unrecorded bottles; 2026-11-02: STK-247 his neat Heliotropal is a liquid.
     # 2026-11-27: STK-248 his new Grapefruit FCF bottle, STK-249 Muscone.
-    assert len(payload["delta_records"]) == 250
+    assert len(payload["delta_records"]) == 251
     assert payload["predecessor"]["normalized_text_sha256"] == (
         inventory.NEW_STOCK_20261013_USER_INVENTORY_OVERLAY_SHA256
     )

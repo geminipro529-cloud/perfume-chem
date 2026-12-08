@@ -292,6 +292,5 @@ def test_physical_stock_identity_and_mixture_firewall():
     # 2026-10-08 overlay retires the duplicate Tobacco row: one stock remains.
     assert by_name["Tobacco Absolute"]["dilution_pct"] == 0.1
     assert by_name["Tobacco Absolute"]["quantitative_stock_ready"] is True
-    for name in ("Exaltolide",):
-        assert by_name[name]["dilution_pct"] is None
-        assert by_name[name]["quantitative_stock_ready"] is False
+    # 2026-12-08: neat Exaltolide is used up (STK-251), so the 10% in DPG is its only stock.
+    assert by_name["Exaltolide"]["dilution_pct"] == 0.1
