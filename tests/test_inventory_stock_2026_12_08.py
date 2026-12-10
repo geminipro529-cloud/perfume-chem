@@ -28,7 +28,8 @@ def test_neat_exaltolide_is_used_up():
     assert record["source_quote"] == QUOTE
     assert "INV-USER-20261013-NEW-003" in overlay["superseded_record_ids"]
     assert all(r["record_id"] != "INV-USER-20261013-NEW-003" for r in overlay["records"])
-    assert _owned("Exaltolide") == []
+    # The new bottle of 10 Dec (STK-252) is the only neat Exaltolide stock now.
+    assert [s.source_ref.rsplit("#", 1)[-1] for s in _owned("Exaltolide")] == ["INV-USER-20261014-STK-252"]
 
 
 def test_exaltolide_10pct_dpg_stays_owned():

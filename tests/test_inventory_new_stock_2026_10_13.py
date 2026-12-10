@@ -94,9 +94,11 @@ def test_each_new_bottle_is_one_neat_execution_ready_stock(record_id: str, name:
 
 
 def test_neat_exaltolide_is_retired_by_the_8_dec_record() -> None:
-    assert [stock for stock in _stocks("Exaltolide") if stock.dilution == 1.0] == []
     overlay = inventory.load_current_user_inventory_overlay()
     assert "INV-USER-20261013-NEW-003" in overlay["superseded_record_ids"]
+    # 2026-12-10: the only neat Exaltolide now is the new MySkinRecipes bottle (STK-252).
+    (neat,) = [stock for stock in _stocks("Exaltolide") if stock.dilution == 1.0]
+    assert neat.source_ref.endswith("#INV-USER-20261014-STK-252")
 
 
 def test_ginger_lily_strength_is_recorded_as_supplied_not_as_stated() -> None:

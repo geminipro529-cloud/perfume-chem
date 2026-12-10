@@ -652,6 +652,16 @@
         "message_timestamp_utc": "2026-12-08T17:10:54Z",
         "text": "Exaltolide is currently out of stock, but exaltolide and ambrettolide will be in stock in 2 days.",
         "context": "Kenny's own words in another thread of the project (Valentino Born in Roma candidate), relayed to the Stock data thread. STK-251 retires the neat Exaltolide bottle (INV-USER-20261013-NEW-003); the 10% in DPG stock is unchanged. The incoming Exaltolide and Ambrettolide are not recorded until they arrive."
+      },
+      {
+        "message_timestamp_utc": "2026-12-10T12:57:02Z",
+        "text": "Exaltolide, carbinol muguet, and majantol is in",
+        "context": "Kenny's own words in another thread of the project, relayed to the Stock data thread. MySkinRecipes order #2206838 arrived: STK-252 records the new neat Exaltolide bottle and STK-253 the new Majantol (Lily Propanol). Carbinol Muguet is the same product and lot (70E1FQ) as the owned STK-180 bottle, so it needs no new record."
+      },
+      {
+        "message_timestamp_utc": "2026-12-10T12:57:54Z",
+        "text": "There is no plan to buy l-carvone, Hedione HC is already in, there is only Calone 1%",
+        "context": "Kenny's own words in another thread of the project, relayed to the Stock data thread. No record changes: l-Carvone is not owned and not planned, Hedione HC is already owned neat, and Calone is owned only as Calone 1% in DPG (V5 row 53)."
       }
     ],
     "defaults_applied": "New dilutions are in DPG unless Kenny says otherwise; a strength with no recorded basis is w/w. Paradisamide (14 Oct) uses that default. On 15 Oct 19:27 UTC Kenny chose 'Load the rule' on the card 'Load your \"w/w in DPG\" rule for the 72 dilutions with nothing recorded?' (thread 'Update logs. Chimie Femme'), so the INV-USER-20261014-STK-0NN records that cite USER_WW_DPG_RULE_20261015 are w/w, in DPG or in the solvent his inventory line names. Every other record states where its strength and carrier came from."
@@ -12756,6 +12766,144 @@
         "release_authorized": false
       },
       "note": "Kenny, 8 Dec 2026 17:10:54 UTC (another project thread, relayed to the Stock data thread): 'Exaltolide is currently out of stock, but exaltolide and ambrettolide will be in stock in 2 days.' The neat bottle recorded on 13 Oct (INV-USER-20261013-NEW-003) is retired; no neat Exaltolide stock remains. The Exaltolide 10% in DPG stock (STK-051, V5 rows 106-107) is a separate bottle and is unchanged. Incoming, not owned until he confirms arrival: Exaltolide 5 g from MySkinRecipes order #2206838 (placed 8 Dec 2026 21:02 ICT, dispatch 9 Dec), and a new Ambrettolide (form, strength and supplier not yet known; STK-233 still records none owned). Historical formulas are unchanged. inventory.txt is not edited."
+    },
+    {
+      "record_id": "INV-USER-20261014-STK-252",
+      "canonical_name": "Exaltolide",
+      "aliases": [
+        "Exaltolide neat",
+        "Pentadecanolide",
+        "Cyclopentadecanolide"
+      ],
+      "state": "OWNED",
+      "category": "musk",
+      "stock": {
+        "physical_form": "liquid",
+        "fraction": 1.0,
+        "fraction_basis": "neat",
+        "carrier": "",
+        "fraction_authority": "SUPPLIER_LISTING_AS_SUPPLIED_USER_STOCK_INSTRUCTION",
+        "execution_basis": "USER_STOCK_20261210_MSR_2206838_EXALTOLIDE",
+        "execution_ready": true,
+        "execution_scope": "RAW_STOCK_VOLUME_TRANSFER_ONLY"
+      },
+      "supplier_product": {
+        "supplier": "MySkinRecipes",
+        "product_name": "Exaltolide",
+        "order": "2206838",
+        "pack": "5 g",
+        "lot": "XV24JW",
+        "cas_on_coa": "106-02-5",
+        "coa": {
+          "source": "MySkinRecipes COA emailed for order #2206838 ('COA/MSDS/Vegan/Halal : 2206838', 9 Dec 2026 11:23 UTC, k3nnyw@gmail.com), PDF read in full on 10 Dec 2026; values copied as printed.",
+          "test_date": "2026-07-22",
+          "expiry_date": "2028-07-22",
+          "results_as_printed": {
+            "appearance_spec": "White to light yellow solid (conforms)",
+            "content_spec": "92-100 (conforms)",
+            "acid_value_spec": "0-3 (conforms)"
+          },
+          "flags": [
+            "The COA gives specification ranges with 'conforms', no measured values.",
+            "The COA calls the material a solid; Kenny called his previous neat bottle a liquid on 13 Oct ('Neat exaltolide is liquid'). Pure pentadecanolide melts near 37 C, so the bottle may be solid in a cool room and liquid when warm. Recorded as liquid (his word for the last bottle) until he says how this one is."
+          ],
+          "flash_point_given": false,
+          "melting_point_given": false
+        }
+      },
+      "supersedes_parent_stocks": [],
+      "requirement_overrides": [],
+      "effective_date": "2026-12-10",
+      "source_kind": "DIRECT_USER_STOCK_ADDITION",
+      "source_quote": "Exaltolide, carbinol muguet, and majantol is in",
+      "source_message_timestamp_utc": "2026-12-10T12:57:02Z",
+      "authority_limits": {
+        "availability_confirmed": true,
+        "supplier_from_user_order": true,
+        "fraction_from_supplier_listing": true,
+        "lot_from_supplier_coa": true,
+        "purity_assay_asserted": false,
+        "user_lot_asserted": false,
+        "density_asserted": false,
+        "remaining_quantity_asserted": false,
+        "formula_rebase_authorized": false,
+        "compounding_authorized": false,
+        "safety_asserted": false,
+        "release_authorized": false,
+        "shipped_email_seen": true,
+        "physical_form_from_user_message_for_previous_bottle": true,
+        "physical_form_from_supplier_coa": false
+      },
+      "note": "MySkinRecipes order #2206838 placed 8 Dec 2026 21:02 ICT and paid; MySkinRecipes' 9 Dec 2026 11:22 UTC mail says it left the warehouse (Express Courier). It holds Exaltolide 5 g, Carbinol Muguet 5 g and Lily Propanol (Majantol) 5 g. Kenny, 10 Dec 2026 12:57:02 UTC (another project thread, relayed to the Stock data thread): 'Exaltolide, carbinol muguet, and majantol is in'. A new neat bottle of pentadecanolide (CAS 106-02-5), 5 g, lot XV24JW (COA: MFG/retest 22 Jul 2026, expiry 22 Jul 2028), replacing the bottle that ran out on 8 Dec (STK-251, which keeps that history). Neat as supplied. The COA's appearance line says 'White to light yellow solid'; physical form is recorded as liquid from Kenny's word for his previous neat bottle until he confirms this one. The Exaltolide 10% in DPG stock (STK-051) is unchanged. Ambrettolide from the same 8 Dec news has not been confirmed as arrived and is still not owned. inventory.txt is not edited."
+    },
+    {
+      "record_id": "INV-USER-20261014-STK-253",
+      "canonical_name": "Majantol",
+      "aliases": [
+        "Majantol neat",
+        "Lily Propanol",
+        "Lily Propanol, Majantol",
+        "2,2-Dimethyl-3-(3-tolyl)propan-1-ol"
+      ],
+      "state": "OWNED",
+      "category": "air_floral",
+      "stock": {
+        "physical_form": "liquid",
+        "fraction": 1.0,
+        "fraction_basis": "neat",
+        "carrier": "",
+        "fraction_authority": "SUPPLIER_LISTING_AS_SUPPLIED_USER_STOCK_INSTRUCTION",
+        "execution_basis": "USER_STOCK_20261210_MSR_2206838_MAJANTOL",
+        "execution_ready": true,
+        "execution_scope": "RAW_STOCK_VOLUME_TRANSFER_ONLY"
+      },
+      "supplier_product": {
+        "supplier": "MySkinRecipes",
+        "product_name": "Lily Propanol, Majantol",
+        "order": "2206838",
+        "pack": "5 g",
+        "lot": "81AYNQ",
+        "cas_on_coa": "103694-68-4",
+        "coa": {
+          "source": "MySkinRecipes COA emailed for order #2206838 ('COA/MSDS/Vegan/Halal : 2206838', 9 Dec 2026 11:23 UTC, k3nnyw@gmail.com), PDF read in full on 10 Dec 2026; values copied as printed.",
+          "test_date": "2025-12-13",
+          "expiry_date": "2027-12-13",
+          "results_as_printed": {
+            "appearance_spec": "colorless to light yellow liquid (conforms)",
+            "purity_gc_spec": "99-100 % (conforms)",
+            "odour": "Fresh and soft floral"
+          },
+          "flags": [
+            "The COA gives specification ranges with 'conforms', no measured values.",
+            "IFRA Standard IFRA_STD_032 limits total chlorine to 25 ppm in the raw material; the COA does not report chlorine."
+          ],
+          "flash_point_given": false,
+          "melting_point_given": false
+        }
+      },
+      "supersedes_parent_stocks": [],
+      "requirement_overrides": [],
+      "effective_date": "2026-12-10",
+      "source_kind": "DIRECT_USER_STOCK_ADDITION",
+      "source_quote": "Exaltolide, carbinol muguet, and majantol is in",
+      "source_message_timestamp_utc": "2026-12-10T12:57:02Z",
+      "authority_limits": {
+        "availability_confirmed": true,
+        "supplier_from_user_order": true,
+        "fraction_from_supplier_listing": true,
+        "lot_from_supplier_coa": true,
+        "purity_assay_asserted": false,
+        "user_lot_asserted": false,
+        "density_asserted": false,
+        "remaining_quantity_asserted": false,
+        "formula_rebase_authorized": false,
+        "compounding_authorized": false,
+        "safety_asserted": false,
+        "release_authorized": false,
+        "shipped_email_seen": true,
+        "physical_form_from_supplier_coa": true
+      },
+      "note": "MySkinRecipes order #2206838 placed 8 Dec 2026 21:02 ICT and paid; MySkinRecipes' 9 Dec 2026 11:22 UTC mail says it left the warehouse (Express Courier). It holds Exaltolide 5 g, Carbinol Muguet 5 g and Lily Propanol (Majantol) 5 g. Kenny, 10 Dec 2026 12:57:02 UTC (another project thread, relayed to the Stock data thread): 'Exaltolide, carbinol muguet, and majantol is in'. Listed as 'Lily Propanol, Majantol', 5 g; neat as supplied. Majantol is Symrise's 2,2-dimethyl-3-(3-methylphenyl)propan-1-ol, CAS 103694-68-4, a muguet alcohol, new to his inventory (no V5 row). COA lot 81AYNQ: MFG 13 Dec 2025, expiry 13 Dec 2027, 'colorless to light yellow liquid'. IFRA 51st Amendment: restricted, Category 4 1.7 % (IFRA_STD_032). Material data in data/materials/M.yaml. inventory.txt is not edited."
     }
   ]
 }

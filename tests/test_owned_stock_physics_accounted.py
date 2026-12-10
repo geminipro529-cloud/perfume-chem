@@ -42,6 +42,10 @@ HOLDS: dict[str, tuple[tuple[str, ...], str]] = {
     # Merged 2026-10-23 into the older entry, whose VP is a labelled TGSC estimate.
     "Aldehyde C16 EMPG": (("odt",), _NO_AIR_ODT_1023),
     "Para-Cresyl Phenyl Acetate": (("odt",), _NO_AIR_ODT_1023),
+    # New stock 2026-12-10 (STK-253): RIFM 2019 assessment, IFRA Standard, TGSC and a web search
+    # give odour descriptions only, no air detection threshold.
+    "Majantol": (("odt",), "no published human detection threshold in air found; searched the RIFM "
+                 "assessment (FCT 2019), IFRA_STD_032, TGSC rw1020401 and the web (2026-12-10)"),
     # (Peach Ketone and Pear Valerate left this list on 2026-10-28, group 7.)
     # (Methyl Laitone left this list on 2026-10-28 with the Givaudan SDS threshold; Ginger Lily
     # Oil the same day as H. spicatum rhizome oil, the closest identity.)

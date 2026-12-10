@@ -296,6 +296,10 @@ def test_v26_is_current_and_pinned_to_v25_and_live_inventory() -> None:
         "Hexyl salicylate is back in stock with iso e super and blackcurrant absolute 10%",
         # 2026-12-08 17:10 UTC: neat Exaltolide is used up (STK-251); a new bottle is on its way.
         "Exaltolide is currently out of stock, but exaltolide and ambrettolide will be in stock in 2 days.",
+        # 2026-12-10 12:57 UTC: new neat Exaltolide (STK-252) and Majantol (STK-253) arrived;
+        # Carbinol Muguet is the same lot as STK-180. No record change for the second message.
+        "Exaltolide, carbinol muguet, and majantol is in",
+        "There is no plan to buy l-carvone, Hedione HC is already in, there is only Calone 1%",
     ]
     superseded = [
         "INV-USER-20260830-010",
@@ -386,7 +390,7 @@ def test_v26_is_current_and_pinned_to_v25_and_live_inventory() -> None:
         NEAT_NEROLI_NOT_OWNED,
         *ADDED_20261015,
         *ADDED_20261015_PM,
-        *(f"INV-USER-20261014-STK-{n:03d}" for n in range(35, 252)),
+        *(f"INV-USER-20261014-STK-{n:03d}" for n in range(35, 254)),
     ]
     retired = {r["record_id"] for r in overlay["retired_records"]}
     assert set(superseded) <= retired

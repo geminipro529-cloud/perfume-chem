@@ -81,7 +81,7 @@ def test_dmbc_is_not_the_acetate_and_the_iris_extract_is_not_an_orris_alias(mate
 def test_already_owned_strengths_are_unchanged(materialized):
     by = {s.name: s for s in materialized.stocks}
     assert by["Cashmeran (neat)"].dilution == 1.0
-    assert "Exaltolide" not in by  # neat bottle used up 8 Dec 2026 (STK-251)
+    assert by["Exaltolide"].dilution == 1.0  # new neat bottle 10 Dec 2026 (STK-252)
     assert by["Exaltolide 10% in DPG"].dilution == pytest.approx(0.10)
     assert by["Hedione HC"].dilution == 1.0
 

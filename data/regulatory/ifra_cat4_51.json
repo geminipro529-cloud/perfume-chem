@@ -329,6 +329,23 @@
         "any other CAS number(s) used to identify this fragrance ingredient should be considered in scope as well."
       ]
     },
+    "IFRA_STD_032": {
+      "name": "2,2-Dimethyl-3-(3-tolyl)propan-1-ol",
+      "cas": [
+        "103694-68-4"
+      ],
+      "kind": "restriction_specification",
+      "amendment": "2020 (Amendment 49)",
+      "cat4_limit_pct": 1.7,
+      "cat4_quote": "Category 4 1.7 %",
+      "url": "https://d3t14p1xronwr0.cloudfront.net/docs/standards/IFRA_STD_032.pdf",
+      "notes": [
+        "The scope of this Standard includes, but is not limited to the CAS number(s) indicated above;",
+        "any other CAS number(s) used to identify this fragrance ingredient should be considered in scope as well.",
+        "FRAGRANCE INGREDIENT SPECIFICATION: 2,2-Dimethyl-3-(3-tolyl)propan-1-ol should only be used as a fragrance ingredient if traces of organochlorine compounds are restricted. Total Chlorine, which can be measured by Atomic Absorption Spectroscopy, must not exceed 25 ppm in the raw material.",
+        "CONTRIBUTIONS FROM OTHER SOURCES: NONE TO CONSIDER BEYOND TRACES"
+      ]
+    },
     "IFRA_STD_035": {
       "name": "Eugenol",
       "cas": [
@@ -5159,6 +5176,23 @@
         "10403-00-6"
       ],
       "verified_on": "2026-11-27"
+    },
+    "Majantol": {
+      "status": "restricted",
+      "standard": "IFRA_STD_032",
+      "aliases": [
+        "Lily Propanol",
+        "Lily Propanol, Majantol",
+        "Majantol neat",
+        "2,2-Dimethyl-3-(3-tolyl)propan-1-ol",
+        "2,2-Dimethyl-3-(3-methylphenyl)propanol"
+      ],
+      "note": "Majantol (Symrise) is the IFRA Standard's own commercial name for 2,2-dimethyl-3-(3-tolyl)propan-1-ol, CAS 103694-68-4 (Standard synonyms also: Linlan alcohol, Muguetol B). RESTRICTION / SPECIFICATION, Amendment 49 (2020), implementation 10 Feb 2021 (new) / 10 Feb 2022 (existing): Category 4 1.7 %; total chlorine at most 25 ppm in the raw material. The PDF's title metadata reads 'Acetyl Isovaleryl' but its content is this Standard. Kenny's bottle: MySkinRecipes 'Lily Propanol, Majantol' (order #2206838, lot 81AYNQ), new stock STK-253; its COA does not report chlorine.",
+      "source_url": "https://d3t14p1xronwr0.cloudfront.net/docs/standards/IFRA_STD_032.pdf",
+      "cas": [
+        "103694-68-4"
+      ],
+      "verified_on": "2026-12-10"
     }
   },
   "group_rules": [
