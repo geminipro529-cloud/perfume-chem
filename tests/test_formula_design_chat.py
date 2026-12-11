@@ -1112,5 +1112,6 @@ def test_formula_design_builds_each_requested_note_as_an_accord() -> None:
             assert support["note"] == lead["note"]
             # The lead keeps the named character; supports add nuance.  The
             # amber lead is weighed Ambrox crystals (mg, neat), so rows are
-            # compared by active amount: amount times stock fraction.
-            assert _active_amount(support) < _active_amount(lead)
+            # compared by active amount: amount times stock fraction.  The rule is "no
+            # more than its lead" (composition_planner rule 4), so a support may equal it.
+            assert _active_amount(support) <= _active_amount(lead)
