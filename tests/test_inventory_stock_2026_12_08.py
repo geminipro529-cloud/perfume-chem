@@ -37,5 +37,7 @@ def test_exaltolide_10pct_dpg_stays_owned():
     assert (stock.dilution, stock.carrier) == (0.1, "dpg")
 
 
-def test_ambrettolide_is_still_not_owned_until_it_arrives():
-    assert not [s for s in parse_current_inventory(unique=False) if "ambrettolide" in s.name.lower() and s.status == "owned"]
+def test_ambrettolide_is_owned_only_once_it_arrived():
+    # It arrived on 11 Dec 2026 (STK-254); before that no Ambrettolide was owned.
+    owned = [s for s in parse_current_inventory(unique=False) if "ambrettolide" in s.name.lower() and s.status == "owned"]
+    assert [s.source_ref.rsplit("#", 1)[-1] for s in owned] == ["INV-USER-20261014-STK-254"]

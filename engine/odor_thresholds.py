@@ -6230,6 +6230,51 @@ _refresh_normalized_odt_index()
 SOURCED_ODT_BATCH_2026_11_27 = True
 
 
+# Stock thread (11 Dec 2026): new stock STK-255 (Globanone 50% in DPG), STK-260 (Allyl Caproate) and
+# STK-261 (Caramel Furanone 0.03% in DPG, i.e. sotolon). Sources opened by the stock thread's research agents.
+_SOURCED_ODT_2026_12_11 = {
+    "sotolon": (0.00382, "PEER_SINGLE", [
+        "Blank I., Schieberle P. (1993) Flavour Fragr. J. 8:191-195, Table 3 'Threshold (ng/l; air)': "
+        "'Sotolon 0.01-0.02' (GC-O in air), http://www.imreblank.ch/FFJ_1993_8_195.pdf; Blank I. et al. (1997) "
+        "ACS Symp. Ser. 660: '0.02 ng/l air', http://www.imreblank.ch/ACS_1997_660_12.pdf. "
+        "0.02 ng/L x 24.45 / 128.12 = 0.00382 ppb.",
+        "Also Wang et al. (2024) J. Agric. Food Chem. 72:5403: air 0.0514 ug/m3 (R), 0.0048 ug/m3 (S), "
+        "method not stated. Water thresholds (Czerny 2008: 0.49 ug/L) are not air and are not used.",
+    ]),
+    "allyl caproate": (24.8, "UNVERIFIED", [
+        "Symrise Allyl Caproate data sheet, 'Threshold in Air' '0.1585 ug/l' (producer value, method not stated), "
+        "https://www.symrise.com/fileadmin/symrise/Marketing/Scent_and_care/Aroma_molecules/Ingredient_finder/"
+        "SYM_PC_Datenblaetter/SYM_PC-Allyl_Caproate.pdf; 158.5 ng/L x 24.45 / 156.22 = 24.8 ppb. "
+        "No peer-reviewed air threshold found.",
+    ]),
+    "globanone": (103.4, "UNVERIFIED", [
+        "Symrise Globanone data sheet, 'Threshold in Air' '1.0000 ug/l' (producer value, method not stated), "
+        "https://www.symrise.com/fileadmin/symrise/Marketing/Scent_and_care/Aroma_molecules/Ingredient_finder/"
+        "SYM_PC_Datenblaetter/SYM_PC-Globanone.pdf; 1000 ng/L x 24.45 / 236.4 = 103.4 ppb.",
+        "Nearest analogue, not used: Mathys M., Kraft P. (2014) 7-enone isomers (Aurelione) '2.0 ng/l air and "
+        "2.3 ng/l air', https://pubmed.ncbi.nlm.nih.gov/25329786, about 500x lower than the Symrise figure.",
+    ]),
+}
+_refresh_normalized_odt_index()
+for _name, (_odt_air, _vfy, _sources) in _SOURCED_ODT_2026_12_11.items():
+    _key = lookup_odt_raw_name(_name) or _name
+    _entry = dict(ODT_DATA.get(_key) or {"odt_eth": None})
+    _entry["odt_air"] = _odt_air
+    for _field in ("vfy", "sources", "note"):
+        _entry.pop(_field, None)
+    ODT_DATA[_key] = _entry
+    _meta = {
+        "vfy": _vfy,
+        "sources": list(_sources),
+        "note": "Sourced threshold 2026-12-11 (stock thread, new stock of 11 Dec).",
+    }
+    if ODT_VERIFICATION.get(_key):
+        _meta["superseded"] = dict(ODT_VERIFICATION[_key])
+    ODT_VERIFICATION[_key] = _meta
+_refresh_normalized_odt_index()
+SOURCED_ODT_BATCH_2026_12_11 = True
+
+
 # (auditor CRITICAL C1: without this, batch ODT_DATA entries are unreachable via runtime lookup)
 MATERIAL_INTAKE_REMEDIATION_2026_08_07 = True
 _refresh_normalized_odt_index()

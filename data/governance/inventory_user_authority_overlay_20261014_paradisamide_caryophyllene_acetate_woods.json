@@ -662,6 +662,11 @@
         "message_timestamp_utc": "2026-12-10T12:57:54Z",
         "text": "There is no plan to buy l-carvone, Hedione HC is already in, there is only Calone 1%",
         "context": "Kenny's own words in another thread of the project, relayed to the Stock data thread. No record changes: l-Carvone is not owned and not planned, Hedione HC is already owned neat, and Calone is owned only as Calone 1% in DPG (V5 row 53)."
+      },
+      {
+        "message_timestamp_utc": "2026-12-11T18:36:15Z",
+        "text": "Add globanone 50% in DPG, ambrettolide, helvetolide, clearwood, vanillin powder, ambrofix powder, allyl amyl glycolate neat, allyl caproate, orange flower absolute 10% in DPG, caramel furanone 0.03%, and ethyl maltol powder to the inventory",
+        "context": "Kenny's own words in the project chat, relayed to the Stock data thread. New records STK-254..261: Ambrettolide (neat), Globanone 50% in DPG (V5 row 122), Ambrofix Crystals, Vanillin crystals, Ethyl Maltol crystals, neat Allyl Amyl Glycolate, Allyl Caproate and Caramel Furanone 0.03% (PerfumersWorld orders 261208-084648d97 and 261208-0851172df). Helvetolide, Clearwood and Orange Flower Absolute 10% in DPG were already owned in those forms, so they need no new record."
       }
     ],
     "defaults_applied": "New dilutions are in DPG unless Kenny says otherwise; a strength with no recorded basis is w/w. Paradisamide (14 Oct) uses that default. On 15 Oct 19:27 UTC Kenny chose 'Load the rule' on the card 'Load your \"w/w in DPG\" rule for the 72 dilutions with nothing recorded?' (thread 'Update logs. Chimie Femme'), so the INV-USER-20261014-STK-0NN records that cite USER_WW_DPG_RULE_20261015 are w/w, in DPG or in the solvent his inventory line names. Every other record states where its strength and carrier came from."
@@ -12904,6 +12909,406 @@
         "physical_form_from_supplier_coa": true
       },
       "note": "MySkinRecipes order #2206838 placed 8 Dec 2026 21:02 ICT and paid; MySkinRecipes' 9 Dec 2026 11:22 UTC mail says it left the warehouse (Express Courier). It holds Exaltolide 5 g, Carbinol Muguet 5 g and Lily Propanol (Majantol) 5 g. Kenny, 10 Dec 2026 12:57:02 UTC (another project thread, relayed to the Stock data thread): 'Exaltolide, carbinol muguet, and majantol is in'. Listed as 'Lily Propanol, Majantol', 5 g; neat as supplied. Majantol is Symrise's 2,2-dimethyl-3-(3-methylphenyl)propan-1-ol, CAS 103694-68-4, a muguet alcohol, new to his inventory (no V5 row). COA lot 81AYNQ: MFG 13 Dec 2025, expiry 13 Dec 2027, 'colorless to light yellow liquid'. IFRA 51st Amendment: restricted, Category 4 1.7 % (IFRA_STD_032). Material data in data/materials/M.yaml. inventory.txt is not edited."
+    },
+    {
+      "record_id": "INV-USER-20261014-STK-254",
+      "canonical_name": "Ambrettolide",
+      "aliases": [
+        "Ambrettolide neat",
+        "Oxacycloheptadec-10-en-2-one"
+      ],
+      "state": "OWNED",
+      "category": "musk",
+      "stock": {
+        "physical_form": "liquid",
+        "fraction": 1.0,
+        "fraction_basis": "neat",
+        "carrier": "",
+        "fraction_authority": "USER_STATED_NAME_NO_STRENGTH_NEAT_AS_SUPPLIED",
+        "execution_basis": "USER_STOCK_20261211_AMBRETTOLIDE_NEAT",
+        "execution_ready": true,
+        "execution_scope": "RAW_STOCK_VOLUME_TRANSFER_ONLY"
+      },
+      "supersedes_parent_stocks": [],
+      "requirement_overrides": [],
+      "effective_date": "2026-12-11",
+      "source_kind": "DIRECT_USER_STOCK_ADDITION",
+      "source_quote": "Add globanone 50% in DPG, ambrettolide, helvetolide, clearwood, vanillin powder, ambrofix powder, allyl amyl glycolate neat, allyl caproate, orange flower absolute 10% in DPG, caramel furanone 0.03%, and ethyl maltol powder to the inventory",
+      "source_message_timestamp_utc": "2026-12-11T18:36:15Z",
+      "authority_limits": {
+        "availability_confirmed": true,
+        "purity_assay_asserted": false,
+        "user_lot_asserted": false,
+        "density_asserted": false,
+        "remaining_quantity_asserted": false,
+        "formula_rebase_authorized": false,
+        "compounding_authorized": false,
+        "safety_asserted": false,
+        "release_authorized": false,
+        "supplier_from_user_order": false,
+        "fraction_from_user_message": true,
+        "supplier_asserted": false
+      },
+      "note": "Kenny, 11 Dec 2026 18:36:15 UTC (project chat, relayed to the Stock data thread): 'Add globanone 50% in DPG, ambrettolide, helvetolide, clearwood, vanillin powder, ambrofix powder, allyl amyl glycolate neat, allyl caproate, orange flower absolute 10% in DPG, caramel furanone 0.03%, and ethyl maltol powder to the inventory'. A new Ambrettolide bottle (the 8 Dec news said it would arrive with the Exaltolide). He gave no strength, so it is recorded neat as supplied; Ambrettolide (CAS 28645-51-4) is a liquid at room temperature. No order mail was found in his k3nnyw Gmail, so the supplier is not recorded (the 8 Dec buy list suggested Simple Scents DIY 33467-32759, 5 mL; not confirmed). V5 rows 27-28 (Ambrettolide 10%) stay not owned through STK-233, which keeps the 29 Oct run-out. inventory.txt is not edited."
+    },
+    {
+      "record_id": "INV-USER-20261014-STK-255",
+      "canonical_name": "Globanone 50%",
+      "aliases": [
+        "Globanone 50% in DPG",
+        "Globanone (50% in DPG)"
+      ],
+      "state": "OWNED",
+      "category": "musk",
+      "stock": {
+        "physical_form": "solution",
+        "fraction": 0.5,
+        "fraction_basis": "mass_fraction",
+        "carrier": "dpg",
+        "fraction_authority": "USER_STATED_STRENGTH_AND_CARRIER_USER_WW_RULE_20261015",
+        "execution_basis": "USER_STOCK_20261211_GLOBANONE_50PCT_DPG_V5_ROW_122",
+        "execution_ready": true,
+        "execution_scope": "RAW_STOCK_VOLUME_TRANSFER_ONLY"
+      },
+      "supersedes_parent_stocks": [],
+      "requirement_overrides": [
+        {
+          "source_row": 122,
+          "disposition": "OWNED",
+          "status": "HAVE - 50% W/W IN DPG (USER-CONFIRMED 2026-12-11)",
+          "actual_stock_text": "Globanone 50% in DPG",
+          "can_prepare": ""
+        }
+      ],
+      "effective_date": "2026-12-11",
+      "source_kind": "DIRECT_USER_STOCK_ADDITION",
+      "source_quote": "Add globanone 50% in DPG, ambrettolide, helvetolide, clearwood, vanillin powder, ambrofix powder, allyl amyl glycolate neat, allyl caproate, orange flower absolute 10% in DPG, caramel furanone 0.03%, and ethyl maltol powder to the inventory",
+      "source_message_timestamp_utc": "2026-12-11T18:36:15Z",
+      "authority_limits": {
+        "availability_confirmed": true,
+        "purity_assay_asserted": false,
+        "user_lot_asserted": false,
+        "density_asserted": false,
+        "remaining_quantity_asserted": false,
+        "formula_rebase_authorized": false,
+        "compounding_authorized": false,
+        "safety_asserted": false,
+        "release_authorized": false,
+        "supplier_from_user_order": false,
+        "fraction_from_user_message": true,
+        "carrier_from_user_message": true,
+        "fraction_basis_from_user_ww_rule_20261015": true,
+        "supplier_asserted": false
+      },
+      "note": "Kenny, 11 Dec 2026 18:36:15 UTC (project chat, relayed to the Stock data thread): 'Add globanone 50% in DPG, ambrettolide, helvetolide, clearwood, vanillin powder, ambrofix powder, allyl amyl glycolate neat, allyl caproate, orange flower absolute 10% in DPG, caramel furanone 0.03%, and ethyl maltol powder to the inventory'. Globanone (Symrise, cyclohexadec-8-en-1-one, CAS 3100-36-5) 50% in DPG, w/w by his 15 Oct rule. This fills V5 row 122 ('Globanone 50%'), a requirement row with no stock until now. No order mail was found in his k3nnyw Gmail, so the supplier is not recorded (the 8 Dec buy list suggested Simple Scents DIY 34934-34405, 15 mL of 50% in DPG; not confirmed). inventory.txt is not edited."
+    },
+    {
+      "record_id": "INV-USER-20261014-STK-256",
+      "canonical_name": "Ambrofix Crystals",
+      "aliases": [
+        "Ambrofix powder",
+        "Ambrofix neat"
+      ],
+      "state": "OWNED",
+      "category": "woods_amber",
+      "stock": {
+        "physical_form": "crystals",
+        "fraction": 1.0,
+        "fraction_basis": "neat",
+        "carrier": "",
+        "fraction_authority": "SUPPLIER_LISTING_AS_SUPPLIED_USER_STOCK_INSTRUCTION",
+        "execution_basis": "USER_STOCK_20261211_PW_261208_0851172DF_AMBROFIX",
+        "execution_ready": true,
+        "execution_scope": "RAW_STOCK_VOLUME_TRANSFER_ONLY"
+      },
+      "supplier_product": {
+        "supplier": "PerfumersWorld",
+        "product_name": "Ambrofix",
+        "sku": "1UW16861",
+        "order": "261208-0851172df",
+        "pack": "5 g",
+        "tracking": "Thai EMS EQ291310844TH"
+      },
+      "supersedes_parent_stocks": [],
+      "requirement_overrides": [],
+      "effective_date": "2026-12-11",
+      "source_kind": "DIRECT_USER_STOCK_ADDITION",
+      "source_quote": "Add globanone 50% in DPG, ambrettolide, helvetolide, clearwood, vanillin powder, ambrofix powder, allyl amyl glycolate neat, allyl caproate, orange flower absolute 10% in DPG, caramel furanone 0.03%, and ethyl maltol powder to the inventory",
+      "source_message_timestamp_utc": "2026-12-11T18:36:15Z",
+      "authority_limits": {
+        "availability_confirmed": true,
+        "purity_assay_asserted": false,
+        "user_lot_asserted": false,
+        "density_asserted": false,
+        "remaining_quantity_asserted": false,
+        "formula_rebase_authorized": false,
+        "compounding_authorized": false,
+        "safety_asserted": false,
+        "release_authorized": false,
+        "supplier_from_user_order": true,
+        "fraction_from_supplier_listing": true,
+        "lot_from_supplier_coa": false,
+        "shipped_email_seen": true,
+        "physical_form_from_user_message": true
+      },
+      "note": "Kenny, 11 Dec 2026 18:36:15 UTC (project chat, relayed to the Stock data thread): 'Add globanone 50% in DPG, ambrettolide, helvetolide, clearwood, vanillin powder, ambrofix powder, allyl amyl glycolate neat, allyl caproate, orange flower absolute 10% in DPG, caramel furanone 0.03%, and ethyl maltol powder to the inventory'. PerfumersWorld order 261208-0851172df, THB 348.50, placed 8 Dec 2026 20:51 ICT (angels@perfumersworld.com, 13:51 UTC; payment confirmed), Ambrofix 1UW16861 5 g, shipped in the same Thai EMS parcel EQ291310844TH (PerfumersWorld mail 9 Dec 2026 08:39 UTC). A US$10.25 cart for the same item (261208-0849557fa, 13:50 UTC) was not the paid order. Kenny calls it a powder; recorded as crystals, neat as supplied (no dilution in the name). The bottle that ran out on 29 Oct (STK-232) keeps that history. The Ambrofix 30% and 40% V5 rows stay not owned. inventory.txt is not edited."
+    },
+    {
+      "record_id": "INV-USER-20261014-STK-257",
+      "canonical_name": "Vanillin",
+      "aliases": [
+        "Vanillin crystals",
+        "Vanillin powder",
+        "Vanillin neat"
+      ],
+      "state": "OWNED",
+      "category": "sweet_balsamic",
+      "stock": {
+        "physical_form": "crystals",
+        "fraction": 1.0,
+        "fraction_basis": "neat",
+        "carrier": "",
+        "fraction_authority": "SUPPLIER_LISTING_AS_SUPPLIED_USER_STOCK_INSTRUCTION",
+        "execution_basis": "USER_STOCK_20261211_PW_261208_084648D97_VANILLIN",
+        "execution_ready": true,
+        "execution_scope": "RAW_STOCK_VOLUME_TRANSFER_ONLY"
+      },
+      "supplier_product": {
+        "supplier": "PerfumersWorld",
+        "product_name": "Vanillin",
+        "sku": "1VW00456",
+        "order": "261208-084648d97",
+        "pack": "5 g",
+        "tracking": "Thai EMS EQ291310844TH"
+      },
+      "supersedes_parent_stocks": [],
+      "requirement_overrides": [],
+      "effective_date": "2026-12-11",
+      "source_kind": "DIRECT_USER_STOCK_ADDITION",
+      "source_quote": "Add globanone 50% in DPG, ambrettolide, helvetolide, clearwood, vanillin powder, ambrofix powder, allyl amyl glycolate neat, allyl caproate, orange flower absolute 10% in DPG, caramel furanone 0.03%, and ethyl maltol powder to the inventory",
+      "source_message_timestamp_utc": "2026-12-11T18:36:15Z",
+      "authority_limits": {
+        "availability_confirmed": true,
+        "purity_assay_asserted": false,
+        "user_lot_asserted": false,
+        "density_asserted": false,
+        "remaining_quantity_asserted": false,
+        "formula_rebase_authorized": false,
+        "compounding_authorized": false,
+        "safety_asserted": false,
+        "release_authorized": false,
+        "supplier_from_user_order": true,
+        "fraction_from_supplier_listing": true,
+        "lot_from_supplier_coa": false,
+        "shipped_email_seen": true,
+        "physical_form_from_user_message": true
+      },
+      "note": "Kenny, 11 Dec 2026 18:36:15 UTC (project chat, relayed to the Stock data thread): 'Add globanone 50% in DPG, ambrettolide, helvetolide, clearwood, vanillin powder, ambrofix powder, allyl amyl glycolate neat, allyl caproate, orange flower absolute 10% in DPG, caramel furanone 0.03%, and ethyl maltol powder to the inventory'. PerfumersWorld order 261208-084648d97, THB 797.30, placed 8 Dec 2026 20:47 ICT (angels@perfumersworld.com, 13:47 UTC; payment confirmed), shipped by Thai EMS EQ291310844TH (PerfumersWorld mail 9 Dec 2026 08:40 UTC). It holds Clearwood 5 g, Allyl Amyl Glycolate 3 g, Allyl Caproate 3 g, Caramel Furanone 0.03% 4 g, Vanillin 5 g, Ethyl Maltol 3 g and Orange Flower Absolute 10% in DPG 3 g. Listed as 'Vanillin' (1VW00456), 5 g; Kenny calls it a powder, recorded as crystals, neat as supplied. His Vanillin 10% in ethanol (INV-USER-20260908-AHSEE-008) is a separate bottle and unchanged. inventory.txt is not edited."
+    },
+    {
+      "record_id": "INV-USER-20261014-STK-258",
+      "canonical_name": "Ethyl Maltol",
+      "aliases": [
+        "Ethyl Maltol crystals",
+        "Ethyl Maltol powder",
+        "Ethyl Maltol neat"
+      ],
+      "state": "OWNED",
+      "category": "sweet / caramel",
+      "stock": {
+        "physical_form": "crystals",
+        "fraction": 1.0,
+        "fraction_basis": "neat",
+        "carrier": "",
+        "fraction_authority": "SUPPLIER_LISTING_AS_SUPPLIED_USER_STOCK_INSTRUCTION",
+        "execution_basis": "USER_STOCK_20261211_PW_261208_084648D97_ETHYL_MALTOL",
+        "execution_ready": true,
+        "execution_scope": "RAW_STOCK_VOLUME_TRANSFER_ONLY"
+      },
+      "supplier_product": {
+        "supplier": "PerfumersWorld",
+        "product_name": "Ethyl Maltol",
+        "sku": "1VF00175",
+        "order": "261208-084648d97",
+        "pack": "3 g",
+        "tracking": "Thai EMS EQ291310844TH"
+      },
+      "supersedes_parent_stocks": [],
+      "requirement_overrides": [],
+      "effective_date": "2026-12-11",
+      "source_kind": "DIRECT_USER_STOCK_ADDITION",
+      "source_quote": "Add globanone 50% in DPG, ambrettolide, helvetolide, clearwood, vanillin powder, ambrofix powder, allyl amyl glycolate neat, allyl caproate, orange flower absolute 10% in DPG, caramel furanone 0.03%, and ethyl maltol powder to the inventory",
+      "source_message_timestamp_utc": "2026-12-11T18:36:15Z",
+      "authority_limits": {
+        "availability_confirmed": true,
+        "purity_assay_asserted": false,
+        "user_lot_asserted": false,
+        "density_asserted": false,
+        "remaining_quantity_asserted": false,
+        "formula_rebase_authorized": false,
+        "compounding_authorized": false,
+        "safety_asserted": false,
+        "release_authorized": false,
+        "supplier_from_user_order": true,
+        "fraction_from_supplier_listing": true,
+        "lot_from_supplier_coa": false,
+        "shipped_email_seen": true,
+        "physical_form_from_user_message": true
+      },
+      "note": "Kenny, 11 Dec 2026 18:36:15 UTC (project chat, relayed to the Stock data thread): 'Add globanone 50% in DPG, ambrettolide, helvetolide, clearwood, vanillin powder, ambrofix powder, allyl amyl glycolate neat, allyl caproate, orange flower absolute 10% in DPG, caramel furanone 0.03%, and ethyl maltol powder to the inventory'. PerfumersWorld order 261208-084648d97, THB 797.30, placed 8 Dec 2026 20:47 ICT (angels@perfumersworld.com, 13:47 UTC; payment confirmed), shipped by Thai EMS EQ291310844TH (PerfumersWorld mail 9 Dec 2026 08:40 UTC). It holds Clearwood 5 g, Allyl Amyl Glycolate 3 g, Allyl Caproate 3 g, Caramel Furanone 0.03% 4 g, Vanillin 5 g, Ethyl Maltol 3 g and Orange Flower Absolute 10% in DPG 3 g. Listed as 'Ethyl Maltol' (1VF00175), 3 g; Kenny calls it a powder, recorded as crystals, neat as supplied. His Ethyl Maltol 10% in DPG (STK-047) and 1% in ethanol are separate bottles and unchanged. inventory.txt is not edited."
+    },
+    {
+      "record_id": "INV-USER-20261014-STK-259",
+      "canonical_name": "Allyl Amyl Glycolate",
+      "aliases": [
+        "Allyl Amyl Glycolate neat",
+        "AAG neat"
+      ],
+      "state": "OWNED",
+      "category": "green_fruit",
+      "stock": {
+        "physical_form": "liquid",
+        "fraction": 1.0,
+        "fraction_basis": "neat",
+        "carrier": "",
+        "fraction_authority": "SUPPLIER_LISTING_AS_SUPPLIED_USER_STOCK_INSTRUCTION",
+        "execution_basis": "USER_STOCK_20261211_PW_261208_084648D97_AAG",
+        "execution_ready": true,
+        "execution_scope": "RAW_STOCK_VOLUME_TRANSFER_ONLY"
+      },
+      "supplier_product": {
+        "supplier": "PerfumersWorld",
+        "product_name": "Allyl Amyl Glycolate",
+        "sku": "4FG00029",
+        "order": "261208-084648d97",
+        "pack": "3 g",
+        "tracking": "Thai EMS EQ291310844TH"
+      },
+      "supersedes_parent_stocks": [],
+      "requirement_overrides": [],
+      "effective_date": "2026-12-11",
+      "source_kind": "DIRECT_USER_STOCK_ADDITION",
+      "source_quote": "Add globanone 50% in DPG, ambrettolide, helvetolide, clearwood, vanillin powder, ambrofix powder, allyl amyl glycolate neat, allyl caproate, orange flower absolute 10% in DPG, caramel furanone 0.03%, and ethyl maltol powder to the inventory",
+      "source_message_timestamp_utc": "2026-12-11T18:36:15Z",
+      "authority_limits": {
+        "availability_confirmed": true,
+        "purity_assay_asserted": false,
+        "user_lot_asserted": false,
+        "density_asserted": false,
+        "remaining_quantity_asserted": false,
+        "formula_rebase_authorized": false,
+        "compounding_authorized": false,
+        "safety_asserted": false,
+        "release_authorized": false,
+        "supplier_from_user_order": true,
+        "fraction_from_supplier_listing": true,
+        "lot_from_supplier_coa": false,
+        "shipped_email_seen": true,
+        "fraction_from_user_message": true
+      },
+      "note": "Kenny, 11 Dec 2026 18:36:15 UTC (project chat, relayed to the Stock data thread): 'Add globanone 50% in DPG, ambrettolide, helvetolide, clearwood, vanillin powder, ambrofix powder, allyl amyl glycolate neat, allyl caproate, orange flower absolute 10% in DPG, caramel furanone 0.03%, and ethyl maltol powder to the inventory'. PerfumersWorld order 261208-084648d97, THB 797.30, placed 8 Dec 2026 20:47 ICT (angels@perfumersworld.com, 13:47 UTC; payment confirmed), shipped by Thai EMS EQ291310844TH (PerfumersWorld mail 9 Dec 2026 08:40 UTC). It holds Clearwood 5 g, Allyl Amyl Glycolate 3 g, Allyl Caproate 3 g, Caramel Furanone 0.03% 4 g, Vanillin 5 g, Ethyl Maltol 3 g and Orange Flower Absolute 10% in DPG 3 g. Listed as 'Allyl Amyl Glycolate' (4FG00029), 3 g, the same SKU as the 1 g bottle that ran out (STK-157, which keeps that history); Kenny says neat. A liquid. His Allyl Amyl Glycolate 10% in DPG (STK-084) stays owned and keeps the V5 row 7 labels 'Allyl Amyl Glycolate (AAG)' and 'AAG 10%'; the plain name now reaches this neat bottle. inventory.txt is not edited."
+    },
+    {
+      "record_id": "INV-USER-20261014-STK-260",
+      "canonical_name": "Allyl Caproate",
+      "aliases": [
+        "Allyl Hexanoate",
+        "Allyl Caproate neat"
+      ],
+      "state": "OWNED",
+      "category": "green_fruit",
+      "stock": {
+        "physical_form": "liquid",
+        "fraction": 1.0,
+        "fraction_basis": "neat",
+        "carrier": "",
+        "fraction_authority": "SUPPLIER_LISTING_AS_SUPPLIED_USER_STOCK_INSTRUCTION",
+        "execution_basis": "USER_STOCK_20261211_PW_261208_084648D97_ALLYL_CAPROATE",
+        "execution_ready": true,
+        "execution_scope": "RAW_STOCK_VOLUME_TRANSFER_ONLY"
+      },
+      "supplier_product": {
+        "supplier": "PerfumersWorld",
+        "product_name": "Allyl Caproate",
+        "sku": "4FC02995",
+        "order": "261208-084648d97",
+        "pack": "3 g",
+        "tracking": "Thai EMS EQ291310844TH"
+      },
+      "supersedes_parent_stocks": [],
+      "requirement_overrides": [],
+      "effective_date": "2026-12-11",
+      "source_kind": "DIRECT_USER_STOCK_ADDITION",
+      "source_quote": "Add globanone 50% in DPG, ambrettolide, helvetolide, clearwood, vanillin powder, ambrofix powder, allyl amyl glycolate neat, allyl caproate, orange flower absolute 10% in DPG, caramel furanone 0.03%, and ethyl maltol powder to the inventory",
+      "source_message_timestamp_utc": "2026-12-11T18:36:15Z",
+      "authority_limits": {
+        "availability_confirmed": true,
+        "purity_assay_asserted": false,
+        "user_lot_asserted": false,
+        "density_asserted": false,
+        "remaining_quantity_asserted": false,
+        "formula_rebase_authorized": false,
+        "compounding_authorized": false,
+        "safety_asserted": false,
+        "release_authorized": false,
+        "supplier_from_user_order": true,
+        "fraction_from_supplier_listing": true,
+        "lot_from_supplier_coa": false,
+        "shipped_email_seen": true
+      },
+      "note": "Kenny, 11 Dec 2026 18:36:15 UTC (project chat, relayed to the Stock data thread): 'Add globanone 50% in DPG, ambrettolide, helvetolide, clearwood, vanillin powder, ambrofix powder, allyl amyl glycolate neat, allyl caproate, orange flower absolute 10% in DPG, caramel furanone 0.03%, and ethyl maltol powder to the inventory'. PerfumersWorld order 261208-084648d97, THB 797.30, placed 8 Dec 2026 20:47 ICT (angels@perfumersworld.com, 13:47 UTC; payment confirmed), shipped by Thai EMS EQ291310844TH (PerfumersWorld mail 9 Dec 2026 08:40 UTC). It holds Clearwood 5 g, Allyl Amyl Glycolate 3 g, Allyl Caproate 3 g, Caramel Furanone 0.03% 4 g, Vanillin 5 g, Ethyl Maltol 3 g and Orange Flower Absolute 10% in DPG 3 g. Listed as 'Allyl Caproate' (4FC02995), 3 g; neat as supplied (no dilution in the name). Allyl hexanoate, CAS 123-68-2, a liquid; new to his inventory (no V5 row). inventory.txt is not edited."
+    },
+    {
+      "record_id": "INV-USER-20261014-STK-261",
+      "canonical_name": "Caramel Furanone 0.03%",
+      "aliases": [
+        "Caramel Furanone 0.03% in DPG",
+        "Sotolon 0.03% in DPG"
+      ],
+      "state": "OWNED",
+      "category": "sweet / caramel",
+      "stock": {
+        "physical_form": "solution",
+        "fraction": 0.0003,
+        "fraction_basis": "mass_fraction",
+        "carrier": "dpg",
+        "fraction_authority": "SUPPLIER_LISTING_STRENGTH_AND_CARRIER_USER_WW_RULE_20261015",
+        "execution_basis": "USER_STOCK_20261211_PW_261208_084648D97_CARAMEL_FURANONE_0_03PCT_DPG",
+        "execution_ready": true,
+        "execution_scope": "RAW_STOCK_VOLUME_TRANSFER_ONLY"
+      },
+      "supplier_product": {
+        "supplier": "PerfumersWorld",
+        "product_name": "Caramel Furanone 0.03%",
+        "sku": "5VE14324",
+        "order": "261208-084648d97",
+        "pack": "4 g",
+        "tracking": "Thai EMS EQ291310844TH"
+      },
+      "supersedes_parent_stocks": [],
+      "requirement_overrides": [],
+      "effective_date": "2026-12-11",
+      "source_kind": "DIRECT_USER_STOCK_ADDITION",
+      "source_quote": "Add globanone 50% in DPG, ambrettolide, helvetolide, clearwood, vanillin powder, ambrofix powder, allyl amyl glycolate neat, allyl caproate, orange flower absolute 10% in DPG, caramel furanone 0.03%, and ethyl maltol powder to the inventory",
+      "source_message_timestamp_utc": "2026-12-11T18:36:15Z",
+      "authority_limits": {
+        "availability_confirmed": true,
+        "purity_assay_asserted": false,
+        "user_lot_asserted": false,
+        "density_asserted": false,
+        "remaining_quantity_asserted": false,
+        "formula_rebase_authorized": false,
+        "compounding_authorized": false,
+        "safety_asserted": false,
+        "release_authorized": false,
+        "supplier_from_user_order": true,
+        "fraction_from_supplier_listing": true,
+        "lot_from_supplier_coa": false,
+        "shipped_email_seen": true,
+        "carrier_from_supplier_coa": true,
+        "fraction_basis_from_user_ww_rule_20261015": true
+      },
+      "note": "Kenny, 11 Dec 2026 18:36:15 UTC (project chat, relayed to the Stock data thread): 'Add globanone 50% in DPG, ambrettolide, helvetolide, clearwood, vanillin powder, ambrofix powder, allyl amyl glycolate neat, allyl caproate, orange flower absolute 10% in DPG, caramel furanone 0.03%, and ethyl maltol powder to the inventory'. PerfumersWorld order 261208-084648d97, THB 797.30, placed 8 Dec 2026 20:47 ICT (angels@perfumersworld.com, 13:47 UTC; payment confirmed), shipped by Thai EMS EQ291310844TH (PerfumersWorld mail 9 Dec 2026 08:40 UTC). It holds Clearwood 5 g, Allyl Amyl Glycolate 3 g, Allyl Caproate 3 g, Caramel Furanone 0.03% 4 g, Vanillin 5 g, Ethyl Maltol 3 g and Orange Flower Absolute 10% in DPG 3 g. Listed as 'Caramel Furanone 0.03%' (5VE14324), 4 g: sotolon (3-hydroxy-4,5-dimethylfuran-2(5H)-one, CAS 28664-35-9) at 0.03%. The carrier is DPG: PerfumersWorld's certificate says 'Proprietary Perfume Compound and Dipropylene Glycol ... Does not contain alcohol' (https://www.perfumersworld.com/document-list.php?pro_id=5VE14324) and the product page synonyms say 'caramel furanone 0.03pc in DPG'. No document states the basis, so 0.03% is taken as w/w by his 15 Oct rule. New to his inventory (no V5 row). inventory.txt is not edited."
     }
   ]
 }

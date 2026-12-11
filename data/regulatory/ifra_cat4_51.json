@@ -1406,6 +1406,28 @@
         "The scope of this Standard includes, but is not limited to the CAS number(s) indicated above; any other CAS number(s) used to identify this fragrance ingredient should be considered in scope as well."
       ]
     },
+    "IFRA_STD_250": {
+      "name": "Cyclohexadecenone",
+      "cas": [
+        "3100-36-5",
+        "88642-03-9",
+        "5365-06-0",
+        "2550-59-6",
+        "5120-20-7",
+        "854373-71-0",
+        "854373-70-9"
+      ],
+      "kind": "restriction",
+      "amendment": "2023 (Amendment 51)",
+      "cat4_limit_pct": 4.3,
+      "cat4_quote": "Category 4 4.3 %",
+      "url": "https://d3t14p1xronwr0.cloudfront.net/docs/standards/IFRA_STD_250.pdf",
+      "notes": [
+        "Synonyms include Globanone (commercial name) and Aurelione (commercial name).",
+        "Implementation: for new creation March 30, 2024; for existing creation October 30, 2025.",
+        "CONTRIBUTIONS FROM OTHER SOURCES: NONE TO CONSIDER BEYOND TRACES"
+      ]
+    },
     "IFRA_STD_252": {
       "name": "(Ethoxymethoxy)-cyclododecane",
       "cas": [
@@ -5193,6 +5215,50 @@
         "103694-68-4"
       ],
       "verified_on": "2026-12-10"
+    },
+    "Globanone": {
+      "status": "restricted",
+      "standard": "IFRA_STD_250",
+      "aliases": [
+        "Globanone 50%",
+        "Globanone 50% in DPG",
+        "Cyclohexadecenone",
+        "Cyclohexadec-8-en-1-one"
+      ],
+      "note": "Globanone (Symrise) is named in IFRA_STD_250 Cyclohexadecenone (CAS 3100-36-5 in its list): RESTRICTION, Amendment 51 (2023), Category 4 4.3 %. Kenny's stock is 50% in DPG (STK-255), so the bottle can be at most 8.6 % of a Category 4 product if the 50% is w/w. Simple Scents DIY's page says it is 'not restricted for the 51th amendment'; that is wrong. The limit applies to the cyclohexadecenone content.",
+      "source_url": "https://d3t14p1xronwr0.cloudfront.net/docs/standards/IFRA_STD_250.pdf",
+      "cas": [
+        "3100-36-5"
+      ],
+      "verified_on": "2026-12-11"
+    },
+    "Allyl Caproate": {
+      "status": "specification",
+      "standard": "IFRA_STD_188",
+      "aliases": [
+        "Allyl Hexanoate"
+      ],
+      "note": "Allyl ester: in scope of the Allyl esters specification, free allyl alcohol in the ester must be below 0.1 %; no Category 4 limit of its own. Kenny's bottle: PerfumersWorld 4FC02995 (STK-260); its certificate was not read for free allyl alcohol.",
+      "source_url": "https://d3t14p1xronwr0.cloudfront.net/docs/standards/IFRA_STD_188.pdf",
+      "cas": [
+        "123-68-2"
+      ],
+      "verified_on": "2026-12-11"
+    },
+    "Sotolon": {
+      "status": "no_standard",
+      "standard": null,
+      "aliases": [
+        "Caramel Furanone",
+        "Caramel Furanone 0.03%",
+        "Caramel Furanone 0.03% in DPG"
+      ],
+      "note": "Sotolon (3-hydroxy-4,5-dimethylfuran-2(5H)-one, CAS 28664-35-9) has no IFRA 51st Amendment Standard; the index's furanone entry 3658-77-3 is furaneol, a different compound. PerfumersWorld's IFRA certificate for Caramel Furanone 0.03% (5VE14324) allows 25.0 % in Category 4. Kenny's stock STK-261. Checked by the stock thread, 11 Dec 2026.",
+      "source_url": "https://ifrafragrance.org/docs/default-source/51st-amendment/ifra-51st-amendment---index-of-ifra-standards.pdf",
+      "cas": [
+        "28664-35-9"
+      ],
+      "verified_on": "2026-12-11"
     }
   },
   "group_rules": [
