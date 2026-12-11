@@ -96,3 +96,23 @@ def test_amber_xtreme_is_used_up() -> None:
     assert "INV-USER-20260828-002" in {r["record_id"] for r in overlay["retired_records"]}
     amber = [m for m in parse_current_inventory() if m.identity_name == "Amber Xtreme"]
     assert [(m.status, m.stock_id) for m in amber] == [("gap", "requirement:v5:r23")]
+
+
+def test_ethyl_linalool_is_used_up() -> None:
+    # Kenny, 11 Dec 2026 22:17:10 UTC (relayed to the Stock data thread): "There is no more ethyl
+    # linalool". His only bottle (neat PerfumersWorld 4LL11499) is edited in place, the STK-040 way.
+    record = _records()["INV-USER-20261014-STK-210"]
+    assert (record["canonical_name"], record["state"], record["stock"]) == ("Ethyl Linalool", "NOT_OWNED", None)
+    assert record["source_quote"] == "There is no more ethyl linalool"
+    assert record["used_up_stock"]["fraction_basis"] == "neat"
+    assert not [m for m in parse_current_inventory() if m.identity_name == "Ethyl Linalool"]
+
+
+def test_jasmine_sambac_is_used_up() -> None:
+    # Kenny, 11 Dec 2026 22:21:13 UTC (relayed to the Stock data thread): "There is no more jasmine
+    # sambac". His only sambac stock was the Absolute 10% in DPG (V5 rows 146-147).
+    record = _records()["INV-USER-20261014-STK-062"]
+    assert (record["state"], record["stock"]) == ("NOT_OWNED", None)
+    assert record["source_quote"] == "There is no more jasmine sambac"
+    assert record["used_up_stock"]["fraction"] == 0.1
+    assert not [m for m in parse_current_inventory() if "sambac" in m.identity_name.lower() and m.status == "owned"]

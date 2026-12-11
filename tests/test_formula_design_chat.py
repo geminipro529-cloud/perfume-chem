@@ -919,8 +919,11 @@ def test_formula_design_records_stock_strength_compensation_as_heuristic() -> No
 
 def test_formula_design_does_not_claim_molecular_absence_inside_opaque_products() -> None:
     result = design_inventory_formula(
+        # 2026-12-11: with Jasmine Sambac 10% and Ethyl Linalool used up, "airy green tuberose"
+        # has too few roles to compose; naming the owned Jasmine Absolute keeps an opaque
+        # indole-bearing natural in the design.
         idea=(
-            "Make airy green tuberose. Do not use Hedione, Hedione HC, Benzyl "
+            "Make a white floral tuberose with jasmine absolute. Do not use Hedione, Hedione HC, Benzyl "
             "Salicylate, Hexyl Salicylate, coconut-like lactones, banana-like "
             "materials or Indole."
         ),

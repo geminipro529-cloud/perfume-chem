@@ -66,7 +66,8 @@ def test_tincture_cannot_be_promoted_to_quantitative_readiness():
         inventory._load_20260908_user_inventory_successor(payload)
 
 
-@pytest.mark.parametrize("identity", ["Lemon FCF Oil Sicilian", "Cedarwood Virginia", "Jasmine Sambac Absolute"])
+# Jasmine Sambac Absolute 10% was used up on 2026-12-11 (STK-062) and left this list.
+@pytest.mark.parametrize("identity", ["Lemon FCF Oil Sicilian", "Cedarwood Virginia"])
 def test_current_owned_records_are_not_overruled_by_stale_notes(identity):
     names = {s.identity_name.casefold() for s in inventory.materialize_current_inventory().stocks}
     assert identity.casefold() in names

@@ -307,6 +307,10 @@ def test_v26_is_current_and_pinned_to_v25_and_live_inventory() -> None:
         "and ethyl maltol powder to the inventory",
         # 2026-12-11 20:19 UTC: Amber Xtreme 10% in DEP used up (STK-262).
         "There is no more Amber Xtreme",
+        # 2026-12-11 22:17 UTC: Ethyl Linalool used up (STK-210 edited in place).
+        "There is no more ethyl linalool",
+        # 2026-12-11 22:21 UTC: Jasmine Sambac Absolute 10% in DPG used up (STK-062 edited in place).
+        "There is no more jasmine sambac",
     ]
     superseded = [
         "INV-USER-20260830-010",

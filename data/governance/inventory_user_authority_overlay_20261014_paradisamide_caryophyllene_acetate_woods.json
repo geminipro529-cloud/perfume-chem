@@ -672,6 +672,16 @@
         "message_timestamp_utc": "2026-12-11T20:19:46Z",
         "text": "There is no more Amber Xtreme",
         "context": "Kenny's own words in another project thread, relayed to the Stock data thread. STK-262 retires the Amber Xtreme 10% w/w in DEP bottle (INV-USER-20260828-002); none owned."
+      },
+      {
+        "message_timestamp_utc": "2026-12-11T22:17:10Z",
+        "text": "There is no more ethyl linalool",
+        "context": "Kenny's own words in another project thread, relayed to the Stock data thread. STK-210 (his only Ethyl Linalool, neat PerfumersWorld 4LL11499) is edited in place to NOT_OWNED, the STK-040 pattern."
+      },
+      {
+        "message_timestamp_utc": "2026-12-11T22:21:13Z",
+        "text": "There is no more jasmine sambac",
+        "context": "Kenny's own words in another project thread, relayed to the Stock data thread. STK-062 (Jasmine Sambac Absolute 10% in DPG, his only sambac perfumery stock) is edited in place to NOT_OWNED, the STK-040 pattern."
       }
     ],
     "defaults_applied": "New dilutions are in DPG unless Kenny says otherwise; a strength with no recorded basis is w/w. Paradisamide (14 Oct) uses that default. On 15 Oct 19:27 UTC Kenny chose 'Load the rule' on the card 'Load your \"w/w in DPG\" rule for the 72 dilutions with nothing recorded?' (thread 'Update logs. Chimie Femme'), so the INV-USER-20261014-STK-0NN records that cite USER_WW_DPG_RULE_20261015 are w/w, in DPG or in the solvent his inventory line names. Every other record states where its strength and carrier came from."
@@ -764,7 +774,9 @@
     "heliotropal_neat_liquid_20261102": true,
     "orris_butter_10pct_used_up_20261102": true,
     "cocoa_co2_7_7pct_suspension_20261102": true,
-    "amber_xtreme_used_up_20261211": true
+    "amber_xtreme_used_up_20261211": true,
+    "ethyl_linalool_used_up_20261211": true,
+    "jasmine_sambac_10pct_used_up_20261211": true
   },
   "superseded_record_ids": [
     "INV-USER-20260830-010",
@@ -3543,18 +3555,9 @@
       "record_id": "INV-USER-20261014-STK-062",
       "canonical_name": "Jasmine Sambac Absolute 10% in DPG",
       "aliases": [],
-      "state": "OWNED",
+      "state": "NOT_OWNED",
       "category": "white floral",
-      "stock": {
-        "physical_form": "solution",
-        "fraction": 0.1,
-        "fraction_basis": "mass_fraction",
-        "carrier": "dpg",
-        "fraction_authority": "V5_STOCK_STRENGTH_USER_WW_RULE_20261015",
-        "execution_basis": "USER_WW_DPG_RULE_20261015_V5_ROWS_146_147",
-        "execution_ready": true,
-        "execution_scope": "RAW_STOCK_VOLUME_TRANSFER_ONLY"
-      },
+      "stock": null,
       "supersedes_parent_stocks": [
         {
           "source_row": 146,
@@ -3566,11 +3569,11 @@
         }
       ],
       "requirement_overrides": [],
-      "effective_date": "2026-10-14",
+      "effective_date": "2026-12-11",
       "source_kind": "DIRECT_USER_STOCK_CORRECTION",
-      "source_quote": "Load the rule",
+      "source_quote": "There is no more jasmine sambac",
       "authority_limits": {
-        "availability_confirmed": true,
+        "availability_confirmed": false,
         "fraction_from_v5_stock_row": true,
         "basis_from_user_ww_rule_20261015": true,
         "carrier_from_v5_stock_row": true,
@@ -3586,7 +3589,18 @@
         "safety_asserted": false,
         "release_authorized": false
       },
-      "note": "V5 row 147 had 'Jasmine Sambac Absolute 10% in DPG' at 10% with no basis. Kenny chose 'Load the rule' (15 Oct 19:27 UTC, 'Update logs. Chimie Femme') on the card 'Load your \"w/w in DPG\" rule for the 72 dilutions with nothing recorded?': where no basis is recorded it is w/w, and the solvent is DPG unless his inventory line names another. Solvent: DPG (the V5 workbook row names it). The display name is kept. 28 Oct 2026: V5 row 146 ('10% working stock', no carrier) is the same bottle as row 147; inventory.txt L367 lists one 'Jasmine Sambac (10% in DPG)', so this record now retires both rows, as the Jasmine Absolute record does for rows 144-145."
+      "note": "Used up. Kenny, 11 Dec 2026 22:21:13 UTC (another project thread, relayed to the Stock data thread): 'There is no more jasmine sambac'. This 10% w/w in DPG bottle (V5 rows 146-147, inventory.txt 'Jasmine Sambac (10% in DPG)') was his only jasmine sambac perfumery stock; the stock it recorded is kept as used_up_stock. The dried Jasmine Sambac Blossoms in inventory.txt are tincture raw material, not an engine stock, and are unchanged. Formula files that name it are history and are not rewritten; inventory.txt is not edited. Earlier note: V5 row 147 had 'Jasmine Sambac Absolute 10% in DPG' at 10% with no basis. Kenny chose 'Load the rule' (15 Oct 19:27 UTC, 'Update logs. Chimie Femme') on the card 'Load your \"w/w in DPG\" rule for the 72 dilutions with nothing recorded?': where no basis is recorded it is w/w, and the solvent is DPG unless his inventory line names another. Solvent: DPG (the V5 workbook row names it). The display name is kept. 28 Oct 2026: V5 row 146 ('10% working stock', no carrier) is the same bottle as row 147; inventory.txt L367 lists one 'Jasmine Sambac (10% in DPG)', so this record now retires both rows, as the Jasmine Absolute record does for rows 144-145.",
+      "source_message_timestamp_utc": "2026-12-11T22:21:13Z",
+      "used_up_stock": {
+        "physical_form": "solution",
+        "fraction": 0.1,
+        "fraction_basis": "mass_fraction",
+        "carrier": "dpg",
+        "fraction_authority": "V5_STOCK_STRENGTH_USER_WW_RULE_20261015",
+        "execution_basis": "USER_WW_DPG_RULE_20261015_V5_ROWS_146_147",
+        "execution_ready": true,
+        "execution_scope": "RAW_STOCK_VOLUME_TRANSFER_ONLY"
+      }
     },
     {
       "record_id": "INV-USER-20261014-STK-063",
@@ -10794,19 +10808,9 @@
       "record_id": "INV-USER-20261014-STK-210",
       "canonical_name": "Ethyl Linalool",
       "aliases": [],
-      "state": "OWNED",
+      "state": "NOT_OWNED",
       "category": "floral",
-      "stock": {
-        "physical_form": "as_supplied",
-        "fraction": 1.0,
-        "fraction_basis": "neat",
-        "carrier": "",
-        "user_reported_ready": true,
-        "fraction_authority": "DIRECT_USER_CORRECT_FORM_AND_READINESS_CONFIRMATION",
-        "execution_ready": true,
-        "execution_scope": "RAW_STOCK_VOLUME_TRANSFER_ONLY",
-        "execution_basis": "INV-USER-20260924-R5-012_BOTTLE_LOT_AND_LABEL_RECEIPT_MISSING_CLEARED_BY_USER_CARD_CHOICE_20261028"
-      },
+      "stock": null,
       "supplier_product": {
         "supplier": "PerfumersWorld",
         "product_name": "Ethyl Linalool",
@@ -10819,12 +10823,12 @@
       },
       "supersedes_parent_stocks": [],
       "requirement_overrides": [],
-      "effective_date": "2026-10-28",
+      "effective_date": "2026-12-11",
       "source_kind": "DIRECT_USER_STOCK_CORRECTION",
-      "source_quote": "Clear on order evidence",
-      "source_message_timestamp_utc": "2026-10-28T11:27:02Z",
+      "source_quote": "There is no more ethyl linalool",
+      "source_message_timestamp_utc": "2026-12-11T22:17:10Z",
       "authority_limits": {
-        "availability_confirmed": true,
+        "availability_confirmed": false,
         "order_evidence_recorded": true,
         "user_lot_asserted": false,
         "lot": "not recorded",
@@ -10837,7 +10841,18 @@
         "release_authorized": false,
         "receipt_hold_cleared_by_user_card_choice": true
       },
-      "note": "Kenny's decision card in the 'Fix gaps in unused materials' thread, 'Clear the 12 receipt holds on order evidence, without lot numbers?', option 'Clear on order evidence' (chosen 28 Oct 2026 11:27:02 UTC; consequence he read: 'Holds lift with the order number recorded and lot marked 'not recorded''). Order evidence: /mnt/project-files/unused-gaps-20261028/group7/RECEIPTS_G7.md (read-only sweep of his k3nnyw Gmail). The bottle was held (INV-USER-20260924-R5-012, BOTTLE_LOT_AND_LABEL_RECEIPT_MISSING, superseded) and is now ready for raw-stock transfer: PerfumersWorld 4LL11499, paid orders PW-260413-200236857 (6 g) and PW-260815-120153391 (3 g); which bottle is current is not recorded. Lot not recorded."
+      "note": "Used up. Kenny, 11 Dec 2026 22:17:10 UTC (another project thread, relayed to the Stock data thread): 'There is no more ethyl linalool'. This neat PerfumersWorld 4LL11499 bottle was his only Ethyl Linalool; the stock it recorded is kept as used_up_stock. Formula files that name it are history and are not rewritten; inventory.txt is not edited. Earlier note: Kenny's decision card in the 'Fix gaps in unused materials' thread, 'Clear the 12 receipt holds on order evidence, without lot numbers?', option 'Clear on order evidence' (chosen 28 Oct 2026 11:27:02 UTC; consequence he read: 'Holds lift with the order number recorded and lot marked 'not recorded''). Order evidence: /mnt/project-files/unused-gaps-20261028/group7/RECEIPTS_G7.md (read-only sweep of his k3nnyw Gmail). The bottle was held (INV-USER-20260924-R5-012, BOTTLE_LOT_AND_LABEL_RECEIPT_MISSING, superseded) and is now ready for raw-stock transfer: PerfumersWorld 4LL11499, paid orders PW-260413-200236857 (6 g) and PW-260815-120153391 (3 g); which bottle is current is not recorded. Lot not recorded.",
+      "used_up_stock": {
+        "physical_form": "as_supplied",
+        "fraction": 1.0,
+        "fraction_basis": "neat",
+        "carrier": "",
+        "user_reported_ready": true,
+        "fraction_authority": "DIRECT_USER_CORRECT_FORM_AND_READINESS_CONFIRMATION",
+        "execution_ready": true,
+        "execution_scope": "RAW_STOCK_VOLUME_TRANSFER_ONLY",
+        "execution_basis": "INV-USER-20260924-R5-012_BOTTLE_LOT_AND_LABEL_RECEIPT_MISSING_CLEARED_BY_USER_CARD_CHOICE_20261028"
+      }
     },
     {
       "record_id": "INV-USER-20261014-STK-211",
