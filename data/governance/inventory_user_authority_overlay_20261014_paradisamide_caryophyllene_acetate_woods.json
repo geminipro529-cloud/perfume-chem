@@ -667,6 +667,11 @@
         "message_timestamp_utc": "2026-12-11T18:36:15Z",
         "text": "Add globanone 50% in DPG, ambrettolide, helvetolide, clearwood, vanillin powder, ambrofix powder, allyl amyl glycolate neat, allyl caproate, orange flower absolute 10% in DPG, caramel furanone 0.03%, and ethyl maltol powder to the inventory",
         "context": "Kenny's own words in the project chat, relayed to the Stock data thread. New records STK-254..261: Ambrettolide (neat), Globanone 50% in DPG (V5 row 122), Ambrofix Crystals, Vanillin crystals, Ethyl Maltol crystals, neat Allyl Amyl Glycolate, Allyl Caproate and Caramel Furanone 0.03% (PerfumersWorld orders 261208-084648d97 and 261208-0851172df). Helvetolide, Clearwood and Orange Flower Absolute 10% in DPG were already owned in those forms, so they need no new record."
+      },
+      {
+        "message_timestamp_utc": "2026-12-11T20:19:46Z",
+        "text": "There is no more Amber Xtreme",
+        "context": "Kenny's own words in another project thread, relayed to the Stock data thread. STK-262 retires the Amber Xtreme 10% w/w in DEP bottle (INV-USER-20260828-002); none owned."
       }
     ],
     "defaults_applied": "New dilutions are in DPG unless Kenny says otherwise; a strength with no recorded basis is w/w. Paradisamide (14 Oct) uses that default. On 15 Oct 19:27 UTC Kenny chose 'Load the rule' on the card 'Load your \"w/w in DPG\" rule for the 72 dilutions with nothing recorded?' (thread 'Update logs. Chimie Femme'), so the INV-USER-20261014-STK-0NN records that cite USER_WW_DPG_RULE_20261015 are w/w, in DPG or in the solvent his inventory line names. Every other record states where its strength and carrier came from."
@@ -758,7 +763,8 @@
     "basil_eo_neat_only_20261031": true,
     "heliotropal_neat_liquid_20261102": true,
     "orris_butter_10pct_used_up_20261102": true,
-    "cocoa_co2_7_7pct_suspension_20261102": true
+    "cocoa_co2_7_7pct_suspension_20261102": true,
+    "amber_xtreme_used_up_20261211": true
   },
   "superseded_record_ids": [
     "INV-USER-20260830-010",
@@ -841,7 +847,8 @@
     "INV-USER-20260907-013",
     "INV-USER-20261008-AMBNEAT-001",
     "INV-USER-20260907-005",
-    "INV-USER-20261013-NEW-003"
+    "INV-USER-20261013-NEW-003",
+    "INV-USER-20260828-002"
   ],
   "records": [
     {
@@ -13309,6 +13316,40 @@
         "fraction_basis_from_user_ww_rule_20261015": true
       },
       "note": "Kenny, 11 Dec 2026 18:36:15 UTC (project chat, relayed to the Stock data thread): 'Add globanone 50% in DPG, ambrettolide, helvetolide, clearwood, vanillin powder, ambrofix powder, allyl amyl glycolate neat, allyl caproate, orange flower absolute 10% in DPG, caramel furanone 0.03%, and ethyl maltol powder to the inventory'. PerfumersWorld order 261208-084648d97, THB 797.30, placed 8 Dec 2026 20:47 ICT (angels@perfumersworld.com, 13:47 UTC; payment confirmed), shipped by Thai EMS EQ291310844TH (PerfumersWorld mail 9 Dec 2026 08:40 UTC). It holds Clearwood 5 g, Allyl Amyl Glycolate 3 g, Allyl Caproate 3 g, Caramel Furanone 0.03% 4 g, Vanillin 5 g, Ethyl Maltol 3 g and Orange Flower Absolute 10% in DPG 3 g. Listed as 'Caramel Furanone 0.03%' (5VE14324), 4 g: sotolon (3-hydroxy-4,5-dimethylfuran-2(5H)-one, CAS 28664-35-9) at 0.03%. The carrier is DPG: PerfumersWorld's certificate says 'Proprietary Perfume Compound and Dipropylene Glycol ... Does not contain alcohol' (https://www.perfumersworld.com/document-list.php?pro_id=5VE14324) and the product page synonyms say 'caramel furanone 0.03pc in DPG'. No document states the basis, so 0.03% is taken as w/w by his 15 Oct rule. New to his inventory (no V5 row). inventory.txt is not edited."
+    },
+    {
+      "record_id": "INV-USER-20261014-STK-262",
+      "canonical_name": "Amber Xtreme",
+      "aliases": [
+        "Amber Xtreme 10%",
+        "Amber Xtreme 10% w/w in DEP",
+        "Amber Xtreme 0.1%"
+      ],
+      "state": "NOT_OWNED",
+      "category": "woods / amber",
+      "stock": null,
+      "supersedes_parent_stocks": [],
+      "requirement_overrides": [
+        {
+          "source_row": 23,
+          "disposition": "GAP",
+          "status": "NOT OWNED - USED UP (2026-12-11)",
+          "actual_stock_text": "User 11 Dec 2026: there is no more Amber Xtreme; none owned",
+          "can_prepare": ""
+        }
+      ],
+      "effective_date": "2026-12-11",
+      "source_kind": "DIRECT_USER_CURRENT_STOCK_REMOVAL",
+      "source_quote": "There is no more Amber Xtreme",
+      "source_message_timestamp_utc": "2026-12-11T20:19:46Z",
+      "authority_limits": {
+        "availability_confirmed": false,
+        "formula_rebase_authorized": false,
+        "compounding_authorized": false,
+        "safety_asserted": false,
+        "release_authorized": false
+      },
+      "note": "Kenny, 11 Dec 2026 20:19:46 UTC (another project thread, relayed to the Stock data thread): 'There is no more Amber Xtreme'. His only Amber Xtreme was the 10% w/w in DEP bottle recorded on 28 Aug (INV-USER-20260828-002, V5 row 23), which this record retires. No other form is owned. Historical formulas are unchanged. inventory.txt is not edited."
     }
   ]
 }

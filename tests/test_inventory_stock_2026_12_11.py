@@ -81,3 +81,18 @@ def test_restocked_bottles_need_no_new_record():
     assert {"Helvetolide", "Clearwood", "Orange Flower Absolute"} <= owned
     names = [r["canonical_name"] for r in _records().values() if r["record_id"] >= "INV-USER-20261014-STK-254"]
     assert not {"Helvetolide", "Clearwood", "Orange Flower Absolute"} & set(names)
+
+
+AMBER_XTREME_QUOTE = "There is no more Amber Xtreme"
+
+
+def test_amber_xtreme_is_used_up() -> None:
+    # Kenny, 11 Dec 2026 20:19:46 UTC (relayed to the Stock data thread). His only bottle was
+    # the 10% w/w in DEP recorded on 28 Aug (INV-USER-20260828-002).
+    record = _records()["INV-USER-20261014-STK-262"]
+    assert (record["canonical_name"], record["state"], record["stock"]) == ("Amber Xtreme", "NOT_OWNED", None)
+    assert record["source_quote"] == AMBER_XTREME_QUOTE
+    overlay = inventory.load_current_user_inventory_overlay(require_live_inventory_binding=True)
+    assert "INV-USER-20260828-002" in {r["record_id"] for r in overlay["retired_records"]}
+    amber = [m for m in parse_current_inventory() if m.identity_name == "Amber Xtreme"]
+    assert [(m.status, m.stock_id) for m in amber] == [("gap", "requirement:v5:r23")]

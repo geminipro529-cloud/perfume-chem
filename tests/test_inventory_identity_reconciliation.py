@@ -307,7 +307,7 @@ def test_user_inventory_overlay_reconciles_exact_stocks_and_lost_tinctures() -> 
 
     expected = {
         "ethylene brassylate": (1.0, "neat", ""),
-        "amber xtreme": (0.10, "mass_fraction", "dep"),
+        # 2026-12-11: Amber Xtreme 10% in DEP used up (STK-262); asserted absent below.
         # 2026-10-20: re-issued in the v26 overlay with the PerfumersWorld documents.
         "alpha irone": (0.10, "mass_fraction", "dep"),
         "opoponax resinoid": (0.50, "mass_fraction", "dep"),
@@ -339,6 +339,7 @@ def test_user_inventory_overlay_reconciles_exact_stocks_and_lost_tinctures() -> 
             else INHERITED_USER_AUTHORITY
         )
 
+    assert "amber xtreme" not in stocks
     assert not any(
         record.identity_name == "Alpha Irone" and record.dilution == pytest.approx(0.30)
         for record in materialized.stocks

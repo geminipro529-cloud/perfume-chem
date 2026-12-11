@@ -4,7 +4,7 @@
   "input_sha256": {
     "inventory.txt": "116c39815c81d148f0a259332b8acf734b9f3eced484b5e390dc4bc7df38cc58",
     "engine/ingredient_intelligence.py": "898b061a537fe025331d2d872ee99c71618287304a965368b7488859ef87fca7",
-    "engine/inventory_parser.py": "68cde0892552411f08977e63b61b839906f2134f0fd4f6fbea92848c2713032c",
+    "engine/inventory_parser.py": "7b4196fa631f21707431c2c58d03f948dba8359807d40e5255bf816fc5d5051e",
     "engine/odor_thresholds.py": "4d88fa49057c094e07b82845c133339fcb3dfd31807b1ff32d2cf31d5b8fbb46",
     "engine/name_utils.py": "a5b3e5d33afac1dbe0e880f8bd71e0b3d822185b43ed3cbf3ee915842fdb48cb",
     "engine/material_identity.py": "3dbb20055f9794450b25a21123852dc9b355493af4b653fdd48fb341347d5e5d",
@@ -39,7 +39,7 @@
     "data/materials/Y.yaml": "ffd2ca7c036a84ab4426ecf3bd3f758b1e4181afc42e68dfc54b0321a3e04d43",
     "data/materials/Z.yaml": "3e3ef362823ad6cdc6b8b28bf0bcbe3d20695c43c1752eca870c33dc99fd160a"
   },
-  "inventory_overlay_sha256": "6bb510d4dd1544a35846a1a14d7b7d49e8d86c0d9ffa98c54b8869c451c5f5e8",
+  "inventory_overlay_sha256": "74a9bd2f7c03df9ee6265d85ffafe44b0b3a0a935c40f53956554f3556b9a0fb",
   "inventory_snapshot_sha256": "f81c7b277bb1b56d4b2045c98355754449be11fc9d6f121ce4e8de4539e35d99",
   "inventory_workbook_sha256": "e36287aca26f34354b3244f07618cb4c12750dfb85db5584dca39d5130025331",
   "counts": {
@@ -48,7 +48,7 @@
     "all_original_names_preserved": true,
     "inventory_text_rows": 333,
     "historical_requirement_rows": 280,
-    "current_physical_stocks": 393,
+    "current_physical_stocks": 392,
     "registry_records": 1289,
     "rows_with_profile": 321,
     "rows_with_registry": 324,
@@ -150,7 +150,7 @@
       "registry_name": "Hexyl Acetate",
       "profile_name": "Hexyl Acetate",
       "current_stock_ids": [
-        "inventory:user-20261014:18fb256d007deb4b69fd",
+        "inventory:user-20261014:4fc324c9ce6b9379f607",
         "inventory:v5:641e69da5dfc5f127fc1",
         "inventory:user-20260910:f15d662d4e7f6ef7a623"
       ],
@@ -331,7 +331,7 @@
       "registry_name": "Apritone",
       "profile_name": "Apritone",
       "current_stock_ids": [
-        "inventory:user-20261014:3fa1962bfeb3866dbe87"
+        "inventory:user-20261014:42005ce53e34bcdcb010"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -352,7 +352,7 @@
       "registry_name": "Hexyl Acetate",
       "profile_name": "Hexyl Acetate",
       "current_stock_ids": [
-        "inventory:user-20261014:18fb256d007deb4b69fd",
+        "inventory:user-20261014:4fc324c9ce6b9379f607",
         "inventory:v5:641e69da5dfc5f127fc1",
         "inventory:user-20260910:f15d662d4e7f6ef7a623"
       ],
@@ -380,7 +380,7 @@
       "profile_name": "Aldehyde C10",
       "current_stock_ids": [
         "inventory:user-20260908:072bc25679dcff7c9189",
-        "inventory:user-20261014:736b3a4394a6b98a28b3"
+        "inventory:user-20261014:c031b1c75831b697c9ec"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -405,7 +405,7 @@
       "registry_name": "Aldehyde C11 Undecylenic",
       "profile_name": "Aldehyde C11 undecylenic",
       "current_stock_ids": [
-        "inventory:user-20261014:dfd46509b1db720442dd"
+        "inventory:user-20261014:4cb57b68e438c10e3351"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -431,7 +431,7 @@
       "profile_name": "Aldehyde C12 MNA",
       "current_stock_ids": [
         "inventory:user-20260908:05bed5aef426e45b4f3b",
-        "inventory:user-20261014:f3a2632dbe7bff6dd5ef"
+        "inventory:user-20261014:acdb59ed723fc9239d5f"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -453,7 +453,7 @@
       "profile_name": "Aldehyde C12 MNA",
       "current_stock_ids": [
         "inventory:user-20260908:05bed5aef426e45b4f3b",
-        "inventory:user-20261014:f3a2632dbe7bff6dd5ef"
+        "inventory:user-20261014:acdb59ed723fc9239d5f"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -506,7 +506,7 @@
       "registry_name": "Grapefruit FCF Oil Sicilian",
       "profile_name": "Grapefruit FCF Oil Sicilian",
       "current_stock_ids": [
-        "inventory:user-20261014:1e8a3124a383dc10dce6"
+        "inventory:user-20261014:f4b96df019e0a121ce2e"
       ],
       "odt_present": false,
       "missing_numeric_fields": [
@@ -581,7 +581,7 @@
       "current_stock_ids": [
         "inventory:user-20261008:2bcc70eb0b06bb2aed0e",
         "inventory:user-20261008:3f8bba0229c5a352c7f4",
-        "inventory:user-20261014:c00663ed19f310aa97dc",
+        "inventory:user-20261014:81d7d01f4e66cfbc3fc2",
         "inventory:user-20261008:12a4cd79d0e24fd07d6e"
       ],
       "odt_present": true,
@@ -603,7 +603,7 @@
       "registry_name": "Lemonile",
       "profile_name": "Lemonile",
       "current_stock_ids": [
-        "inventory:user-20261014:aba836c4139db6661cfe",
+        "inventory:user-20261014:9bd454a05d4500c20668",
         "inventory:v5:f0925dde6ea28e1746e9"
       ],
       "odt_present": true,
@@ -625,7 +625,7 @@
       "registry_name": "Lemonile",
       "profile_name": "Lemonile",
       "current_stock_ids": [
-        "inventory:user-20261014:aba836c4139db6661cfe",
+        "inventory:user-20261014:9bd454a05d4500c20668",
         "inventory:v5:f0925dde6ea28e1746e9"
       ],
       "odt_present": true,
@@ -663,7 +663,7 @@
       "registry_name": "Pamzest",
       "profile_name": "Pamzest",
       "current_stock_ids": [
-        "inventory:user-20261014:c11cf4ae4915296e9757"
+        "inventory:user-20261014:383d48f21dcd280432c4"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -714,7 +714,7 @@
       "registry_name": "Neroli EO",
       "profile_name": "Neroli EO",
       "current_stock_ids": [
-        "inventory:user-20261014:af9b0255081571b3dc82"
+        "inventory:user-20261014:f6cf414a5926864e80d2"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -730,7 +730,7 @@
       "registry_name": "Neroli EO",
       "profile_name": "Neroli EO",
       "current_stock_ids": [
-        "inventory:user-20261014:af9b0255081571b3dc82"
+        "inventory:user-20261014:f6cf414a5926864e80d2"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -746,7 +746,7 @@
       "registry_name": "Aldehyde C-12 Lauric Dodecanal",
       "profile_name": "Aldehyde C-12 Lauric Dodecanal",
       "current_stock_ids": [
-        "inventory:user-20261014:ea3c3e92b85ba388715f"
+        "inventory:user-20261014:2746cd0ba8efc24975f7"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -764,7 +764,7 @@
       "registry_name": "Aldehyde C-8 Octanal",
       "profile_name": "Aldehyde C-8 Octanal",
       "current_stock_ids": [
-        "inventory:user-20261014:954fa15748b0c8b2d629"
+        "inventory:user-20261014:abdeddabc717adbca35e"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -782,7 +782,7 @@
       "registry_name": "Aldehyde C-9 Nonanal",
       "profile_name": "Aldehyde C-9 Nonanal",
       "current_stock_ids": [
-        "inventory:user-20261014:479ddff19d8066174bf8"
+        "inventory:user-20261014:5d6b1a57db516614b404"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -800,7 +800,7 @@
       "registry_name": "Manzanate",
       "profile_name": "Manzanate",
       "current_stock_ids": [
-        "inventory:user-20261014:b70882eea64783857bb4"
+        "inventory:user-20261014:de06aa76eb6455acdbf4"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -818,7 +818,7 @@
       "registry_name": "Lemon Terpeneless Oil Sicilian",
       "profile_name": "Lemon Terpeneless Oil Sicilian",
       "current_stock_ids": [
-        "inventory:user-20261014:f1180f12c084fc4ae1d6"
+        "inventory:user-20261014:ccc9961267c743a470c2"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -840,7 +840,7 @@
       "registry_name": "Ethyl Linalyl Acetate",
       "profile_name": "Ethyl Linalyl Acetate",
       "current_stock_ids": [
-        "inventory:user-20261014:4617cb352b1afd5bdcef"
+        "inventory:user-20261014:649c72388398fdb6ccd9"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -860,7 +860,7 @@
       "current_stock_ids": [
         "inventory:user-20261008:2bcc70eb0b06bb2aed0e",
         "inventory:user-20261008:3f8bba0229c5a352c7f4",
-        "inventory:user-20261014:c00663ed19f310aa97dc",
+        "inventory:user-20261014:81d7d01f4e66cfbc3fc2",
         "inventory:user-20261008:12a4cd79d0e24fd07d6e"
       ],
       "odt_present": true,
@@ -882,7 +882,7 @@
       "registry_name": "cis-3-Hexenol",
       "profile_name": "cis-3-Hexenol",
       "current_stock_ids": [
-        "inventory:user-20261014:019ec47cb16825fd9089"
+        "inventory:user-20261014:09639b98194564038ce1"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -927,7 +927,7 @@
       "registry_name": "Adoxal",
       "profile_name": "Adoxal",
       "current_stock_ids": [
-        "inventory:user-20261014:ed91df000f40da1f12b9"
+        "inventory:user-20261014:00ecde93efb5ca2cd815"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -948,7 +948,7 @@
       "registry_name": "Blackcurrant Absolute",
       "profile_name": "Blackcurrant Absolute",
       "current_stock_ids": [
-        "inventory:user-20261014:5108308aeb69bca41f66"
+        "inventory:user-20261014:3cf68fdd8a4599e88d92"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -1024,7 +1024,7 @@
       "registry_name": "Cyclamen Aldehyde",
       "profile_name": "Cyclamen Aldehyde",
       "current_stock_ids": [
-        "inventory:user-20261014:fd2f8eac2722cf6e14b9",
+        "inventory:user-20261014:3d027d48147013cf7d81",
         "inventory:v5:93d3f2ad06be2bcb812e"
       ],
       "odt_present": true,
@@ -1050,7 +1050,7 @@
       "registry_name": "Scentenal",
       "profile_name": "Scentenal",
       "current_stock_ids": [
-        "inventory:user-20261014:4daf9d92642b74a3cc4e"
+        "inventory:user-20261014:ad09037b4620b0e97f52"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -1079,7 +1079,7 @@
       "registry_name": "Calone",
       "profile_name": "Calone",
       "current_stock_ids": [
-        "inventory:user-20261014:dc0aa9193545ca95aee6"
+        "inventory:user-20261014:8bea784b05bada45605c"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -1100,7 +1100,7 @@
       "registry_name": "Floralozone",
       "profile_name": "Floralozone",
       "current_stock_ids": [
-        "inventory:user-20261014:1c82421efcc5ee317ea3"
+        "inventory:user-20261014:74c12e84da9b8191053a"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -1125,8 +1125,8 @@
       "registry_name": "Undecavertol",
       "profile_name": "Undecavertol",
       "current_stock_ids": [
-        "inventory:user-20261014:601e007eafdfbe0d703c",
-        "inventory:user-20261014:42cfbaa8ad9fdbf972fa"
+        "inventory:user-20261014:1837ce550dc7bd6353c8",
+        "inventory:user-20261014:89005000c7a9d6dee791"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -1172,7 +1172,7 @@
       "registry_name": "Parmavert",
       "profile_name": "Parmavert",
       "current_stock_ids": [
-        "inventory:user-20261014:e87cd4b68e65c820b23f"
+        "inventory:user-20261014:c758c88425c247938c6c"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -1233,8 +1233,8 @@
       "registry_name": "Geosmin",
       "profile_name": "Geosmin",
       "current_stock_ids": [
-        "inventory:user-20261014:d7d749ab04afff9acd63",
-        "inventory:user-20261014:6d22bd88272c9672cf8c"
+        "inventory:user-20261014:4b11e5c5c31f89e720c7",
+        "inventory:user-20261014:385dfb983c5692b45bed"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -1259,8 +1259,8 @@
       "registry_name": "Geosmin",
       "profile_name": "Geosmin",
       "current_stock_ids": [
-        "inventory:user-20261014:d7d749ab04afff9acd63",
-        "inventory:user-20261014:6d22bd88272c9672cf8c"
+        "inventory:user-20261014:4b11e5c5c31f89e720c7",
+        "inventory:user-20261014:385dfb983c5692b45bed"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -1330,7 +1330,7 @@
       "registry_name": "Tagetes EO",
       "profile_name": "Tagetes EO",
       "current_stock_ids": [
-        "inventory:user-20261014:dbb5d3a28d6fcc9084c0"
+        "inventory:user-20261014:94699285129bcd3ebc40"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -1364,8 +1364,8 @@
       "registry_name": "Buccoxime",
       "profile_name": "Buccoxime",
       "current_stock_ids": [
-        "inventory:user-20261014:c27f3ba861e34d1ac207",
-        "inventory:user-20261014:d996093744e4d961731a"
+        "inventory:user-20261014:7762f68fc6e17ce66afa",
+        "inventory:user-20261014:b7bf822c1495c809997a"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -1383,7 +1383,7 @@
       "registry_name": "Cis-3 Hexenyl Acetate",
       "profile_name": "Cis-3 Hexenyl Acetate",
       "current_stock_ids": [
-        "inventory:user-20261014:47fc7a0cfd8c3f4ef8b3"
+        "inventory:user-20261014:8b4a76f5282796250009"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -1401,7 +1401,7 @@
       "registry_name": "Cis-3 Hexenyl Hexanoate",
       "profile_name": "Cis-3 Hexenyl Hexanoate",
       "current_stock_ids": [
-        "inventory:user-20261014:6bdc2e742f3277c6e90b"
+        "inventory:user-20261014:20a2cd785f326f1e2ec9"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -1419,7 +1419,7 @@
       "registry_name": "Glycolierral",
       "profile_name": "Glycolierral",
       "current_stock_ids": [
-        "inventory:user-20261014:dba1980af14ff037a17d"
+        "inventory:user-20261014:c61b7cc96c05c878b288"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -1437,7 +1437,7 @@
       "registry_name": "Rhubofix",
       "profile_name": "Rhubofix",
       "current_stock_ids": [
-        "inventory:user-20261014:82d44eb3e583544139f3"
+        "inventory:user-20261014:610bef75a5aa833d6d5e"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -1455,8 +1455,8 @@
       "registry_name": "Buccoxime",
       "profile_name": "Buccoxime",
       "current_stock_ids": [
-        "inventory:user-20261014:c27f3ba861e34d1ac207",
-        "inventory:user-20261014:d996093744e4d961731a"
+        "inventory:user-20261014:7762f68fc6e17ce66afa",
+        "inventory:user-20261014:b7bf822c1495c809997a"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -1535,7 +1535,7 @@
       "registry_name": "Heliotropal",
       "profile_name": "Heliotropal",
       "current_stock_ids": [
-        "inventory:user-20261014:d94b9f06785ff1f479b9"
+        "inventory:user-20261014:ed0d965eef208a4ce34c"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -1574,7 +1574,7 @@
       "registry_name": "Tuberlia Base",
       "profile_name": "tuberlia base",
       "current_stock_ids": [
-        "inventory:user-20261014:d46a4fbfc6226a68f199"
+        "inventory:user-20261014:02768b0f632530a82923"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -1669,8 +1669,8 @@
       "registry_name": "Dihydrojasmone",
       "profile_name": "Dihydrojasmone",
       "current_stock_ids": [
-        "inventory:user-20261014:f744ec7587784f4973e2",
-        "inventory:user-20261014:872d963898806f6767b8"
+        "inventory:user-20261014:02f47e28f4e3be1ab206",
+        "inventory:user-20261014:3f5bb16e904bb1b011bb"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -1856,8 +1856,8 @@
       "registry_name": "Aurantiol",
       "profile_name": "Aurantiol",
       "current_stock_ids": [
-        "inventory:user-20261014:519124c7af0051579af4",
-        "inventory:user-20261014:62b43b31babf171d0860"
+        "inventory:user-20261014:4275df6860382f06cacc",
+        "inventory:user-20261014:76a33499ab10763815c8"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -1878,7 +1878,7 @@
       "registry_name": "Geraniol",
       "profile_name": "Geraniol",
       "current_stock_ids": [
-        "inventory:user-20261014:8a96387587c60d77a093",
+        "inventory:user-20261014:72f4b6dd2c96ec553a3c",
         "inventory:v5:9f15dbde3a15be439cf4"
       ],
       "odt_present": true,
@@ -1904,7 +1904,7 @@
       "registry_name": "Geraniol",
       "profile_name": "Geraniol",
       "current_stock_ids": [
-        "inventory:user-20261014:8a96387587c60d77a093",
+        "inventory:user-20261014:72f4b6dd2c96ec553a3c",
         "inventory:v5:9f15dbde3a15be439cf4"
       ],
       "odt_present": true,
@@ -1951,7 +1951,7 @@
       "registry_name": "Rhodinol Ex Citronella",
       "profile_name": "Rhodinol ex Citronella",
       "current_stock_ids": [
-        "inventory:user-20261014:512eea95c23aef70eca6"
+        "inventory:user-20261014:d269be5a6330da3c9617"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -1987,8 +1987,8 @@
       "registry_name": "Rose Oxide",
       "profile_name": "Rose Oxide",
       "current_stock_ids": [
-        "inventory:user-20261014:11b2553a04080dcf50d8",
-        "inventory:user-20261014:614233ad2e4b66ac3c9b"
+        "inventory:user-20261014:efea7b87709860d18777",
+        "inventory:user-20261014:5a667cbfb564d9be99a5"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -2013,8 +2013,8 @@
       "registry_name": "Rose Oxide",
       "profile_name": "Rose Oxide",
       "current_stock_ids": [
-        "inventory:user-20261014:11b2553a04080dcf50d8",
-        "inventory:user-20261014:614233ad2e4b66ac3c9b"
+        "inventory:user-20261014:efea7b87709860d18777",
+        "inventory:user-20261014:5a667cbfb564d9be99a5"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -2108,7 +2108,7 @@
       "registry_name": "Benzyl Alcohol",
       "profile_name": "Benzyl Alcohol",
       "current_stock_ids": [
-        "inventory:user-20261014:9c12c25d5b887f105163"
+        "inventory:user-20261014:49fcc532f912becf236e"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -2133,7 +2133,7 @@
       "registry_name": "Benzaldehyde",
       "profile_name": "Benzaldehyde",
       "current_stock_ids": [
-        "inventory:user-20261014:eb1e05544029857be794",
+        "inventory:user-20261014:a315df3df287b3af46a5",
         "inventory:v5:6af61e82ddb08943db6b"
       ],
       "odt_present": true,
@@ -2159,7 +2159,7 @@
       "registry_name": "Benzaldehyde",
       "profile_name": "Benzaldehyde",
       "current_stock_ids": [
-        "inventory:user-20261014:eb1e05544029857be794",
+        "inventory:user-20261014:a315df3df287b3af46a5",
         "inventory:v5:6af61e82ddb08943db6b"
       ],
       "odt_present": true,
@@ -2206,7 +2206,7 @@
       "registry_name": "Indole",
       "profile_name": "Indole",
       "current_stock_ids": [
-        "inventory:user-20261014:7e17a54ec212dacd7407"
+        "inventory:user-20261014:0e7797ecf6ae30ca21f4"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -2252,7 +2252,7 @@
       "registry_name": "Freesia HDI",
       "profile_name": null,
       "current_stock_ids": [
-        "inventory:user-20261014:77478e69fba9f7d7816b"
+        "inventory:user-20261014:9f938335bb6f93b71adf"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -2376,7 +2376,7 @@
       "registry_name": "Ylang Comoros Complete EO F3255",
       "profile_name": "Ylang Comoros Complete EO F3255",
       "current_stock_ids": [
-        "inventory:user-20261014:ef0c981336486cf26f5e"
+        "inventory:user-20261014:657c89ba0207197c083d"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -2392,7 +2392,7 @@
       "registry_name": "Ylang Comoros III EO F3295",
       "profile_name": "Ylang Comoros III EO F3295",
       "current_stock_ids": [
-        "inventory:user-20261014:f1df380879acda965506"
+        "inventory:user-20261014:96b721e77f7bf63db575"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -2408,7 +2408,7 @@
       "registry_name": "Champaca Flower EO",
       "profile_name": "Champaca Flower EO",
       "current_stock_ids": [
-        "inventory:user-20261014:99c062c35664f0a75bb0"
+        "inventory:user-20261014:ca9b26a8ed4c3135d94b"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -2451,7 +2451,7 @@
       "registry_name": "Methyl Benzoate",
       "profile_name": "Methyl Benzoate",
       "current_stock_ids": [
-        "inventory:user-20261014:7df2c413dfc95333c930"
+        "inventory:user-20261014:b12fceec178bdea1e954"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -2490,7 +2490,7 @@
       "registry_name": "Paradisamide",
       "profile_name": "Paradisamide",
       "current_stock_ids": [
-        "inventory:user-20261014:fa94095ab663f2b20842"
+        "inventory:user-20261014:97d53fa03f66ee9832dc"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -2550,7 +2550,7 @@
       "registry_name": "Methyl Anthranilate",
       "profile_name": "Methyl Anthranilate",
       "current_stock_ids": [
-        "inventory:user-20261014:be33b5de26ee395ea515"
+        "inventory:user-20261014:8df1133739c1d133033b"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -2571,7 +2571,7 @@
       "registry_name": "Alpha Damascone",
       "profile_name": "Alpha Damascone",
       "current_stock_ids": [
-        "inventory:user-20261014:c952b635118dc2d213ca",
+        "inventory:user-20261014:6f256d7890d9d7ee87b8",
         "inventory:v5:9ba563c19007b9f0eca5"
       ],
       "odt_present": true,
@@ -2611,7 +2611,7 @@
       "registry_name": "Damascenone",
       "profile_name": "Damascenone",
       "current_stock_ids": [
-        "inventory:user-20261014:70a9f342825a80e3d032"
+        "inventory:user-20261014:fa867b7f0876b2962a32"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -2636,7 +2636,7 @@
       "registry_name": "Damascol",
       "profile_name": "Damascol",
       "current_stock_ids": [
-        "inventory:user-20261014:8cfc1a492f4bf72e78b3"
+        "inventory:user-20261014:d013401083efff594c98"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -2683,7 +2683,7 @@
       "registry_name": "Ethyl Linalool",
       "profile_name": "Ethyl Linalool",
       "current_stock_ids": [
-        "inventory:user-20261014:b68db325af26ff493226"
+        "inventory:user-20261014:62234627a01a6f0cd976"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -2708,7 +2708,7 @@
       "registry_name": "Geranyl Acetate",
       "profile_name": "Geranyl Acetate",
       "current_stock_ids": [
-        "inventory:user-20261014:e320dfd4a284c2a33118"
+        "inventory:user-20261014:d6104cca3900ccee7f1a"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -2726,7 +2726,7 @@
       "registry_name": "Linalool Oxide",
       "profile_name": "Linalool Oxide",
       "current_stock_ids": [
-        "inventory:user-20261014:537d0c368d4f2d0197d4"
+        "inventory:user-20261014:8daf302c9a9ab4a4d02b"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -2744,7 +2744,7 @@
       "registry_name": "Hedione HC",
       "profile_name": "Hedione",
       "current_stock_ids": [
-        "inventory:user-20261014:334603e15e2c94dfca9e"
+        "inventory:user-20261014:79bce36cc25bb32ee157"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -2817,7 +2817,7 @@
       "registry_name": "Farnesol",
       "profile_name": "Farnesol",
       "current_stock_ids": [
-        "inventory:user-20261014:adc7074116be87fb6797"
+        "inventory:user-20261014:0360852ba18d0cb6fec1"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -2863,7 +2863,7 @@
       "registry_name": "Oranger Crystals",
       "profile_name": "Oranger Crystals",
       "current_stock_ids": [
-        "inventory:user-20261014:e4bffd2e16c1a91b981f"
+        "inventory:user-20261014:6c33a52895550023f24d"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -2909,7 +2909,7 @@
       "registry_name": "Nerolin Bromelia",
       "profile_name": "Nerolin Bromelia",
       "current_stock_ids": [
-        "inventory:user-20261014:eaf986774475a1e9cb5b"
+        "inventory:user-20261014:09d75f14e8e43a78faae"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -2941,7 +2941,7 @@
       "registry_name": "rose de mai absolute",
       "profile_name": "Rose de Mai Absolute",
       "current_stock_ids": [
-        "inventory:user-20261014:176df44c5a053f51e6f5"
+        "inventory:user-20261014:bd3c034f595c4975bbc3"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -2977,8 +2977,8 @@
       "registry_name": "tuberose absolute",
       "profile_name": "Tuberose Absolute",
       "current_stock_ids": [
-        "inventory:user-20261014:2b151115fbcb2646a18d",
-        "inventory:user-20261014:eafb0865eb84e2e68729"
+        "inventory:user-20261014:34e5ab2d2af74020b492",
+        "inventory:user-20261014:ce75d26f8806381afb90"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -3017,7 +3017,7 @@
       "registry_name": "immortelle absolute",
       "profile_name": "Immortelle Absolute",
       "current_stock_ids": [
-        "inventory:user-20261014:48e949016e380b0f9a31"
+        "inventory:user-20261014:6441f64e74645004e15f"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -3144,7 +3144,7 @@
       "registry_name": "Allyl Cyclohexyl Propionate",
       "profile_name": "Allyl Cyclohexyl Propionate",
       "current_stock_ids": [
-        "inventory:user-20261014:4fea7c08557defb4cd4d"
+        "inventory:user-20261014:99365fcee154cdb064f5"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -3169,7 +3169,7 @@
       "registry_name": "Cis-3-Hexenyl Salicylate",
       "profile_name": "Cis-3-Hexenyl Salicylate",
       "current_stock_ids": [
-        "inventory:user-20261014:83d97fe9d76b6b88b0de"
+        "inventory:user-20261014:e1ba83cc3a6f3b21fac4"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -3188,7 +3188,7 @@
       "registry_name": "Alpha Damascone",
       "profile_name": "Alpha Damascone",
       "current_stock_ids": [
-        "inventory:user-20261014:c952b635118dc2d213ca",
+        "inventory:user-20261014:6f256d7890d9d7ee87b8",
         "inventory:v5:9ba563c19007b9f0eca5"
       ],
       "odt_present": true,
@@ -3214,7 +3214,7 @@
       "registry_name": "Frangipani Absolute",
       "profile_name": "Frangipani Absolute",
       "current_stock_ids": [
-        "inventory:user-20261014:75150e14b917c7d99736"
+        "inventory:user-20261014:34ebe3e29ab54389977c"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -3236,7 +3236,7 @@
       "registry_name": "Rose Otto Bulgarian",
       "profile_name": "Rose Otto Bulgarian",
       "current_stock_ids": [
-        "inventory:user-20261014:46a2dcb3b16a3139a9ed"
+        "inventory:user-20261014:11c48db303f2bda4e964"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -3258,7 +3258,7 @@
       "registry_name": "Magnolan",
       "profile_name": "Magnolan",
       "current_stock_ids": [
-        "inventory:user-20261014:f304097abc9602294c8b"
+        "inventory:user-20261014:edc0cfcf7b1cd9a4414e"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -3276,7 +3276,7 @@
       "registry_name": "Veloutone",
       "profile_name": "Veloutone",
       "current_stock_ids": [
-        "inventory:user-20261014:9ddc66f795490a8d59af"
+        "inventory:user-20261014:a45face733b87943ab3b"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -3294,7 +3294,7 @@
       "registry_name": "Phenyl Acetaldehyde",
       "profile_name": "Phenyl Acetaldehyde",
       "current_stock_ids": [
-        "inventory:user-20261014:bf8dddcdccc8a711e0a4"
+        "inventory:user-20261014:b850841f2361590737e4"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -3313,7 +3313,7 @@
       "registry_name": "Berry Hexanoate (berryflor)",
       "profile_name": "Berry Hexanoate (BerryFlor)",
       "current_stock_ids": [
-        "inventory:user-20261014:1c2a2d77ca614d91bda9"
+        "inventory:user-20261014:24438186fedc312d1ba6"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -3331,7 +3331,7 @@
       "registry_name": "Violet Leaf Absolute",
       "profile_name": "Violet Leaf Absolute",
       "current_stock_ids": [
-        "inventory:user-20261014:33118219cce8b21a909c"
+        "inventory:user-20261014:bac009b9192cd327b62b"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -3373,7 +3373,7 @@
       "profile_name": "Beta Ionone",
       "current_stock_ids": [
         "inventory:v5:f3291fcd7c33ce1abab8",
-        "inventory:user-20261014:503be0462cb0380bc989"
+        "inventory:user-20261014:ce8c2c86b5e36dcedf32"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -3399,7 +3399,7 @@
       "profile_name": "Beta Ionone",
       "current_stock_ids": [
         "inventory:v5:f3291fcd7c33ce1abab8",
-        "inventory:user-20261014:503be0462cb0380bc989"
+        "inventory:user-20261014:ce8c2c86b5e36dcedf32"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -3424,7 +3424,7 @@
       "registry_name": "Allyl Ionone",
       "profile_name": "Allyl Ionone",
       "current_stock_ids": [
-        "inventory:user-20261014:db4e0ef3c7a433f9bf5b"
+        "inventory:user-20261014:1893d5381bd24e37da8c"
       ],
       "odt_present": false,
       "missing_numeric_fields": [],
@@ -3490,8 +3490,8 @@
       "registry_name": "Alpha Irone",
       "profile_name": "Alpha Irone",
       "current_stock_ids": [
-        "inventory:user-20261014:01762b73c10bf8c1b95c",
-        "inventory:user-20261014:a0f11c2db6e4c11ec0d8"
+        "inventory:user-20261014:64e5772c2842e59a0a21",
+        "inventory:user-20261014:6dfbc44ba78f02075108"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -3512,7 +3512,7 @@
       "registry_name": "Orris Liquid",
       "profile_name": "Orris Liquid",
       "current_stock_ids": [
-        "inventory:user-20261014:7a0569f22ecc6ec8b33d"
+        "inventory:user-20261014:a07f7f8b656b1c4a2322"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -3549,7 +3549,7 @@
       "registry_name": "Dihydro Beta Ionone",
       "profile_name": "Dihydro Beta Ionone",
       "current_stock_ids": [
-        "inventory:user-20261014:3eace20dbf9efcf1666c"
+        "inventory:user-20261014:2107635ed0c3fdcedf1f"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -3676,7 +3676,7 @@
       "registry_name": "Sandalwood EO",
       "profile_name": "Sandalwood EO",
       "current_stock_ids": [
-        "inventory:user-20261014:fbe869a3ea83e449e589"
+        "inventory:user-20261014:e491a18edb085de29f63"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -3756,7 +3756,7 @@
       "registry_name": "Iso E Super",
       "profile_name": "Iso E Super",
       "current_stock_ids": [
-        "inventory:user-20261014:dcfdd163e0ef31310112"
+        "inventory:user-20261014:613a4a0a800582366ac8"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -3777,7 +3777,7 @@
       "registry_name": "Cashmeran",
       "profile_name": "Cashmeran",
       "current_stock_ids": [
-        "inventory:user-20261014:ed358a810642d165af92",
+        "inventory:user-20261014:d5a81e8ad85f9cf4ec02",
         "inventory:v5:0b5d75dffb251876ec11"
       ],
       "odt_present": true,
@@ -3799,7 +3799,7 @@
       "registry_name": "Cashmeran",
       "profile_name": "Cashmeran",
       "current_stock_ids": [
-        "inventory:user-20261014:ed358a810642d165af92",
+        "inventory:user-20261014:d5a81e8ad85f9cf4ec02",
         "inventory:v5:0b5d75dffb251876ec11"
       ],
       "odt_present": true,
@@ -3860,7 +3860,7 @@
       "registry_name": "Ambermax",
       "profile_name": "Ambermax",
       "current_stock_ids": [
-        "inventory:user-20261014:5f28d7cf67348855083e"
+        "inventory:user-20261014:358ead5ad998c7310704"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -3999,7 +3999,7 @@
       "registry_name": "Suederal",
       "profile_name": "Suederal",
       "current_stock_ids": [
-        "inventory:user-20261014:f38cbc6c8964af86fc82"
+        "inventory:user-20261014:c80e976969b4ab80ddb3"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -4024,7 +4024,7 @@
       "registry_name": "Suederal",
       "profile_name": "Suederal",
       "current_stock_ids": [
-        "inventory:user-20261014:f38cbc6c8964af86fc82"
+        "inventory:user-20261014:c80e976969b4ab80ddb3"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -4049,7 +4049,7 @@
       "registry_name": "Javanol",
       "profile_name": "Javanol",
       "current_stock_ids": [
-        "inventory:user-20261014:494f0c2192d3c86d5828",
+        "inventory:user-20261014:e4846ae23fd9b184875e",
         "inventory:v5:0f9059da6115d3fddcc3"
       ],
       "odt_present": true,
@@ -4105,7 +4105,7 @@
       "profile_name": "Ambrox Super",
       "current_stock_ids": [
         "inventory:user-20260924:36e0e28366f34673a242",
-        "inventory:user-20261014:bbfab8ab00650b0c2322",
+        "inventory:user-20261014:e436d9f30f7dee0f18c1",
         "inventory:user-20260902:9e69f9db20c45cfe37e6"
       ],
       "odt_present": true,
@@ -4177,7 +4177,7 @@
       "registry_name": "ambrofix crystals (solid)",
       "profile_name": null,
       "current_stock_ids": [
-        "inventory:user-20261014:e317541a7687c5a2dedd"
+        "inventory:user-20261014:22703a99f869f0b88477"
       ],
       "odt_present": false,
       "missing_numeric_fields": [],
@@ -4261,7 +4261,7 @@
       "registry_name": "Guaiacwood EO",
       "profile_name": "Guaiacwood EO",
       "current_stock_ids": [
-        "inventory:user-20261014:2e9603d04b8733265e6e"
+        "inventory:user-20261014:284432ea1e432cb0dc5b"
       ],
       "odt_present": false,
       "missing_numeric_fields": [
@@ -4325,7 +4325,7 @@
       "registry_name": "nagarmortha oil",
       "profile_name": "Cypriol EO",
       "current_stock_ids": [
-        "inventory:user-20261014:fc160f48e9a8cf7b7f15"
+        "inventory:user-20261014:3c9ade1a75d741288d33"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -4368,7 +4368,7 @@
       "registry_name": "Norlimbanol Dextro",
       "profile_name": "Norlimbanol Dextro",
       "current_stock_ids": [
-        "inventory:user-20261014:582de67652f7c175956f"
+        "inventory:user-20261014:d23f4160b3d1a5a5313d"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -4393,7 +4393,7 @@
       "registry_name": "Azarbre",
       "profile_name": "Azarbre",
       "current_stock_ids": [
-        "inventory:user-20261014:07e888263235c91e1b4c"
+        "inventory:user-20261014:e0632bedba20cde740ed"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -4409,7 +4409,7 @@
       "registry_name": "Kephalis",
       "profile_name": "Kephalis",
       "current_stock_ids": [
-        "inventory:user-20261014:b47e2cfdd0f3aa9ce43d"
+        "inventory:user-20261014:c9efc029d4a778e87728"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -4434,7 +4434,7 @@
       "registry_name": "Vetiveryl Acetate",
       "profile_name": "Vetiveryl Acetate",
       "current_stock_ids": [
-        "inventory:user-20261014:bf8dd000275351cf7874"
+        "inventory:user-20261014:a8eaf94cba977cd33b4d"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -4449,9 +4449,7 @@
       "text_status": "owned",
       "registry_name": "Amber Xtreme",
       "profile_name": "Amber Xtreme",
-      "current_stock_ids": [
-        "inventory:user-20260828:63ff264fb3c0ace5a990"
-      ],
+      "current_stock_ids": [],
       "odt_present": true,
       "missing_numeric_fields": [],
       "unresolved_scalar_disagreements": {
@@ -4496,7 +4494,7 @@
       "registry_name": "Cedryl Acetate",
       "profile_name": "Cedryl Acetate",
       "current_stock_ids": [
-        "inventory:user-20261014:9aa8a2defe49eed1ed6e"
+        "inventory:user-20261014:fbbb49b4a8c79e0341aa"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -4514,7 +4512,7 @@
       "registry_name": "Ambrocenide",
       "profile_name": "Ambrocenide",
       "current_stock_ids": [
-        "inventory:user-20261014:f064b596560c51a0f741"
+        "inventory:user-20261014:123dbfc2ff973a63beee"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -4558,7 +4556,7 @@
       "registry_name": "Galaxolide",
       "profile_name": "Galaxolide",
       "current_stock_ids": [
-        "inventory:user-20261014:e60285ee9709026f9a39"
+        "inventory:user-20261014:c1a7432cedb378b88138"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -4655,8 +4653,8 @@
       "registry_name": "Exaltolide",
       "profile_name": "Exaltolide",
       "current_stock_ids": [
-        "inventory:user-20261014:c3e34f4e9a104a67e9d6",
-        "inventory:user-20261014:46252c4d75d89f9e293c"
+        "inventory:user-20261014:91db147d74b9cfdcac83",
+        "inventory:user-20261014:c97f42ee71553515c55a"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -4696,7 +4694,7 @@
       "registry_name": "Ambrettolide",
       "profile_name": "Ambrettolide",
       "current_stock_ids": [
-        "inventory:user-20261014:f0a669f17db87805a592"
+        "inventory:user-20261014:407c260a4d32f8b65644"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -4755,7 +4753,7 @@
       "registry_name": "Ambrette Seed Absolute",
       "profile_name": "Ambrette Seed Absolute",
       "current_stock_ids": [
-        "inventory:user-20261014:703a419302b78bf901cd"
+        "inventory:user-20261014:c167c394d788b61adb65"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -4777,7 +4775,7 @@
       "registry_name": "Helvetolide",
       "profile_name": "Helvetolide",
       "current_stock_ids": [
-        "inventory:user-20261014:be16319b8fce94f0591f"
+        "inventory:user-20261014:bd35ff33431a499889e6"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -4795,7 +4793,7 @@
       "registry_name": "Hay Absolute",
       "profile_name": "hay absolute",
       "current_stock_ids": [
-        "inventory:user-20261014:4fe803744fcafd656f10"
+        "inventory:user-20261014:8d7408b6da9fa964bba8"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -4811,7 +4809,7 @@
       "registry_name": "Anisaldehyde",
       "profile_name": "Anisaldehyde",
       "current_stock_ids": [
-        "inventory:user-20261014:dca29f7a06518cc56289",
+        "inventory:user-20261014:7d965aa1a22f7f6891d7",
         "inventory:user-20260910:2c5b56eea4a137d247bf"
       ],
       "odt_present": true,
@@ -4833,9 +4831,9 @@
       "registry_name": "Ethyl Maltol",
       "profile_name": "Ethyl Maltol",
       "current_stock_ids": [
-        "inventory:user-20261014:333d36d14f038d1f211a",
+        "inventory:user-20261014:d1d29d7844bf4837308d",
         "inventory:user-20260910:f84e2dca4eb21dba87bc",
-        "inventory:user-20261014:ac879d696d98d0a47f08"
+        "inventory:user-20261014:2845a0bf4f0366ae8b1a"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -4959,7 +4957,7 @@
       "registry_name": "Coffee Absolute Grasse",
       "profile_name": "Coffee Absolute Grasse",
       "current_stock_ids": [
-        "inventory:user-20261014:676c22996f43ca3f78b9"
+        "inventory:user-20261014:2c5b66488bdf50fd55aa"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -4975,7 +4973,7 @@
       "registry_name": "2-Acetyl Pyrazine",
       "profile_name": "2-Acetyl Pyrazine",
       "current_stock_ids": [
-        "inventory:user-20261014:bd3da7d119e1c1bb87eb",
+        "inventory:user-20261014:71cb118cc107aca0c8bd",
         "inventory:v5:b140794ec92b53f83cdc"
       ],
       "odt_present": true,
@@ -5001,9 +4999,9 @@
       "registry_name": "Ethyl Maltol",
       "profile_name": "Ethyl Maltol",
       "current_stock_ids": [
-        "inventory:user-20261014:333d36d14f038d1f211a",
+        "inventory:user-20261014:d1d29d7844bf4837308d",
         "inventory:user-20260910:f84e2dca4eb21dba87bc",
-        "inventory:user-20261014:ac879d696d98d0a47f08"
+        "inventory:user-20261014:2845a0bf4f0366ae8b1a"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -5024,7 +5022,7 @@
       "registry_name": "Coumarin",
       "profile_name": "Coumarin",
       "current_stock_ids": [
-        "inventory:user-20261014:dcb287f39123ac4dc82f",
+        "inventory:user-20261014:a309afe26cd56abe361a",
         "inventory:user-20260907:f398c094444c12a7e0cf"
       ],
       "odt_present": true,
@@ -5041,7 +5039,7 @@
       "registry_name": "Coumarin",
       "profile_name": "Coumarin",
       "current_stock_ids": [
-        "inventory:user-20261014:dcb287f39123ac4dc82f",
+        "inventory:user-20261014:a309afe26cd56abe361a",
         "inventory:user-20260907:f398c094444c12a7e0cf"
       ],
       "odt_present": true,
@@ -5058,7 +5056,7 @@
       "registry_name": "Vanillin",
       "profile_name": "Vanillin",
       "current_stock_ids": [
-        "inventory:user-20261014:611a0cae972b39d33df1",
+        "inventory:user-20261014:208118e942f12a6a336e",
         "inventory:user-20260908:5d2a45323f258f29740d"
       ],
       "odt_present": true,
@@ -5075,7 +5073,7 @@
       "registry_name": "Ethyl Vanillin",
       "profile_name": "Ethyl Vanillin",
       "current_stock_ids": [
-        "inventory:user-20261014:bfb8850fe04cbb01e52f",
+        "inventory:user-20261014:60d7c96e3ee1b001a804",
         "inventory:v5:b86a9179d94cce1a072a"
       ],
       "odt_present": true,
@@ -5097,7 +5095,7 @@
       "registry_name": "Maple Lactone",
       "profile_name": "Maple Lactone",
       "current_stock_ids": [
-        "inventory:user-20261014:cbc35116002f39dbc53e"
+        "inventory:user-20261014:c17d829d116aff5e7f87"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -5163,7 +5161,7 @@
       "registry_name": "Methyl Laitone",
       "profile_name": "Methyl Laitone",
       "current_stock_ids": [
-        "inventory:user-20261014:1837ec95e8e363e54650"
+        "inventory:user-20261014:89338358434b7810d8e7"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -5181,7 +5179,7 @@
       "registry_name": "Benzoin Sumatra Resinoid",
       "profile_name": "Benzoin Sumatra Resinoid",
       "current_stock_ids": [
-        "inventory:user-20261014:2d98bca4114d3501c101"
+        "inventory:user-20261014:ff92de3cfb2ac623c8d0"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -5197,7 +5195,7 @@
       "registry_name": "Anisaldehyde",
       "profile_name": "Anisaldehyde",
       "current_stock_ids": [
-        "inventory:user-20261014:dca29f7a06518cc56289",
+        "inventory:user-20261014:7d965aa1a22f7f6891d7",
         "inventory:user-20260910:2c5b56eea4a137d247bf"
       ],
       "odt_present": true,
@@ -5219,7 +5217,7 @@
       "registry_name": "Gamma Decalactone",
       "profile_name": "Gamma Decalactone",
       "current_stock_ids": [
-        "inventory:user-20261014:0c8a96baf36d62fb5e0a"
+        "inventory:user-20261014:96aeebe18159ec6338e5"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -5328,8 +5326,8 @@
       "registry_name": "Allyl Amyl Glycolate",
       "profile_name": "Allyl Amyl Glycolate",
       "current_stock_ids": [
-        "inventory:user-20261014:193a0b9df537f53a19db",
-        "inventory:user-20261014:3f497a551339e271c3d1"
+        "inventory:user-20261014:62589ca1ff10cb686cd7",
+        "inventory:user-20261014:f54cd4df3f56bfd56339"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -5384,7 +5382,7 @@
       "registry_name": "Cocoa Absolute",
       "profile_name": "Cocoa Absolute",
       "current_stock_ids": [
-        "inventory:user-20261014:7eadf0707fa5fd17f08c"
+        "inventory:user-20261014:5238a0934f5301f943c2"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -5400,7 +5398,7 @@
       "registry_name": "Tonka Bean Absolute",
       "profile_name": "Tonka Bean Absolute",
       "current_stock_ids": [
-        "inventory:user-20261014:576108b1381389f57052"
+        "inventory:user-20261014:5e8c909ec4353b7cfa07"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -5416,7 +5414,7 @@
       "registry_name": "Cocoa CO2 Extract",
       "profile_name": "Cocoa CO2 Extract",
       "current_stock_ids": [
-        "inventory:user-20261014:45e8c0081e5c5d19770a"
+        "inventory:user-20261014:b47df1a553e2360e5df4"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -5448,7 +5446,7 @@
       "registry_name": "Opoponax Resinoid",
       "profile_name": "Opoponax Resinoid",
       "current_stock_ids": [
-        "inventory:user-20261014:7178afd1cbd4fd565f5e"
+        "inventory:user-20261014:b78261f7c3e88531f485"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -5464,7 +5462,7 @@
       "registry_name": "Myrrh EO",
       "profile_name": "Myrrh EO",
       "current_stock_ids": [
-        "inventory:user-20261014:7bece435451306773620"
+        "inventory:user-20261014:96cf577e48837bc2f92d"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -5480,7 +5478,7 @@
       "registry_name": "Gamma Octalactone",
       "profile_name": "Gamma Octalactone",
       "current_stock_ids": [
-        "inventory:user-20261014:15e94f86e42ef611d183"
+        "inventory:user-20261014:a38e427b62a0fb464f7b"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -5498,7 +5496,7 @@
       "registry_name": "Acetoin",
       "profile_name": "Acetoin",
       "current_stock_ids": [
-        "inventory:user-20261014:9bb64feae9154a8ed982"
+        "inventory:user-20261014:95eebc6eb434b3a931b5"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -5516,7 +5514,7 @@
       "registry_name": "Diethyl Malonate",
       "profile_name": "Diethyl Malonate",
       "current_stock_ids": [
-        "inventory:user-20261014:ffec6582aaffe8ace694"
+        "inventory:user-20261014:26b868b288748bdd39b3"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -5535,7 +5533,7 @@
       "registry_name": "Butyl Butyrate",
       "profile_name": "Butyl Butyrate",
       "current_stock_ids": [
-        "inventory:user-20261014:6ee6592da82e832fe1c7"
+        "inventory:user-20261014:90c4233d8c219772d213"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -5553,8 +5551,8 @@
       "registry_name": "Allyl Amyl Glycolate",
       "profile_name": "Allyl Amyl Glycolate",
       "current_stock_ids": [
-        "inventory:user-20261014:193a0b9df537f53a19db",
-        "inventory:user-20261014:3f497a551339e271c3d1"
+        "inventory:user-20261014:62589ca1ff10cb686cd7",
+        "inventory:user-20261014:f54cd4df3f56bfd56339"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -5579,7 +5577,7 @@
       "registry_name": "Fructone B",
       "profile_name": "Fructone B",
       "current_stock_ids": [
-        "inventory:user-20261014:ca9e6bf7aafa254e296d"
+        "inventory:user-20261014:fc617f50656afadee32f"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -5598,7 +5596,7 @@
       "registry_name": "Maltol",
       "profile_name": "Maltol",
       "current_stock_ids": [
-        "inventory:user-20261014:4cd37d8058c67a065bd2"
+        "inventory:user-20261014:98a9a15ff6ed21b95ab3"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -5616,7 +5614,7 @@
       "registry_name": "Maple Lactone",
       "profile_name": "Maple Lactone",
       "current_stock_ids": [
-        "inventory:user-20261014:cbc35116002f39dbc53e"
+        "inventory:user-20261014:c17d829d116aff5e7f87"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -5645,7 +5643,7 @@
       "registry_name": "Vanilla Absolute",
       "profile_name": "Vanilla Absolute",
       "current_stock_ids": [
-        "inventory:user-20261014:8a10ce3dbf8d16237d33"
+        "inventory:user-20261014:9f3145cf692f9fe0180d"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -5699,7 +5697,7 @@
       "registry_name": "Isobutyl Quinoline",
       "profile_name": "Isobutyl Quinoline",
       "current_stock_ids": [
-        "inventory:user-20261014:bb6dad4218feaa20b252"
+        "inventory:user-20261014:b92dafcdf64bb86e1b6b"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -5720,7 +5718,7 @@
       "registry_name": "Birch Tar Rectified",
       "profile_name": "Birch Tar Rectified",
       "current_stock_ids": [
-        "inventory:user-20261014:f5eda1c128e6212fca9e"
+        "inventory:user-20261014:7a008984ba0e1cac6ed2"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -5741,7 +5739,7 @@
       "registry_name": "Costus Olifac",
       "profile_name": "Costus Olifac",
       "current_stock_ids": [
-        "inventory:user-20261014:dbcb2bcf62437460ad76"
+        "inventory:user-20261014:0306c1b3c50eb6c2c5ed"
       ],
       "odt_present": false,
       "missing_numeric_fields": [
@@ -5763,8 +5761,8 @@
       "registry_name": "Cade Oil Rectified",
       "profile_name": "Cade Oil Rectified",
       "current_stock_ids": [
-        "inventory:user-20261014:04ec730cb470e41d1cf8",
-        "inventory:user-20261014:c855b323b4ee77ef0466"
+        "inventory:user-20261014:dc7062b52926a779f7f4",
+        "inventory:user-20261014:e779d7aa5acaf2f4c7c1"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -5785,7 +5783,7 @@
       "registry_name": "Guaiacol",
       "profile_name": "Guaiacol",
       "current_stock_ids": [
-        "inventory:user-20261014:08db15ad63958d992c96",
+        "inventory:user-20261014:31c892b3aa476b3b7fe0",
         "inventory:v5:628824df8d17bc68d6f0"
       ],
       "odt_present": true,
@@ -5880,7 +5878,7 @@
       "registry_name": "Skatole",
       "profile_name": "Skatole",
       "current_stock_ids": [
-        "inventory:user-20261014:5a3b9ccdf2e7f7c2d4aa"
+        "inventory:user-20261014:df7da2f9f9dcf6adb1d1"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -5896,7 +5894,7 @@
       "registry_name": "oakmoss absolute",
       "profile_name": "Oakmoss Absolute",
       "current_stock_ids": [
-        "inventory:user-20261014:c1592bb3a4ddc31d441d"
+        "inventory:user-20261014:f7f2300812efee278496"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -6071,7 +6069,7 @@
       "registry_name": "Ethyl Safranate",
       "profile_name": "Ethyl Safranate",
       "current_stock_ids": [
-        "inventory:user-20261014:fd29f9cf93031cca76ed"
+        "inventory:user-20261014:3910dff1c8aa8771ddfb"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -6092,8 +6090,8 @@
       "registry_name": "Eugenol",
       "profile_name": "Eugenol",
       "current_stock_ids": [
-        "inventory:user-20261014:87aa1b740dbd3bd569b5",
-        "inventory:user-20261014:57098bdb3651b4b7e0ae"
+        "inventory:user-20261014:9188ad7e0fa844a317b7",
+        "inventory:user-20261014:b5eebc281a6dd68df4fe"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -6114,8 +6112,8 @@
       "registry_name": "Eugenol",
       "profile_name": "Eugenol",
       "current_stock_ids": [
-        "inventory:user-20261014:87aa1b740dbd3bd569b5",
-        "inventory:user-20261014:57098bdb3651b4b7e0ae"
+        "inventory:user-20261014:9188ad7e0fa844a317b7",
+        "inventory:user-20261014:b5eebc281a6dd68df4fe"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -6157,7 +6155,7 @@
       "registry_name": "Clove EO (India)",
       "profile_name": "Clove EO (India)",
       "current_stock_ids": [
-        "inventory:user-20261014:2fe1cbf07051c22d8f94"
+        "inventory:user-20261014:386b0128f85ec10f3d4d"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -6187,7 +6185,7 @@
       "registry_name": "Cinnamaldehyde",
       "profile_name": "Cinnamaldehyde",
       "current_stock_ids": [
-        "inventory:user-20261014:ef64f24cb8090eb66777"
+        "inventory:user-20261014:a8504ce475fb9ced0eef"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -6245,7 +6243,7 @@
       "registry_name": "Lavender EO",
       "profile_name": "Lavender EO",
       "current_stock_ids": [
-        "inventory:user-20261014:b3e1714b571ab0a3e077"
+        "inventory:user-20261014:946237a7ff4ad35d5ce7"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -6298,7 +6296,7 @@
       "registry_name": "Lavender 40/42, Aroma&More",
       "profile_name": "Lavender 40/42, Aroma&More",
       "current_stock_ids": [
-        "inventory:user-20261014:b0877e9239504ed259aa"
+        "inventory:user-20261014:2a5b7f6d9cf1164e0f5b"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -6317,7 +6315,7 @@
       "registry_name": "spike lavender eo",
       "profile_name": "Spike Lavender EO",
       "current_stock_ids": [
-        "inventory:user-20261014:f666ec9d1fcdc0a42a9e"
+        "inventory:user-20261014:ccb1ddff93f7c5982798"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -6333,7 +6331,7 @@
       "registry_name": "beta-pinene",
       "profile_name": "Beta-Pinene",
       "current_stock_ids": [
-        "inventory:user-20261014:9f827f1794526791fe6f"
+        "inventory:user-20261014:b46f8c0b0afb7fbe7519"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -6429,7 +6427,7 @@
       "registry_name": "Basil EO (India, Ocimum Basilicum)",
       "profile_name": "Basil EO (India, Ocimum Basilicum)",
       "current_stock_ids": [
-        "inventory:user-20261014:2da3f57b6bec4aefb683"
+        "inventory:user-20261014:21d1334d008a84d55a67"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -6494,7 +6492,7 @@
       "registry_name": "Caryophyllene Acetate",
       "profile_name": "Caryophyllene Acetate",
       "current_stock_ids": [
-        "inventory:user-20261014:8409683521c6ad790416"
+        "inventory:user-20261014:46bd5391153986af6c81"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -6512,7 +6510,7 @@
       "registry_name": "Mate Absolute",
       "profile_name": "Mate Absolute",
       "current_stock_ids": [
-        "inventory:user-20261014:620ddfb08baf6cff2dd9"
+        "inventory:user-20261014:d3f13cc4ba7f6e625e6b"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -6534,7 +6532,7 @@
       "registry_name": "Methyl Diantilis",
       "profile_name": "Methyl Diantilis",
       "current_stock_ids": [
-        "inventory:user-20261014:4f72392ad18c05a82c23"
+        "inventory:user-20261014:5783ba778a1b4acbf849"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -6552,7 +6550,7 @@
       "registry_name": "Lavandin Absolute",
       "profile_name": "Lavandin Absolute",
       "current_stock_ids": [
-        "inventory:user-20261014:5d1cb5cbfff17aebf518"
+        "inventory:user-20261014:915da79c9cbc4b2db465"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -6574,7 +6572,7 @@
       "registry_name": "Safranal",
       "profile_name": "Saffranal",
       "current_stock_ids": [
-        "inventory:user-20261014:0fbf9a5bd28a86ba48b5"
+        "inventory:user-20261014:2c4cd181deb1d889225c"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -6593,7 +6591,7 @@
       "registry_name": "Champignol",
       "profile_name": "Champignol",
       "current_stock_ids": [
-        "inventory:user-20261014:dca579b068964b823aed"
+        "inventory:user-20261014:a8940669add5b42a954f"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -6637,7 +6635,7 @@
       "registry_name": "Butylated Hydroxytoluene (BHT) Antioxidant",
       "profile_name": "BHT",
       "current_stock_ids": [
-        "inventory:user-20261014:4f6ba1f8c3f8ad4953d2"
+        "inventory:user-20261014:0fec4a6d6a3c17cb4622"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -6653,7 +6651,7 @@
       "registry_name": "Melonal",
       "profile_name": "Melonal",
       "current_stock_ids": [
-        "inventory:user-20261014:ab4d18c6de19b539c881",
+        "inventory:user-20261014:b63f020af5588b63b2b6",
         "inventory:v5:191f4d7d23081503b30e"
       ],
       "odt_present": true,
@@ -6719,7 +6717,7 @@
       "registry_name": "Cassis Base 345B",
       "profile_name": "Cassis Base 345B",
       "current_stock_ids": [
-        "inventory:user-20261014:bda11c271be8e309c4e3"
+        "inventory:user-20261014:44ae89949773f8c3e4a9"
       ],
       "odt_present": true,
       "missing_numeric_fields": [],
@@ -6735,7 +6733,7 @@
       "registry_name": "Black Tea Base",
       "profile_name": "Black Tea Base",
       "current_stock_ids": [
-        "inventory:user-20261014:e10c6199a41b2c167a38"
+        "inventory:user-20261014:16717149e5885401d6b1"
       ],
       "odt_present": true,
       "missing_numeric_fields": [
@@ -6753,6 +6751,6 @@
     "Legacy quantitative proxies remain explicitly unverified; no observed liking, safety, stability or release claim.",
     "Historical formulas and embedded diagnostics were not regenerated."
   ],
-  "output_sha256": "ae04fc82d173ae529a3b79620a0c9ecdedefd9edd2e10c60628f6148c6f07e57",
-  "input_cache_sha256": "27cca5319876feb0e29fdfb7e2b8e0889da437530d572238c821d3124dd8c250"
+  "output_sha256": "708926555da94e62fd26f0de1b9aeeaf96373b0096d2c25d3f38a31a57286e91",
+  "input_cache_sha256": "ae04fc82d173ae529a3b79620a0c9ecdedefd9edd2e10c60628f6148c6f07e57"
 }
