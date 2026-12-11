@@ -79,8 +79,9 @@ def test_retired_liquids_and_depleted_stocks_do_not_reappear():
     assert not names.intersection(
         {"Ambrofix", "Tonalide", "Musk Ketone", "Polysantol", "Nagamortha Oil"}
     )
-    # Kenny used up the Ambrofix Crystals on 2026-10-29 ("ambrofi\ i5 out", STK-232).
-    assert "Ambrofix Crystals" not in names
+    # Kenny used up the Ambrofix Crystals on 2026-10-29 ("ambrofi\ i5 out", STK-232); a new
+    # PerfumersWorld bottle arrived on 11 Dec 2026 (STK-256), so it is owned again.
+    assert "Ambrofix Crystals" in names
     kephalis = next(s for s in inventory.materialize_current_inventory().stocks
                     if s.identity_name == "Kephalis")
     # Kenny released Kephalis from its intake hold on 2026-10-14 (neat).
@@ -198,7 +199,9 @@ def test_runtime_odt_numeric_map_is_unchanged():
     # (UNVERIFIED analogue estimate); without those three the digest is 3bf88c1a….
     # 2026-11-27 (new Muscone stock, SOURCED_ODT_BATCH_2026_11_27): muscone 0.46 ((R)-muscone,
     # Ahmed et al. PNAS 2018); without it the digest is 88c72690….
-    assert digest == "cdce27c1612047edebdde7d61396a1fff904dc341e75c5e6b91c147af7c48554"
+    # 2026-12-11 (new stock, SOURCED_ODT_BATCH_2026_12_11): sotolon 0.00382 (Blank & Schieberle 1993),
+    # allyl caproate 24.8 and globanone 103.4 (Symrise data sheets); without them the digest is cdce27c1….
+    assert digest == "16fcf200aac307c13a1666c62bca38fe93774591efbed62ce68c8c9260dbc5e9"
     # The receipt adds explicit unknowns; none is a measured threshold.
     assert all(row["odt_air"] is None and row["odt_eth"] is None
                for row in _INVENTORY_ODT_UNAVAILABLE_20261007.values())
@@ -292,6 +295,8 @@ def test_physical_stock_identity_and_mixture_firewall():
     # 2026-10-08 overlay retires the duplicate Tobacco row: one stock remains.
     assert by_name["Tobacco Absolute"]["dilution_pct"] == 0.1
     assert by_name["Tobacco Absolute"]["quantitative_stock_ready"] is True
+    # 2026-12-10: a new neat bottle (STK-252) sits beside the 10% in DPG again, so the
+    # identity has two strengths and no single quantitative stock.
     for name in ("Exaltolide",):
         assert by_name[name]["dilution_pct"] is None
         assert by_name[name]["quantitative_stock_ready"] is False

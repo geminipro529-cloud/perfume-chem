@@ -76,8 +76,9 @@ def test_mimosa_is_released_by_the_owner_use_as_is_decision() -> None:
 
 # Cedrat FCF Sicilian and Geranyl Acetate were cleared on 2026-10-15 and Hedione HC on 2026-10-27
 # (MySkinRecipes lot X6K6NQ, STK-178). The last three were cleared on the 2026-10-28 "Clear on order
-# evidence" card (v26 STK-210, STK-214, STK-216; Spike Lavender is from Chemipan).
-@pytest.mark.parametrize("identity_name", ["Ethyl Linalool", "Spike Lavender EO", "Linalool Oxide"])
+# evidence" card (v26 STK-210, STK-214, STK-216; Spike Lavender is from Chemipan). Ethyl Linalool
+# (STK-210) was used up on 2026-12-11.
+@pytest.mark.parametrize("identity_name", ["Spike Lavender EO", "Linalool Oxide"])
 def test_exact_neat_products_are_materialized_and_cleared_on_order_evidence(
     identity_name: str,
 ) -> None:

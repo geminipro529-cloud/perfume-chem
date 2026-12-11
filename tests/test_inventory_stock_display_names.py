@@ -125,13 +125,14 @@ def test_ethyl_maltol_is_one_identity_at_two_strengths() -> None:
     assert {(s.identity_name, s.dilution) for s in maltol} == {
         ("Ethyl Maltol", 0.01),
         ("Ethyl Maltol", 0.1),
+        ("Ethyl Maltol", 1.0),  # neat crystals, 11 Dec 2026 (STK-258)
     }
     personal = materialize_personal_inventory().stocks
     assert not any("1% +" in f"{s.name}|{s.identity_name}" for s in personal)
 
     candidates, _inventory, known = _load_candidates(())
     composer = [c for c in candidates if "ethyl maltol" in c.stock.name.casefold()]
-    assert {c.stock.dilution for c in composer} == {0.01, 0.1}
+    assert {c.stock.dilution for c in composer} == {0.01, 0.1, 1.0}
     # Two strengths of one material, not two materials.
     assert {_selection_identity(c) for c in composer} == {"ethyl maltol"}
     assert not any("1% +" in value for value in known)

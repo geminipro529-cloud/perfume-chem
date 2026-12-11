@@ -538,6 +538,63 @@
   notes: MySkinRecipes order 2199505 extract diluted by mass to 5% in DPG by the user; species, extraction solvent and strength of the supplied extract not asserted.
   provenance:
     user_stock_dilution: data/governance/inventory_user_authority_overlay_20261014_paradisamide_caryophyllene_acetate_woods.json
+- canonical_name: Majantol
+  aliases:
+  - Majantol neat
+  - Lily Propanol
+  - Lily Propanol, Majantol
+  - 2,2-Dimethyl-3-(3-tolyl)propan-1-ol
+  - 2,2-Dimethyl-3-(3-methylphenyl)propanol
+  cas: '103694-68-4'
+  smiles: Cc1cccc(CC(C)(C)CO)c1
+  inchikey:
+  mw_g_mol: 178.28
+  density_25c_g_ml: 0.957
+  logp: 3.4
+  functional_groups:
+  - alcohol
+  - aromatic
+  chirality:
+  vp_25c_pa: 4.1
+  vp_source: measured_20C_converted  # NIST, EPI, PubChem_exp, PubChem_pred, ingredient_intelligence, UNKNOWN
+  antoine:
+  dhvap_kj_mol:
+  kaw_eff:
+  hsp:
+  odt_air_ppb:
+  odt_eth_ppm:
+  stevens_n:
+  or_targets: []
+  trp_targets:
+  hedonic_valence:
+  ifra_max_pct_edp: 1.7
+  user_stock_dilution: neat
+  user_in_inventory: true
+  supplier:
+    perfumersworld_sku:
+    perfumersworld_price_usd_per_g:
+    perfumersworld_form:
+    perfumersworld_snapshot_date:
+    other:
+      myskinrecipes_product: Lily Propanol, Majantol
+      myskinrecipes_order: '2206838'
+      myskinrecipes_pack: 5 g
+      myskinrecipes_lot: 81AYNQ
+  families:
+  - floral materials
+  - muguet
+  character: 'MySkinRecipes COA (lot 81AYNQ): "Fresh and soft floral". The Good Scents Company (rw1020401, lily propanol / majantol, Symrise): floral lily of the valley, green, tropical'
+  notes: 'Majantol (Symrise), 2,2-dimethyl-3-(3-methylphenyl)propan-1-ol, a muguet alcohol. Kenny''s bottle is MySkinRecipes "Lily Propanol, Majantol", 5 g, order #2206838 (lot 81AYNQ, MFG 13 Dec 2025, expiry 13 Dec 2027; COA appearance "colorless to light yellow liquid", purity 99-100 % by GC), owned neat since 10 Dec 2026 (overlay STK-253). Melting point: only an EPI Suite estimate (51 C, RIFM) and Symrise''s sheet says "colorless liquid to solid", so a bottle can crystallise when cold; his COA says liquid. Boiling point 531.7 K and flash point 132 C (RIFM). IFRA 51st Amendment Standard (Amendment 49, 2020): RESTRICTION / SPECIFICATION, Category 4 1.7 %, total chlorine at most 25 ppm in the raw material; driver dermal sensitization and systemic toxicity. No air odour threshold found (HOLD): the gate shows UNKNOWN until one is sourced.'
+  provenance:
+    cas: 'IFRA Standard 2,2-Dimethyl-3-(3-tolyl)propan-1-ol, CAS 103694-68-4, synonyms include "Majantol (commercial name)", https://d3t14p1xronwr0.cloudfront.net/docs/standards/IFRA_STD_032.pdf (read 10 Dec 2026); MySkinRecipes COA for order #2206838 (CAS 103694-68-4); The Good Scents Company rw1020401, https://www.thegoodscentscompany.com/data/rw1020401.html'
+    smiles: 'Structure of 2,2-dimethyl-3-(3-methylphenyl)propan-1-ol (C12H18O) as named in the IFRA Standard above'
+    mw_g_mol: 'RIFM fragrance ingredient safety assessment, 2,2-dimethyl-3-(3-methylphenyl)propanol, CAS 103694-68-4 (Api et al., Food Chem Toxicol 2019, doi:10.1016/j.fct.2019.110650), https://fragrancematerialsafetyresource.elsevier.com/sites/default/files/103694-68-4.pdf: C12H18O, 178.28'
+    density_25c_g_ml: 'The Good Scents Company rw1020401 (https://www.thegoodscentscompany.com/data/rw1020401.html): specific gravity 0.955 to 0.965 at 25 C; midpoint 0.960 x 0.99705 (water at 25 C) = 0.957 g/mL (repo convention for a supplier range)'
+    logp: 'MEASURED: RIFM safety assessment above, log Pow 3.40 (RIFM, 2001); EPI Suite estimate 3.48 not used'
+    vp_25c_pa: 'MEASURED at 20 and 40 C: RIFM safety assessment above (RIFM, 1987k), 2.8e-2 hPa at 293.15 K and 12.1e-2 hPa at 313.15 K (both corrected) = 2.8 Pa and 12.1 Pa. Interpolated to 25 C by Clausius-Clapeyron through those two measured points (dHvap 55.9 kJ/mol from their slope): 2.8 x exp(6718 x (1/293.15 - 1/298.15)) = 4.1 Pa. EPI Suite gives 0.000335 mm Hg (0.045 Pa) at 25 C, an estimate not used. Loaded 2026-12-10 (stock thread).'
+    ifra_max_pct_edp: 'IFRA Standard IFRA_STD_032 (Amendment 49, 2020): "Category 4 1.7 %", https://d3t14p1xronwr0.cloudfront.net/docs/standards/IFRA_STD_032.pdf (read 10 Dec 2026)'
+    character: 'MySkinRecipes COA for order #2206838, lot 81AYNQ (emailed "COA/MSDS/Vegan/Halal : 2206838", 9 Dec 2026 11:23 UTC); The Good Scents Company rw1020401; RIFM safety assessment above ("colorless to pale yellow clear oily liquid")'
+    user_in_inventory: 'overlay INV-USER-20261014-STK-253 (Kenny, 10 Dec 2026: "Exaltolide, carbinol muguet, and majantol is in")'
 - canonical_name: Male Concentratem
   aliases:
   - Male ConcentrateM

@@ -87,7 +87,11 @@ def test_aag_is_owned_only_as_10pct_in_dpg():
         s for s in parse_current_inventory(unique=False)
         if s.status == "owned" and "amyl glycolate" in (s.identity_name or s.name).casefold()
     ]
-    assert [(s.dilution, s.carrier, s.fraction_basis) for s in stocks] == [(0.1, "dpg", "mass_fraction")]
+    # 11 Dec 2026: a new neat PerfumersWorld bottle (STK-259) sits beside the 10% in DPG.
+    assert sorted((s.dilution, s.carrier, s.fraction_basis) for s in stocks) == [
+        (0.1, "dpg", "mass_fraction"),
+        (1.0, "", "neat"),
+    ]
 
 
 def test_aag_labels_bind_to_the_10pct_stock():

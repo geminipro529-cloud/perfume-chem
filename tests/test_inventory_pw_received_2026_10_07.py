@@ -31,10 +31,10 @@ def test_received_order_totals_and_all_stock_forms_are_visible() -> None:
     # Received bottles Kenny has since used up: Ambrofix Crystals on 2026-10-29 (STK-232)
     # and Orris Butter 10% in DPG on 2026-11-02 (STK-077).
     # The neat Allyl Amyl Glycolate is not owned since 2026-11-27 (STK-157): his only AAG is 10% in DPG.
+    # Ambrofix Crystals and neat Allyl Amyl Glycolate ran out (STK-232, STK-157) and came back as new
+    # PerfumersWorld bottles on 11 Dec 2026 (STK-256, STK-259), so their identities are visible again.
     used_up = {
-        normalize_name("Ambrofix Crystals"),
         normalize_name("Orris Concrete Orris Butter"),
-        normalize_name("Allyl Amyl Glycolate"),
     }
     for row in receipt["records"]:
         visible = any(

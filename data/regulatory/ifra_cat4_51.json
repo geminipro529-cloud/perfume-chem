@@ -329,6 +329,23 @@
         "any other CAS number(s) used to identify this fragrance ingredient should be considered in scope as well."
       ]
     },
+    "IFRA_STD_032": {
+      "name": "2,2-Dimethyl-3-(3-tolyl)propan-1-ol",
+      "cas": [
+        "103694-68-4"
+      ],
+      "kind": "restriction_specification",
+      "amendment": "2020 (Amendment 49)",
+      "cat4_limit_pct": 1.7,
+      "cat4_quote": "Category 4 1.7 %",
+      "url": "https://d3t14p1xronwr0.cloudfront.net/docs/standards/IFRA_STD_032.pdf",
+      "notes": [
+        "The scope of this Standard includes, but is not limited to the CAS number(s) indicated above;",
+        "any other CAS number(s) used to identify this fragrance ingredient should be considered in scope as well.",
+        "FRAGRANCE INGREDIENT SPECIFICATION: 2,2-Dimethyl-3-(3-tolyl)propan-1-ol should only be used as a fragrance ingredient if traces of organochlorine compounds are restricted. Total Chlorine, which can be measured by Atomic Absorption Spectroscopy, must not exceed 25 ppm in the raw material.",
+        "CONTRIBUTIONS FROM OTHER SOURCES: NONE TO CONSIDER BEYOND TRACES"
+      ]
+    },
     "IFRA_STD_035": {
       "name": "Eugenol",
       "cas": [
@@ -1387,6 +1404,28 @@
       "url": "https://d3t14p1xronwr0.cloudfront.net/docs/standards/IFRA_STD_248.pdf",
       "notes": [
         "The scope of this Standard includes, but is not limited to the CAS number(s) indicated above; any other CAS number(s) used to identify this fragrance ingredient should be considered in scope as well."
+      ]
+    },
+    "IFRA_STD_250": {
+      "name": "Cyclohexadecenone",
+      "cas": [
+        "3100-36-5",
+        "88642-03-9",
+        "5365-06-0",
+        "2550-59-6",
+        "5120-20-7",
+        "854373-71-0",
+        "854373-70-9"
+      ],
+      "kind": "restriction",
+      "amendment": "2023 (Amendment 51)",
+      "cat4_limit_pct": 4.3,
+      "cat4_quote": "Category 4 4.3 %",
+      "url": "https://d3t14p1xronwr0.cloudfront.net/docs/standards/IFRA_STD_250.pdf",
+      "notes": [
+        "Synonyms include Globanone (commercial name) and Aurelione (commercial name).",
+        "Implementation: for new creation March 30, 2024; for existing creation October 30, 2025.",
+        "CONTRIBUTIONS FROM OTHER SOURCES: NONE TO CONSIDER BEYOND TRACES"
       ]
     },
     "IFRA_STD_252": {
@@ -5159,6 +5198,67 @@
         "10403-00-6"
       ],
       "verified_on": "2026-11-27"
+    },
+    "Majantol": {
+      "status": "restricted",
+      "standard": "IFRA_STD_032",
+      "aliases": [
+        "Lily Propanol",
+        "Lily Propanol, Majantol",
+        "Majantol neat",
+        "2,2-Dimethyl-3-(3-tolyl)propan-1-ol",
+        "2,2-Dimethyl-3-(3-methylphenyl)propanol"
+      ],
+      "note": "Majantol (Symrise) is the IFRA Standard's own commercial name for 2,2-dimethyl-3-(3-tolyl)propan-1-ol, CAS 103694-68-4 (Standard synonyms also: Linlan alcohol, Muguetol B). RESTRICTION / SPECIFICATION, Amendment 49 (2020), implementation 10 Feb 2021 (new) / 10 Feb 2022 (existing): Category 4 1.7 %; total chlorine at most 25 ppm in the raw material. The PDF's title metadata reads 'Acetyl Isovaleryl' but its content is this Standard. Kenny's bottle: MySkinRecipes 'Lily Propanol, Majantol' (order #2206838, lot 81AYNQ), new stock STK-253; its COA does not report chlorine.",
+      "source_url": "https://d3t14p1xronwr0.cloudfront.net/docs/standards/IFRA_STD_032.pdf",
+      "cas": [
+        "103694-68-4"
+      ],
+      "verified_on": "2026-12-10"
+    },
+    "Globanone": {
+      "status": "restricted",
+      "standard": "IFRA_STD_250",
+      "aliases": [
+        "Globanone 50%",
+        "Globanone 50% in DPG",
+        "Cyclohexadecenone",
+        "Cyclohexadec-8-en-1-one"
+      ],
+      "note": "Globanone (Symrise) is named in IFRA_STD_250 Cyclohexadecenone (CAS 3100-36-5 in its list): RESTRICTION, Amendment 51 (2023), Category 4 4.3 %. Kenny's stock is 50% in DPG (STK-255), so the bottle can be at most 8.6 % of a Category 4 product if the 50% is w/w. Simple Scents DIY's page says it is 'not restricted for the 51th amendment'; that is wrong. The limit applies to the cyclohexadecenone content.",
+      "source_url": "https://d3t14p1xronwr0.cloudfront.net/docs/standards/IFRA_STD_250.pdf",
+      "cas": [
+        "3100-36-5"
+      ],
+      "verified_on": "2026-12-11"
+    },
+    "Allyl Caproate": {
+      "status": "specification",
+      "standard": "IFRA_STD_188",
+      "aliases": [
+        "Allyl Hexanoate"
+      ],
+      "note": "Allyl ester: in scope of the Allyl esters specification, free allyl alcohol in the ester must be below 0.1 %; no Category 4 limit of its own. Kenny's bottle: PerfumersWorld 4FC02995 (STK-260); its certificate was not read for free allyl alcohol.",
+      "source_url": "https://d3t14p1xronwr0.cloudfront.net/docs/standards/IFRA_STD_188.pdf",
+      "cas": [
+        "123-68-2"
+      ],
+      "verified_on": "2026-12-11"
+    },
+    "Sotolon": {
+      "status": "no_standard",
+      "standard": null,
+      "aliases": [
+        "Caramel Furanone",
+        "Caramel Furanone 0.03%",
+        "Caramel Furanone 0.03% in DPG"
+      ],
+      "note": "Sotolon (3-hydroxy-4,5-dimethylfuran-2(5H)-one, CAS 28664-35-9) has no IFRA 51st Amendment Standard; the index's furanone entry 3658-77-3 is furaneol, a different compound. PerfumersWorld's IFRA certificate for Caramel Furanone 0.03% (5VE14324) allows 25.0 % in Category 4. Kenny's stock STK-261. Checked by the stock thread, 11 Dec 2026.",
+      "source_url": "https://ifrafragrance.org/docs/default-source/51st-amendment/ifra-51st-amendment---index-of-ifra-standards.pdf",
+      "cas": [
+        "28664-35-9"
+      ],
+      "verified_on": "2026-12-11"
     }
   },
   "group_rules": [
