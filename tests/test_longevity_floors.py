@@ -248,7 +248,7 @@ def test_the_active_floor_moves_volume_from_the_diluted_rows_to_the_neat_ones(
         _choice("Neroli EO", 0.1, share=.30, cap=.30),
         _choice("Hedione", share=.10, cap=.30, function="structure"),
         _choice("Cedarwood Virginia", share=.10, cap=.30, function="structure"),
-        _choice("Habanolide", share=.10, cap=.30, function="fixative"),
+        _choice("Romandolide", share=.10, cap=.30, function="fixative"),
     ]
     holds: list[str] = []
     before = _composed(choices, [])
@@ -333,7 +333,7 @@ _TWICE_GIVING_DONORS = {
             ("Linalool", 1.0, .10, .10, "modifier", False),
             ("Hedione", 1.0, .05, .05, "structure", False),
             ("Cedarwood Virginia", 1.0, .05, .05, "structure", False),
-            ("Habanolide", 1.0, .05, .05, "structure", False),
+            ("Romandolide", 1.0, .05, .05, "structure", False),
         ],
         {0: 5000, 1: 400, 2: 200, 3: 200, 4: 200},
         1,

@@ -311,6 +311,8 @@ def test_v26_is_current_and_pinned_to_v25_and_live_inventory() -> None:
         "There is no more ethyl linalool",
         # 2026-12-11 22:21 UTC: Jasmine Sambac Absolute 10% in DPG used up (STK-062 edited in place).
         "There is no more jasmine sambac",
+        # 2026-12-12 23:10 UTC: Habanolide used up (STK-263 retires V5 row 126).
+        "There is no more Habanolide",
     ]
     superseded = [
         "INV-USER-20260830-010",
@@ -403,7 +405,7 @@ def test_v26_is_current_and_pinned_to_v25_and_live_inventory() -> None:
         NEAT_NEROLI_NOT_OWNED,
         *ADDED_20261015,
         *ADDED_20261015_PM,
-        *(f"INV-USER-20261014-STK-{n:03d}" for n in range(35, 263)),
+        *(f"INV-USER-20261014-STK-{n:03d}" for n in range(35, 264)),
     ]
     retired = {r["record_id"] for r in overlay["retired_records"]}
     assert set(superseded) <= retired

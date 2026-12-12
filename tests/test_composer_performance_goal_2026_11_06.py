@@ -72,9 +72,9 @@ def test_the_performance_pass_lifts_long_lasting_stocks_by_the_bonus() -> None:
         steered = _scores(role)
     finally:
         solver._PERFORMANCE_PASS.reset(token)
-    # Habanolide is long-lasting (the gate's VP under 0.1 Pa); Linalool is not.
-    habanolide = ("Habanolide", 1.0)
-    assert steered[habanolide] - plain[habanolide] == pytest.approx(solver._PERFORMANCE_BONUS)
+    # Romandolide is long-lasting (the gate's VP under 0.1 Pa); Linalool is not.
+    romandolide = ("Romandolide", 1.0)
+    assert steered[romandolide] - plain[romandolide] == pytest.approx(solver._PERFORMANCE_BONUS)
     linalool = next((key for key in plain if key[0] == "Linalool"), None)
     if linalool is not None and linalool in steered:
         assert steered[linalool] == plain[linalool]

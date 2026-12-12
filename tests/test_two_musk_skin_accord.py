@@ -111,16 +111,16 @@ def test_fast_iris_musk_brief_builds_a_two_musk_skin_accord():
 
 
 def test_second_musk_needs_a_distinct_musk_role():
-    habanolide = _capability("Habanolide")
-    state = _placed(("facet_skin_musk", habanolide))
+    romandolide = _capability("Romandolide")
+    state = _placed(("facet_skin_musk", romandolide))
     brassylate = _capability("Ethylene Brassylate")
     # Both are fixative-role veil musks: the second adds nothing distinct.
-    assert fs._musk_role(brassylate) == fs._musk_role(habanolide)
+    assert fs._musk_role(brassylate) == fs._musk_role(romandolide)
     assert _reason(brassylate, "facet_skin_musk__accord_1", state).startswith(
         "one-musk rule (same musk role"
     )
     ambrettolide = _capability("Ambrettolide", .1)
-    assert fs._musk_role(ambrettolide) != fs._musk_role(habanolide)
+    assert fs._musk_role(ambrettolide) != fs._musk_role(romandolide)
     assert _reason(ambrettolide, "facet_skin_musk__accord_1", state) is None
 
 
@@ -129,17 +129,18 @@ def test_a_third_musk_is_refused_at_the_gates_limit():
         ("facet_skin_musk", _capability("Ambrettolide", .1)),
         ("facet_skin_musk__accord_1", _capability("Ethylene Brassylate")),
     )
-    assert _reason(_capability("Habanolide"), "facet_skin_musk__accord_2", state) == (
+    assert _reason(_capability("Romandolide"), "facet_skin_musk__accord_2", state) == (
         "musk limit (two musks already)"
     )
 
 
 @pytest.mark.parametrize("role_id", ["base_wood_layer", "heart_to_base_link"])
 def test_guard_a_second_musk_outside_the_musk_accord_keeps_the_one_musk_rule(role_id):
-    # Habanolide's role differs from Ambrettolide's, and it carries both
-    # roles' own descriptors: only the place refuses it.
+    # Exaltolide's role differs from Ambrettolide's, and it carries both
+    # roles' own descriptors: only the place refuses it.  (Habanolide was the
+    # example until it was used up on 2026-12-12, STK-263.)
     state = _placed(("facet_skin_musk", _capability("Ambrettolide", .1)))
-    assert _reason(_capability("Habanolide"), role_id, state) == "one-musk rule"
+    assert _reason(_capability("Exaltolide"), role_id, state) == "one-musk rule"
 
 
 def test_a_musk_with_no_recorded_role_is_refused_as_the_second_musk():
@@ -188,7 +189,7 @@ def test_deep_compose_brief_asking_for_one_musk_keeps_one():
 
 
 def test_fast_iris_musk_brief_leads_with_a_fixative_musk_over_the_character_musk():
-    """The owner's pattern: the bulk musk is a fixative-role one (Habanolide,
+    """The owner's pattern: the bulk musk is a fixative-role one (Romandolide,
     Ethylene Brassylate) and the character musk (Ambrettolide) sits below it."""
 
     by_slot = {row["slot"]: row for row in _fast_iris_musk_rows()}
@@ -203,16 +204,16 @@ def test_fast_iris_musk_brief_leads_with_a_fixative_musk_over_the_character_musk
 
 
 def test_character_musk_is_held_under_a_fixative_lead():
-    habanolide = _capability("Habanolide")
+    romandolide = _capability("Romandolide")
     ambrettolide = _capability("Ambrettolide", .1)
     lead_role, support_role = _roles()["facet_skin_musk"], _roles()["facet_skin_musk__accord_1"]
-    ranked = [(15.0, ambrettolide), (12.0, habanolide)]
+    ranked = [(15.0, ambrettolide), (12.0, romandolide)]
     # The lead of a musk note takes the fixative-role musk ...
-    assert fs._fixative_musk_leads(ranked, lead_role, single_musk=False) == [(12.0, habanolide)]
+    assert fs._fixative_musk_leads(ranked, lead_role, single_musk=False) == [(12.0, romandolide)]
     # ... unless the brief asks for one musk, which keeps the best-matched one.
     assert fs._fixative_musk_leads(ranked, lead_role, single_musk=True) == ranked
     # The better-matched character musk is then held at its lead's score, not dropped.
-    state = _placed(("facet_skin_musk", habanolide))
-    state = replace(state, assignments=((lead_role, habanolide, 12.0),))
+    state = _placed(("facet_skin_musk", romandolide))
+    state = replace(state, assignments=((lead_role, romandolide, 12.0),))
     out = fs._rank_for_state([(15.0, ambrettolide)], support_role, state, avoid=(), allow_multiple_musks=False)
     assert out == [(12.0, ambrettolide)]

@@ -116,3 +116,13 @@ def test_jasmine_sambac_is_used_up() -> None:
     assert record["source_quote"] == "There is no more jasmine sambac"
     assert record["used_up_stock"]["fraction"] == 0.1
     assert not [m for m in parse_current_inventory() if "sambac" in m.identity_name.lower() and m.status == "owned"]
+
+
+def test_habanolide_is_used_up() -> None:
+    # Kenny, 12 Dec 2026 23:10:36 UTC (relayed to the Stock data thread): "There is no more
+    # Habanolide". His only bottle was the neat PerfumersWorld 3XA09821 on V5 row 126.
+    record = _records()["INV-USER-20261014-STK-263"]
+    assert (record["canonical_name"], record["state"], record["stock"]) == ("Habanolide", "NOT_OWNED", None)
+    assert record["source_quote"] == "There is no more Habanolide"
+    habanolide = [m for m in parse_current_inventory() if m.identity_name == "Habanolide"]
+    assert [(m.status, m.stock_id) for m in habanolide] == [("gap", "requirement:v5:r126")]
