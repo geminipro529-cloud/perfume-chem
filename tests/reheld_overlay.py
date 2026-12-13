@@ -49,7 +49,11 @@ def use_overlay_without(monkeypatch: pytest.MonkeyPatch, tmp_path: Path, record_
 
 # Kenny used up his neat Ambrettolide on 2026-10-29 ("I want it in, also ambrettolide is finished", STK-233).
 # Tests of musk logic and of the 8 Oct neat-Ambrettolide record replay the overlay with that bottle still owned.
-AMBRETTOLIDE_USED_UP = {"INV-USER-20261014-STK-233": "INV-USER-20261008-AMBNEAT-001"}
+# His new neat bottle of 11 Dec 2026 (STK-254) is dropped too, so the replay holds the 8 Oct bottle alone.
+AMBRETTOLIDE_USED_UP = {
+    "INV-USER-20261014-STK-233": "INV-USER-20261008-AMBNEAT-001",
+    "INV-USER-20261014-STK-254": None,
+}
 
 
 def use_neat_ambrettolide(monkeypatch: pytest.MonkeyPatch, tmp_path: Path) -> None:

@@ -248,7 +248,7 @@ def test_the_active_floor_moves_volume_from_the_diluted_rows_to_the_neat_ones(
         _choice("Neroli EO", 0.1, share=.30, cap=.30),
         _choice("Hedione", share=.10, cap=.30, function="structure"),
         _choice("Cedarwood Virginia", share=.10, cap=.30, function="structure"),
-        _choice("Habanolide", share=.10, cap=.30, function="fixative"),
+        _choice("Romandolide", share=.10, cap=.30, function="fixative"),
     ]
     holds: list[str] = []
     before = _composed(choices, [])
@@ -333,7 +333,7 @@ _TWICE_GIVING_DONORS = {
             ("Linalool", 1.0, .10, .10, "modifier", False),
             ("Hedione", 1.0, .05, .05, "structure", False),
             ("Cedarwood Virginia", 1.0, .05, .05, "structure", False),
-            ("Habanolide", 1.0, .05, .05, "structure", False),
+            ("Romandolide", 1.0, .05, .05, "structure", False),
         ],
         {0: 5000, 1: 400, 2: 200, 3: 200, 4: 200},
         1,
@@ -383,10 +383,12 @@ def test_the_amber_base_rows_are_left_alone_by_the_floor_step(plain_caps: dict[s
     # 10% layer would give it.
     amber_lead = _choice("Ambrox Super", 0.25, share=.20, cap=.22, function="structure",
                          role_id="facet_amber_mineral")
-    amber_layer = _choice("Amber Xtreme", 0.1, share=.10, cap=.10, function="structure",
+    # 2026-12-11: Amber Xtreme 10% in DEP is used up (STK-262); Ambrocenide 10% is the owned
+    # 10% amber layer.
+    amber_layer = _choice("Ambrocenide", 0.1, share=.10, cap=.10, function="structure",
                           role_id="base_amber_layer")
     assert planner._is_low_vp_row(amber_lead) is True
-    assert _in_a_heavy_base("Amber Xtreme") >= planner.LASTING_FRACTION_MIN
+    assert _in_a_heavy_base("Ambrocenide") >= planner.LASTING_FRACTION_MIN
     choices = [
         amber_lead,
         amber_layer,

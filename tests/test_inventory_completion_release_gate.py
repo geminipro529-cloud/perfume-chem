@@ -142,7 +142,9 @@ def test_lot_receipt_hold_clears_with_a_complete_stock_page_entry(completion_log
     # Cedrat FCF was the example until Kenny cleared its hold on 2026-10-15, then Ethyl Linalool
     # until his "Clear on order evidence" card on 2026-10-28 cleared every lot/receipt hold.
     # Aldehyde C-8 Octanal's intake-only hold (re-held here) is the same kind of paperwork hold.
-    assert _stock_issue_reasons("Ethyl Linalool", 1.0) == []
+    # Linalool Oxide was cleared by the same card and stays owned; Ethyl Linalool was used up
+    # on 2026-12-11 (STK-210).
+    assert _stock_issue_reasons("Linalool Oxide", 1.0) == []
     assert _stock_issue_reasons("Aldehyde C-8 Octanal", 1.0) == ["inventory_stock_non_executable"]
 
     _receipt, stock = _complete("Aldehyde C-8 Octanal", "octanal-neat")

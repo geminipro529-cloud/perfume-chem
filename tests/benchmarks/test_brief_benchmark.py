@@ -110,7 +110,10 @@ def _measure(brief: dict) -> dict:
     act: dict[str, float] = {}
     role: dict[str, str] = {}
     for row in rows:
-        if row.get("amount_unit") != "uL":
+        # Weighed crystals (Ambrox Super, mg) count 1 mg as 1 uL of neat material, the
+        # composer's own convention; without them an amber note carried only by crystals
+        # read as absent once Amber Xtreme 10% was used up (2026-12-11, STK-262).
+        if row.get("amount_unit") not in ("uL", "mg"):
             continue
         name = row["identity_name"]
         amt = float(row["amount_decimal"])

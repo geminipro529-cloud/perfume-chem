@@ -137,11 +137,11 @@ def _shares(choices: list[Any], allocated: dict[int, int]) -> dict[int, Decimal]
 
 def test_a_neat_and_a_ten_percent_named_row_spill_by_one_ratio(firm_caps: dict[str, int]) -> None:
     # The 10% row weighs three times its share; it no longer takes the spill x3.
-    firm_caps.update({"Habanolide": 1100, "Ethylene Brassylate": 1100, "Cedramber": 1100})
+    firm_caps.update({"Romandolide": 1100, "Ethylene Brassylate": 1100, "Cedramber": 1100})
     choices = [
         _choice("Ambrettolide", max_raw_share=0.16, named=True),
         _choice("Ambrox Super", 0.1, max_raw_share=0.0445, named=True),
-        _choice("Habanolide"),
+        _choice("Romandolide"),
         _choice("Ethylene Brassylate"),
         _choice("Cedramber"),
     ]
@@ -200,7 +200,7 @@ def _capability(identity: str, dilution: float) -> Any:
 def test_too_few_rows_keep_the_design_and_name_the_rows_above_the_ceiling() -> None:
     # Two neat rows: one of them always carries at least half the active oil.
     choices = []
-    for identity in ("Habanolide", "Ethylene Brassylate"):
+    for identity in ("Romandolide", "Ethylene Brassylate"):
         role = planner.RoleSpec(f"r_{identity}", identity, "base", "volume", 0.5, ())
         choices.append(planner.Choice(role, _capability(identity, 1.0).candidate, 1.0, ()))
     for choice in choices:
@@ -234,7 +234,7 @@ def test_a_restraint_share_row_never_passes_twice_its_design_cap(firm_caps: dict
     # it: the volume row keeps the rest, named.
     firm_caps.update({"Cedramber": 300})
     choices = [
-        _choice("Habanolide", function="volume", max_raw_share=0.2),
+        _choice("Romandolide", function="volume", max_raw_share=0.2),
         _choice("Isobutyl Quinoline", 0.01, max_raw_share=0.03),
         _choice("Cedramber"),
     ]
@@ -248,7 +248,7 @@ def test_a_restraint_share_row_never_passes_twice_its_design_cap(firm_caps: dict
     assert _shares(choices, result)[0] > CEILING
     assert sorted(holds) == [
         "ROLE_CAP_EXCEEDED_FOR_ACTIVE_CEILING:stock:Isobutyl Quinoline",
-        "ROW_ABOVE_ACTIVE_CEILING:stock:Habanolide",
+        "ROW_ABOVE_ACTIVE_CEILING:stock:Romandolide",
     ]
 
 
@@ -262,7 +262,7 @@ def test_a_row_the_fallback_would_release_takes_the_excess_and_says_why(
     # its design cap.
     firm_caps.update({"Cedramber": 300})
     choices = [
-        _choice("Habanolide", function="volume", max_raw_share=0.2),
+        _choice("Romandolide", function="volume", max_raw_share=0.2),
         _choice("Isobutyl Quinoline", 0.01, max_raw_share=0.03),
         _choice("Cedramber"),
         _choice("Hedione"),
@@ -279,7 +279,7 @@ def test_a_row_the_fallback_would_release_takes_the_excess_and_says_why(
     assert sorted(holds) == [
         "ROLE_CAP_EXCEEDED_FOR_ACTIVE_CEILING:stock:Hedione",
         "ROLE_CAP_EXCEEDED_FOR_ACTIVE_CEILING:stock:Isobutyl Quinoline",
-        "ROW_ABOVE_ACTIVE_CEILING:stock:Habanolide",
+        "ROW_ABOVE_ACTIVE_CEILING:stock:Romandolide",
     ]
 
 
@@ -356,13 +356,13 @@ def test_a_restraint_row_set_above_its_design_cap_doubles_from_the_dose_it_came_
 
 
 def test_a_requested_quantity_above_the_ceiling_is_named_and_never_cut() -> None:
-    # 4000 uL of neat Habanolide in 6000 uL of neat rows: 66.7% of the active.
+    # 4000 uL of neat Romandolide in 6000 uL of neat rows: 66.7% of the active.
     choices = []
-    for identity in ("Habanolide", "Ethylene Brassylate", "Hedione"):
+    for identity in ("Romandolide", "Ethylene Brassylate", "Hedione"):
         role = planner.RoleSpec(f"r_{identity}", identity, "base", "volume", 0.3, ())
         choices.append(planner.Choice(role, _capability(identity, 1.0).candidate, 1.0, ()))
     quantities = [
-        {"scope": "MATERIAL_DOSE", "material": "Habanolide", "amount_decimal": "4000", "unit": "uL"}
+        {"scope": "MATERIAL_DOSE", "material": "Romandolide", "amount_decimal": "4000", "unit": "uL"}
     ]
 
     rows, totals, holds = planner._formula_rows(choices, liquid_total_ul=TOTAL, quantities=quantities)
@@ -388,7 +388,7 @@ def test_a_weighed_solid_above_the_ceiling_is_named_and_never_cut() -> None:
             crystal, 1.0, (),
         )
     ]
-    for identity in ("Habanolide", "Ethylene Brassylate"):
+    for identity in ("Romandolide", "Ethylene Brassylate"):
         role = planner.RoleSpec(f"r_{identity}", identity, "base", "volume", 0.4, ())
         choices.append(planner.Choice(role, _capability(identity, 1.0).candidate, 1.0, ()))
     # 5000 mg of neat crystal beside 6000 uL of neat liquid: 45% of the active.

@@ -2549,6 +2549,7 @@ def _lead_with_named_notes(
     *,
     solid_active: Decimal = Decimal(0),
     named_solid_active: Decimal = Decimal(0),
+    solid_amounts: Mapping[int, int] | None = None,
 ) -> dict[int, int]:
     """Make the notes a brief names lead the formula it composes.
 
@@ -2570,7 +2571,8 @@ def _lead_with_named_notes(
     4. Accord: no accord support (role id: its lead's role id,
        ACCORD_SUPPORT_SEPARATOR, a number) carries more active volume than
        its own lead row; the excess goes to the named rows that are no
-       support (the star's own when there is a star).  The lead may be weaker
+       support (the star's own when there is a star).  A weighed lead (an
+       Ambrox crystal row in ``solid_amounts``) counts its mg as uL active.  The lead may be weaker
        than the support, so when the move leaves the named share under the
        floor, those rows take volume from the unnamed rows as in rule 1
        until it holds again.  A support whose lead row is absent, a
@@ -2818,6 +2820,30 @@ def _lead_with_named_notes(
     by_role = {role_id: index for index, role_id in role_ids.items()}
     supports = [index for index in state if accord_lead_role_id(role_ids[index]) is not None]
     takers = [index for index in (star_free or named) if index not in supports]
+    # A weighed lead (mg, fixed mass) is held to the same rule: its supports
+    # may not carry more active volume than its mg.
+    solid_leads = {
+        getattr(choices[index].role, "role_id", "") or "": index
+        for index in (solid_amounts or {})
+    }
+    solid_leads.pop("", None)
+
+    def lead_active(current: dict[int, int], role_id: str | None) -> Decimal | None:
+        """The active amount of an accord's lead, liquid or weighed; None when unchecked."""
+
+        if role_id is None:
+            return None
+        if role_id in by_role:
+            index = by_role[role_id]
+            amount = current[index]
+        elif role_id in solid_leads:
+            index = solid_leads[role_id]
+            amount = (solid_amounts or {})[index]
+        else:
+            return None
+        if not accord_lead_checked(amount, choices[index].candidate.stock.dilution):
+            return None
+        return _active_ul(choices[index], amount)
 
     def broken(current: dict[int, int]) -> set[object]:
         named_lead = max(active(current, index) for index in named_all)
@@ -2840,12 +2866,9 @@ def _lead_with_named_notes(
         return rules
 
     for index in supports:
-        lead_index = by_role.get(accord_lead_role_id(role_ids[index]))
-        if lead_index is None or not accord_lead_checked(
-            state[lead_index], choices[lead_index].candidate.stock.dilution
-        ):
+        lead = lead_active(state, accord_lead_role_id(role_ids[index]))
+        if lead is None:
             continue
-        lead = active(state, lead_index)
         if lead <= 0 or active(state, index) <= lead:
             continue
         strength = Decimal(str(choices[index].candidate.stock.dilution))
@@ -3090,6 +3113,11 @@ def _meet_longevity_floors(
     star_all = {index for index in state if getattr(choices[index].role, "star_note", False)}
     role_ids = {index: getattr(choices[index].role, "role_id", "") or "" for index in state}
     by_role = {role_id: index for index, role_id in role_ids.items() if role_id}
+    solid_by_role = {
+        role_id: index
+        for index in solids
+        if (role_id := getattr(choices[index].role, "role_id", "") or "")
+    }
     # What a donor keeps is measured against its dose when the floors step
     # starts, across every pass: at least half of it and the minimum raw
     # transfer (all of a smaller dose), however many passes it gives in.
@@ -3160,11 +3188,23 @@ def _meet_longevity_floors(
         for index in current:
             lead_id = accord_lead_role_id(role_ids[index])
             lead_index = by_role.get(lead_id) if lead_id is not None else None
-            if lead_index is None or not accord_lead_checked(
-                current[lead_index], choices[lead_index].candidate.stock.dilution
-            ):
+            if lead_index is not None:
+                if not accord_lead_checked(
+                    current[lead_index], choices[lead_index].candidate.stock.dilution
+                ):
+                    continue
+                lead_amount = active(current, lead_index)
+            elif lead_id is not None and lead_id in solid_by_role:
+                # A weighed lead (mg, fixed mass) counts its mg as uL active.
+                solid_index = solid_by_role[lead_id]
+                if not accord_lead_checked(
+                    solids[solid_index], choices[solid_index].candidate.stock.dilution
+                ):
+                    continue
+                lead_amount = _active_ul(choices[solid_index], solids[solid_index])
+            else:
                 continue
-            if active(current, index) > active(current, lead_index):
+            if active(current, index) > lead_amount:
                 rules.add(("accord", index))
         total = solid_active + liquid_active(current)
         rules |= {
@@ -3771,6 +3811,7 @@ def _formula_rows(
         allocated, free_rows, fixed_liquid, choices, liquid_total_ul, holds,
         solid_active=solid_active,
         named_solid_active=named_solid_active,
+        solid_amounts=solid_amounts,
     )
     allocated = _meet_longevity_floors(
         allocated, free_rows, fixed_liquid, choices, liquid_total_ul, holds,

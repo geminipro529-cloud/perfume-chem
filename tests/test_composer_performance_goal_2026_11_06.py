@@ -72,15 +72,18 @@ def test_the_performance_pass_lifts_long_lasting_stocks_by_the_bonus() -> None:
         steered = _scores(role)
     finally:
         solver._PERFORMANCE_PASS.reset(token)
-    # Habanolide is long-lasting (the gate's VP under 0.1 Pa); Linalool is not.
-    habanolide = ("Habanolide", 1.0)
-    assert steered[habanolide] - plain[habanolide] == pytest.approx(solver._PERFORMANCE_BONUS)
+    # Romandolide is long-lasting (the gate's VP under 0.1 Pa); Linalool is not.
+    romandolide = ("Romandolide", 1.0)
+    assert steered[romandolide] - plain[romandolide] == pytest.approx(solver._PERFORMANCE_BONUS)
     linalool = next((key for key in plain if key[0] == "Linalool"), None)
     if linalool is not None and linalool in steered:
         assert steered[linalool] == plain[linalool]
 
 
 def test_a_long_lasting_row_pours_its_strongest_owned_grade() -> None:
+    # Exaltolide: owned neat again (STK-252, 10 Dec 2026) and as 10% in DPG. (Labdanum
+    # Absolute 10% -> neat stood in from 8 Dec until 13 Dec 2026, when Kenny's only labdanum
+    # became the 50% in ethanol, STK-264.)
     weak = _capability("Exaltolide", 0.1)
     role = SimpleNamespace(role_id="facet_skin_musk", exact_material=None)
     assignment = solver.SolvedAssignment(role=role, capability=weak, score=1.0, alternatives=())

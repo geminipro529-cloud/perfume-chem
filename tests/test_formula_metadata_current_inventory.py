@@ -30,9 +30,10 @@ def test_default_inventory_names_come_from_current_authority_overlay() -> None:
 def test_current_gin_vetiver_candidate_has_no_false_inventory_warning() -> None:
     result = pipeline_preflight_guard(str(FORMULA), brief="vetiver_woody")
 
-    assert not any(
-        warning.startswith("INVENTORY_MISSING:") for warning in result.warnings
-    )
+    # Its Habanolide row (180 uL) was a true stock until Kenny used it up on 2026-12-12
+    # (STK-263); that is the only missing row allowed.
+    missing = [w for w in result.warnings if w.startswith("INVENTORY_MISSING:")]
+    assert all("habanolide" in w.casefold() for w in missing), missing
 
 
 def _write_formula(path: Path, *, quantitative: bool = False) -> None:

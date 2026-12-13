@@ -1594,6 +1594,57 @@
   notes: null
   provenance:
     supplier.perfumersworld: knowledge/perfumersworld_stock.md
+- canonical_name: Globanone
+  aliases:
+  - Cyclohexadecenone
+  - Cyclohexadec-8-en-1-one
+  - Globanone neat
+  cas: '3100-36-5'
+  smiles: C1CCC/C=C/CCCCCCC(=O)CCC1
+  inchikey: null
+  mw_g_mol: 236.4
+  density_25c_g_ml: 0.934
+  logp: 5.63
+  functional_groups:
+  - ketone
+  - alkene
+  chirality: null
+  vp_25c_pa: 0.029
+  vp_source: ECHA_OECD104_25C  # NIST, EPI, PubChem_exp, PubChem_pred, ingredient_intelligence, UNKNOWN
+  antoine: null
+  dhvap_kj_mol: null
+  kaw_eff: null
+  hsp: null
+  odt_air_ppb: 103.4
+  odt_eth_ppm: null
+  stevens_n: null
+  or_targets: []
+  trp_targets: null
+  hedonic_valence: null
+  ifra_max_pct_edp: 4.3
+  user_stock_dilution: 0.5
+  user_in_inventory: true
+  supplier:
+    perfumersworld_sku: null
+    perfumersworld_price_usd_per_g: null
+    perfumersworld_form: null
+    perfumersworld_snapshot_date: null
+    other: {}
+  families:
+  - musks
+  character: 'Symrise: "Musky, Cosmetic, Creamy, Floral"; The Good Scents Company: "musk clean laundered cloth dry balsamic waxy animal floral tobacco"'
+  notes: 'Globanone (Symrise), cyclohexadec-8-en-1-one (E/Z), a macrocyclic ketone musk. Kenny''s bottle is Globanone 50% in DPG (w/w by his rule), owned since 11 Dec 2026 (overlay STK-255, V5 row 122); no order mail found. Melting point 25.0 C (ECHA, OECD 102, DSC), so the neat material can be liquid or crystalline ("colorless to pale yellow liquid to crystalline", Symrise). The 50% in DPG product: density 0.950-0.990 at 20 C (Aromatics Original Material SDS issued for Simple Scents DIY), basis not stated. IFRA_STD_250 (Cyclohexadecenone, Amendment 51, 2023) restricts it to 4.3 % in Category 4, so the 50% bottle can be at most 8.6 % of a fine fragrance; Simple Scents'' page saying it is "not restricted for the 51th amendment" is wrong. Air threshold: only Symrise''s data-sheet value (method not stated); the 7-enone isomers (Aurelione) measured 2.0 and 2.3 ng/L air (Mathys & Kraft 2014, PubMed 25329786), about 500x lower, so the Symrise figure may understate its strength. Older log P and VP values (RIFM 2011, Symrise, TGSC: 5.82, 5.847, 0.000238-0.000250 mmHg) are calculated. Research: stock thread agents, 11 Dec 2026.'
+  provenance:
+    cas: 'IFRA Standard IFRA_STD_250 (Cyclohexadecenone), CAS list includes 3100-36-5, synonym "Globanone (commercial name)", https://d3t14p1xronwr0.cloudfront.net/docs/standards/IFRA_STD_250.pdf; The Good Scents Company rw1017301, https://www.thegoodscentscompany.com/data/rw1017301.html'
+    smiles: 'The Good Scents Company rw1017301 NMR-predictor link (E isomer): "C1CCC/C=C/CCCCCCC(=O)CCC1"'
+    mw_g_mol: 'Symrise data sheet, https://www.symrise.com/fileadmin/symrise/Marketing/Scent_and_care/Aroma_molecules/Ingredient_finder/SYM_PC_Datenblaetter/SYM_PC-Globanone.pdf: "MW 236.4 g/mol", "C16H28O"'
+    density_25c_g_ml: 'Aromatics Original Material SDS for Globanone (Simple Scents DIY repack): "0,924-0,944@20C" (NF ISO 279); midpoint 0.934, temperature as printed (20 C), not corrected to 25 C. Symrise SDS gives only "Dichte : CoA".'
+    logp: 'MEASURED: ECHA registration dossier 33910 (EC 401-700-2), OECD 123 slow-stirring, GLP, "Log Kow (Log Pow): 5.628 at ... 25 C", https://echa.europa.eu/registration-dossier/-/registered-dossier/33910/4/8 (executive summary prints 5.6328, a typo). Calculated values not used: 5.82 (RIFM 2011, Symrise), 5.847 (TGSC est).'
+    vp_25c_pa: 'MEASURED range 24-74 C: ECHA registration dossier 33910, OECD 104 Knudsen cell, "1.7E-2 Pa, 2.9E-2 Pa and 3.8E-1 at 20, 25 and 50 C", https://echa.europa.eu/registration-dossier/-/registered-dossier/33910/4/7 (Antoine A 12.8261, B -4282.56, C 273.15). Agrees with RIFM 2011 0.000238 mm Hg (0.032 Pa, calculated). Loaded 2026-12-11 (stock thread).'
+    odt_air_ppb: 'PRODUCER, method not stated: Symrise data sheet above, "Threshold in Air" "1.0000 ug/l"; 1000 ng/L x 24.45 / 236.4 = 103.4 ppb. No peer-reviewed value for this isomer; nearest analogue Mathys M., Kraft P. (2014), 7-enones (Aurelione) "2.0 ng/l air and 2.3 ng/l air", https://pubmed.ncbi.nlm.nih.gov/25329786 (not used). Loaded 2026-12-11 (stock thread).'
+    ifra_max_pct_edp: 'IFRA_STD_250 Cyclohexadecenone, RESTRICTION, 2023 (Amendment 51): "Category 4 4.3 %", https://d3t14p1xronwr0.cloudfront.net/docs/standards/IFRA_STD_250.pdf'
+    character: 'Symrise data sheet above; The Good Scents Company rw1017301'
+    user_in_inventory: 'overlay INV-USER-20261014-STK-255 (Kenny, 11 Dec 2026: "Add globanone 50% in DPG ...")'
 - canonical_name: Glycolierral
   aliases: []
   cas: '68901-32-6'

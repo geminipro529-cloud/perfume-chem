@@ -1719,41 +1719,55 @@
     cas: 'TGSC: CAS Number: 67634-00-8 (https://www.thegoodscentscompany.com/data/rw1001841.html)'
     density_25c_g_ml: 'ECHA Brief Profile, allyl (3-methylbutoxy)acetate (EC 266-803-5, CAS 67634-00-8), last updated 09/04/2025 (https://echa.europa.eu/brief-profile/-/briefprofile/100.060.711): ''R Relative density 0.936 - 0.944 @ 20 C [1] ... Summary: Relative density at 20 C 0.94''; printed 0.936 - 0.944 @ 20 C; summary 0.94; REACH registration (study range 0.936-0.944 @ 20 C); grade A_regulatory. Measured at 20 C (about 0.004 g/mL above the 25 C value). Second reader: CAS 67634-00-8. Range 0.936-0.944 at 20 C; summary 0.94. Relative density (unitless), numerically ~g/cm3. Loaded 2026-10-25 (literature fill; source re-opened by a second reader).'
 - canonical_name: Allyl Caproate
-  aliases: []
-  cas: null
-  smiles: null
+  aliases:
+  - Allyl Hexanoate
+  - Allyl Caproate neat
+  cas: '123-68-2'
+  smiles: CCCCCC(=O)OCC=C
   inchikey: null
-  mw_g_mol: null
-  density_25c_g_ml: null
-  logp: null
-  functional_groups: []
+  mw_g_mol: 156.22
+  density_25c_g_ml: 0.884
+  logp: 3.19
+  functional_groups:
+  - ester
+  - alkene
   chirality: null
-  vp_25c_pa: null
-  vp_source: null  # NIST, EPI, PubChem_exp, PubChem_pred, ingredient_intelligence, UNKNOWN
+  vp_25c_pa: 90.4
+  vp_source: TGSC_est  # NIST, EPI, PubChem_exp, PubChem_pred, ingredient_intelligence, UNKNOWN
   antoine: null
   dhvap_kj_mol: null
   kaw_eff: null
   hsp: null
-  odt_air_ppb: null
+  odt_air_ppb: 24.8
   odt_eth_ppm: null
   stevens_n: null
   or_targets: []
   trp_targets: null
   hedonic_valence: null
   ifra_max_pct_edp: null
-  user_stock_dilution: null
-  user_in_inventory: false
+  user_stock_dilution: neat
+  user_in_inventory: true
   supplier:
     perfumersworld_sku: 4FC02995
     perfumersworld_price_usd_per_g: 0.14
     perfumersworld_form: neat
     perfumersworld_snapshot_date: '2026-04-11'
     other: {}
-  families: []
-  character: null
-  notes: null
+  families:
+  - fruity
+  character: 'The Good Scents Company: "sweet fruity pineapple tropical ethereal rum arrack fatty cognac"; Symrise: "Fruity, Pineapple, Cider"'
+  notes: 'Allyl hexanoate, a pineapple ester. Kenny''s bottle: PerfumersWorld 4FC02995, 3 g, order 261208-084648d97, owned neat since 11 Dec 2026 (overlay STK-260). A liquid (Axxence SDS melting point "<-20 C"). No measured vapour pressure was found: the value used is The Good Scents Company''s estimate, so the gate treats it as estimated. Axxence''s SDS prints "2,69 hPa" near "(at 20 C)" with no method (269 Pa, about 3x the estimate; a fit through TGSC''s boiling points, 75-76 C at 15 mmHg and 185 C at 760 mmHg, gives about 93 Pa at 20 C), so it is not used. The air threshold is Symrise''s data-sheet value (method not stated); no peer-reviewed air threshold found (non-air values: 0.2 mg/kg in propylene glycol, Moncrieff 1957 via van Gemert; 40 ug/L in a liquid, Molecules 25:1083). IFRA: no Standard of its own; in scope of the Allyl esters specification (IFRA_STD_188), free allyl alcohol below 0.1 %. Research: stock thread agents, 11 Dec 2026.'
   provenance:
     supplier.perfumersworld: knowledge/perfumersworld_stock.md
+    cas: 'The Good Scents Company rw1000731, https://www.thegoodscentscompany.com/data/rw1000731.html; PerfumersWorld 4FC02995'
+    smiles: 'The Good Scents Company (allyl hexanoate): "CCCCCC(=O)OCC=C"'
+    mw_g_mol: 'RIFM fragrance ingredient safety assessment, allyl hexanoate, CAS 123-68-2 (Food Chem Toxicol 2024), https://www.sciencedirect.com/science/article/pii/S0278691524003971: C9H16O2, "156.22 g/mol"'
+    density_25c_g_ml: 'The Good Scents Company rw1000731: "Specific Gravity: 0.88400 to 0.89000 @ 25.00 C."; midpoint 0.887 x 0.99705 (water at 25 C) = 0.884 g/mL (repo convention for a supplier range)'
+    logp: 'MEASURED: RIFM 2024 assessment above, "3.19 (0.56% rel. standard deviation) to 3.211 (RIFM, 2010d), 3.6 at 30 C (RIFM, 1996b), 3.18 (EPI Suite v4.11)"; the lower RIFM 2010d value is used. Symrise data sheet "Log P (kow) 3.18".'
+    vp_25c_pa: 'ESTIMATE: The Good Scents Company rw1000731, "Vapor Pressure: 0.678000 mmHg @ 25.00 C. (est)" = 90.4 Pa. Disagrees: Axxence SDS 203210US section 9, "Vapor pressure: 2,69 hPa" with "(at 20 C)" on the next row, no method (https://axxence.de/wp-content/uploads/products/sds/natural_allyl_hexanoate_caproate_203210_US-EN_SDS.pdf). RIFM 2024 VP line not readable (paywall); ECHA refused automated access. Loaded 2026-12-11 (stock thread).'
+    odt_air_ppb: 'PRODUCER, method not stated: Symrise data sheet, https://www.symrise.com/fileadmin/symrise/Marketing/Scent_and_care/Aroma_molecules/Ingredient_finder/SYM_PC_Datenblaetter/SYM_PC-Allyl_Caproate.pdf, page 2 "Threshold in Air" "0.1585 ug/l"; 158.5 ng/L x 24.45 / 156.22 = 24.8 ppb. No peer-reviewed air threshold found (Czerny 2008, Tokitomo 2005 pineapple, Leffingwell checked). Loaded 2026-12-11 (stock thread).'
+    character: 'The Good Scents Company rw1000731; Symrise data sheet above'
+    user_in_inventory: 'overlay INV-USER-20261014-STK-260 (Kenny, 11 Dec 2026: "...allyl caproate...")'
 - canonical_name: Allyl Cyclohexyl Propionate
   aliases: []
   cas: '2705-87-5'

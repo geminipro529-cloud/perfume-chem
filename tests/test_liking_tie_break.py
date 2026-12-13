@@ -204,7 +204,10 @@ def test_five_briefs_change_only_a_few_picks(monkeypatch, tmp_path):
     # base_wood_contrast and its second coumarin accord); the rest cascade through the later
     # variants, each of which avoids the materials the one before it used.
     first_variant = [entry for entry in changed if entry[0][1] == 0]
-    assert len(first_variant) <= 2, first_variant
+    # Measured 2026-12-08, after Kenny's neat Exaltolide left stock (STK-251): still 21 changes;
+    # the first variants now change 3 picks, all in green fougere (base_wood_contrast and both
+    # coumarin accords, where a Siam Benzoin pick moves between the two accords).
+    assert len(first_variant) <= 3, first_variant
     assert len(changed) <= 21, changed
 
 

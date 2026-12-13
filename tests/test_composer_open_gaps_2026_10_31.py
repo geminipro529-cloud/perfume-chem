@@ -151,7 +151,8 @@ def test_the_pear_lead_is_a_stock_the_gate_can_score():
 
 @pytest.mark.parametrize(
     ("name", "requirement"),
-    [("Frangipani Absolute", "frangipani"), ("Jasmine Sambac Absolute", "jasmine"), ("Rose Otto Bulgarian", "rose")],
+    # Jasmine Sambac Absolute 10% was used up on 2026-12-11 (STK-062), so it has no capability row.
+    [("Frangipani Absolute", "frangipani"), ("Rose Otto Bulgarian", "rose")],
 )
 def test_a_natural_named_for_a_note_can_lead_it(caps, name, requirement):
     assert supports_descriptor_requirement(caps[name], requirement)
