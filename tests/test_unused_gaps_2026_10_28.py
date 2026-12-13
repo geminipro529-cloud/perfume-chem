@@ -704,6 +704,10 @@ def test_echa_measured_vapour_pressures_are_loaded(name, vp, logp):
     assert "ECHA_QUOTES_20261028.md" in spine.provenance["vp_25c_pa"]
 
 
+# Records he has since used up, edited in place: the later quote leads and the earlier note keeps this one.
+LATER_QUOTES = {"INV-USER-20261014-STK-209": "I only have Labdanum 50% in Ethanol"}
+
+
 @pytest.mark.parametrize(
     ("record_id", "quote", "superseded"),
     [
@@ -723,7 +727,11 @@ def test_echa_measured_vapour_pressures_are_loaded(name, vp, logp):
 )
 def test_group7_holds_clear_on_kennys_words_with_no_lot_claimed(records, record_id, quote, superseded):
     record = records[record_id]
-    assert record["source_quote"] == quote
+    if record_id in LATER_QUOTES:
+        assert record["source_quote"] == LATER_QUOTES[record_id]
+        assert record["state"] == "NOT_OWNED" and quote in record["note"]
+    else:
+        assert record["source_quote"] == quote
     assert record["authority_limits"]["user_lot_asserted"] is False
     overlay = inventory.load_current_user_inventory_overlay(require_live_inventory_binding=True)
     assert superseded in {r["record_id"] for r in overlay["retired_records"]}
