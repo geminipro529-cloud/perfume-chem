@@ -17,7 +17,7 @@ EXPECTED = [
     ("Neroli EO", 0.1, "volume_fraction", "ethanol"),
     ("Peppermint EO", 0.1, "volume_fraction", "ethanol"),
     ("Lilyreal ND", 1.0, "neat", ""),
-    ("Nympheal", 1.0, "neat", ""),
+    # (Nympheal left on 2026-12-13: used up, STK-266 supersedes AHSEE-005.)
     ("Lavender EO (BONTAUX SAS)", 1.0, "neat", ""),
     ("Tonka Bean Absolute", 0.1, "volume_fraction", "dpg"),
     ("Vanillin", 0.1, "volume_fraction", "ethanol"),

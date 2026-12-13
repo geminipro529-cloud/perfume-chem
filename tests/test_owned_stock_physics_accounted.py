@@ -46,6 +46,10 @@ HOLDS: dict[str, tuple[tuple[str, ...], str]] = {
     # give odour descriptions only, no air detection threshold.
     "Majantol": (("odt",), "no published human detection threshold in air found; searched the RIFM "
                  "assessment (FCT 2019), IFRA_STD_032, TGSC rw1020401 and the web (2026-12-10)"),
+    # New stock 2026-12-13 (STK-265): the 2025 odour-threshold review (PMC13420774, Table 1, No. 184)
+    # lists alpha-terpineol in water only (330, 350, 500 ug/L); a water value is not an air threshold.
+    "Alpha Terpineol": (("odt",), "no published human detection threshold in air found; the 2025 "
+                        "odour-threshold review (PMC13420774, Table 1) gives water values only (2026-12-13)"),
     # (Peach Ketone and Pear Valerate left this list on 2026-10-28, group 7.)
     # (Methyl Laitone left this list on 2026-10-28 with the Givaudan SDS threshold; Ginger Lily
     # Oil the same day as H. spicatum rhizome oil, the closest identity.)

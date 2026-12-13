@@ -115,7 +115,7 @@ def test_july_2026_additions_are_synced_to_legacy_material_properties() -> None:
     by_name = {material["name"].casefold(): material for material in materials}
 
     stock_expectations = {
-        "Adoxal": (True, 0.10),
+        "Adoxal": (False, None),  # 10% in DPG used up 13 Dec 2026 (STK-035)
         "Champignol": (True, 0.10),  # in the gate since 2026-10-15
         "Coriander Essential Oil": (True, 1.0),
         "2-Acetyl Pyrazine": (True, None),

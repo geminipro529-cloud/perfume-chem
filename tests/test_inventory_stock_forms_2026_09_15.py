@@ -64,7 +64,7 @@ def _preflight(name: str, fraction: float, basis: str, carrier: str):
         ("Siam Benzoin", 0.5, "mass_fraction", "dpg"),
         ("Peru Balsam Resinoid", 0.5, "mass_fraction", "dep"),
         ("Evernyl", 0.1, "mass_fraction", "dpg"),
-        ("Methyl Pamplemousse", 0.1, "mass_fraction", "ethanol"),
+        # (Methyl Pamplemousse 10% in ethanol left on 2026-12-13: used up, STK-267.)
     ],
 )
 def test_confirmed_complete_stock_forms_are_execution_ready(
@@ -151,7 +151,7 @@ def test_optimizer_uses_only_executable_or_explicit_nominal_model_stocks() -> No
     assert inferred == {
         "Turkish Storax Tincture": pytest.approx(0.2),
         "Vietnamese Benzoin Tincture": pytest.approx(0.4),
-        "Methyl Pamplemousse": pytest.approx(0.1),
+        # (Methyl Pamplemousse left on 2026-12-13: used up, STK-267.)
         # 2026-10-15: the 1% in DPG is w/w under Kenny's rule, so it is executable.
         "Skatole": pytest.approx(0.01),
         # 2026-10-25: Maple Lactone left its intake hold ("All neat"); Glycolierral left its own on
