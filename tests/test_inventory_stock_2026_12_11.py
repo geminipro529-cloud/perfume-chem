@@ -126,3 +126,17 @@ def test_habanolide_is_used_up() -> None:
     assert record["source_quote"] == "There is no more Habanolide"
     habanolide = [m for m in parse_current_inventory() if m.identity_name == "Habanolide"]
     assert [(m.status, m.stock_id) for m in habanolide] == [("gap", "requirement:v5:r126")]
+
+
+def test_only_labdanum_is_50_percent_in_ethanol() -> None:
+    # Kenny, 13 Dec 2026 19:06:55 UTC (relayed to the Stock data thread): "I only have Labdanum
+    # 50% in Ethanol". The neat MySkinRecipes absolute and PW's 10% in DPG are no longer owned.
+    records = _records()
+    new = records["INV-USER-20261014-STK-264"]
+    assert new["source_quote"] == "I only have Labdanum 50% in Ethanol"
+    assert (new["stock"]["fraction"], new["stock"]["fraction_basis"], new["stock"]["carrier"]) == (
+        0.5, "mass_fraction", "ethanol")
+    for old in ("INV-USER-20261014-STK-171", "INV-USER-20261014-STK-209"):
+        assert (records[old]["state"], records[old]["stock"]) == ("NOT_OWNED", None)
+    labdanum = [m for m in parse_current_inventory() if "labdanum" in m.identity_name.lower()]
+    assert [(m.dilution, m.carrier, m.status) for m in labdanum] == [(0.5, "ethanol", "owned")]

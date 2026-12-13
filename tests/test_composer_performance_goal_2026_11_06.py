@@ -81,10 +81,11 @@ def test_the_performance_pass_lifts_long_lasting_stocks_by_the_bonus() -> None:
 
 
 def test_a_long_lasting_row_pours_its_strongest_owned_grade() -> None:
-    # Labdanum Absolute: owned neat and as 10%. (This used Exaltolide 10% -> neat until
-    # Kenny's neat Exaltolide ran out on 8 Dec 2026, STK-251.)
-    weak = _capability("Labdanum Absolute", 0.1)
-    role = SimpleNamespace(role_id="base_amber_resin", exact_material=None)
+    # Exaltolide: owned neat again (STK-252, 10 Dec 2026) and as 10% in DPG. (Labdanum
+    # Absolute 10% -> neat stood in from 8 Dec until 13 Dec 2026, when Kenny's only labdanum
+    # became the 50% in ethanol, STK-264.)
+    weak = _capability("Exaltolide", 0.1)
+    role = SimpleNamespace(role_id="facet_skin_musk", exact_material=None)
     assignment = solver.SolvedAssignment(role=role, capability=weak, score=1.0, alternatives=())
     choice = Choice(role=role, candidate=weak.candidate, score=1.0, alternatives=())
     moved = solver._strengthen_long_lasting_rows((assignment,), (choice,), _index(), ())

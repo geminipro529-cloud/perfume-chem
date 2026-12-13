@@ -46,8 +46,17 @@ def overlay():
     return inventory.load_current_user_inventory_overlay(require_live_inventory_binding=True)
 
 
+MSR_RECORD_IDS = {f"INV-USER-20261014-STK-{n:03d}" for n in range(170, 182)}
+# Lines Kenny has since used up; their records keep the order, lot and stock (as used_up_stock).
+USED_UP = {"Labdanum Absolute": "I only have Labdanum 50% in Ethanol"}
+
+
 def _records(overlay):
-    return {r["canonical_name"]: r for r in overlay["delta_records"] if r.get("source_quote") == QUOTE}
+    return {
+        r["canonical_name"]: r
+        for r in overlay["delta_records"]
+        if r.get("source_quote") == QUOTE or r["record_id"] in MSR_RECORD_IDS
+    }
 
 
 def test_twelve_lines_quote_his_message(overlay):
@@ -59,7 +68,9 @@ def test_twelve_lines_quote_his_message(overlay):
     assert not [r for r in overlay["delta_records"] if "arginine" in r["canonical_name"].casefold()]
 
 
-@pytest.mark.parametrize(("name", "order_lot"), sorted(MSR_STOCKS.items()))
+@pytest.mark.parametrize(
+    ("name", "order_lot"), sorted((k, v) for k, v in MSR_STOCKS.items() if k not in USED_UP)
+)
 def test_msr_lines_are_neat_ready_and_carry_the_coa_lot(stocks, overlay, name, order_lot):
     # A name with a second bottle gets the "(neat)" form: Labdanum Absolute since PW's 10% in DPG
     # was recorded on 28 Oct 2026 (v26 STK-209).
@@ -73,6 +84,15 @@ def test_msr_lines_are_neat_ready_and_carry_the_coa_lot(stocks, overlay, name, o
     assert (product["order"], product["lot"]) == order_lot
     assert record["authority_limits"]["lot_from_supplier_coa"] is True
     assert record["authority_limits"]["delivery_email_seen"] is (product["order"] == "2200413")
+
+
+@pytest.mark.parametrize(("name", "quote"), sorted(USED_UP.items()))
+def test_used_up_lines_keep_order_lot_and_stock(overlay, name, quote):
+    record = _records(overlay)[name]
+    assert record["state"] == "NOT_OWNED" and record["stock"] is None
+    assert record["source_quote"] == quote
+    assert record["used_up_stock"]["fraction_basis"] == "neat"
+    assert (record["supplier_product"]["order"], record["supplier_product"]["lot"]) == MSR_STOCKS[name]
 
 
 @pytest.mark.parametrize("name", SECOND_BOTTLES)

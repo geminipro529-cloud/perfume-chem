@@ -45,10 +45,11 @@ def test_v17_overlay_remains_pinned_to_its_historical_receipt_and_inventory() ->
 # order evidence" card cleared them with the PerfumersWorld order recorded and the lot "not recorded"
 # (v26 STK-209, STK-211). His "Labdanum Resinoid" is PW's Labdanum Absolute 10% in DPG ("I have two
 # right now, one is that one from PW another is from MSR"). Tonka Bean Absolute left on 2026-10-15
-# and Opoponax Resinoid on 2026-10-28 (v26 STK-207).
+# and Opoponax Resinoid on 2026-10-28 (v26 STK-207). The Labdanum 10% left on 2026-12-13 ("I only
+# have Labdanum 50% in Ethanol", STK-209 not owned, STK-264).
 @pytest.mark.parametrize(
     ("identity_name", "fraction", "carrier"),
-    [("Labdanum Absolute", 0.1, "dpg"), ("Olibanum Resinoid", 0.5, "dpg")],
+    [("Olibanum Resinoid", 0.5, "dpg")],
 )
 def test_percentage_stocks_are_mass_fraction_and_cleared_on_order_evidence(
     identity_name: str,

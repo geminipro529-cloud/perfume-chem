@@ -5,6 +5,7 @@ carrier and waited only on bottle lot and preparation receipts; Kenny let the co
 with them while mixing waited. On 28 Oct 2026 his card "Clear on order evidence" cleared those
 holds (v26 STK-209 and STK-211), and the "Labdanum Resinoid" bottle turned out to be
 PerfumersWorld's Labdanum Absolute 10% in DPG. So no stock is held for receipts any more.
+That Labdanum 10% left on 13 Dec 2026 ("I only have Labdanum 50% in Ethanol", STK-209 not owned).
 """
 
 from __future__ import annotations
@@ -15,7 +16,6 @@ from engine.pipeline.preflight import resolve_inventory_stock_contract
 
 RECEIPTS_HOLD = "BOTTLE_LOT_AND_PREPARATION_RECEIPTS_MISSING"
 FORMERLY_HELD = {
-    "Labdanum Absolute": 0.1,
     "Olibanum Resinoid": 0.5,
 }
 
