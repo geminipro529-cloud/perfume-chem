@@ -37,7 +37,7 @@ def _check(name: str, fraction: float, basis: str, carrier: str):
 @pytest.mark.parametrize(
     "name,fraction,carrier",
     [
-        ("Adoxal 10% in DPG", 0.1, "dpg"),
+        # (Adoxal 10% in DPG left on 13 Dec 2026: used up, STK-035.)
         ("Aldehyde C11 1%", 0.01, "dpg"),
         ("Beta Ionone 0.1%", 0.001, "tec"),
         ("Calone 1% in DPG", 0.01, "dpg"),

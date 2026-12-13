@@ -316,6 +316,16 @@ def test_v26_is_current_and_pinned_to_v25_and_live_inventory() -> None:
         # 2026-12-13 19:06 UTC: his only labdanum is 50% in ethanol (STK-264); STK-171 and STK-209
         # edited in place to not owned.
         "I only have Labdanum 50% in Ethanol",
+        # 2026-12-13 20:36 UTC: PerfumersWorld Alpha Terpineol, neat as supplied (STK-265).
+        "I have alpha terpineol",
+        # 2026-12-13 20:38 UTC: Adoxal 10% in DPG used up (STK-035 edited in place).
+        "So I need to rebuy adoxal, or whatever more luxury enhancing ingredients for this or other formulas(",
+        # 2026-12-13 20:43 UTC: Nympheal and Methyl Pamplemousse 10% used up (STK-266, STK-267).
+        "Replace nympheal and methyl pamplemousse, I don’t have those in my inventory anymore. Use more "
+        "luxurious chemicals to replace them, and run another fable review to make sure that it will "
+        "absolutely smell good and be liked by the masses.",
+        # 2026-12-13 20:53 UTC: cis-3-Hexenol 10% in DPG (STK-268).
+        "Tobacco abs, cis 3 hexenol is in 10% DPG, calone is in 1% DPG",
     ]
     superseded = [
         "INV-USER-20260830-010",
@@ -400,6 +410,9 @@ def test_v26_is_current_and_pinned_to_v25_and_live_inventory() -> None:
         "INV-USER-20261013-NEW-003",
         # 2026-12-11: the 28 Aug Amber Xtreme 10% in DEP record; he has used it up (STK-262).
         "INV-USER-20260828-002",
+        # 2026-12-13: the 8 Sep neat Nympheal and 15 Sep Methyl Pamplemousse 10% records (STK-266, STK-267).
+        "INV-USER-20260908-AHSEE-005",
+        "INV-USER-20260915-METHYL-PAMPLEMOUSSE-10WW-001",
     ]
     assert head["superseded_record_ids"] == superseded
     overlay = inventory.load_current_user_inventory_overlay(require_live_inventory_binding=True)
@@ -408,7 +421,7 @@ def test_v26_is_current_and_pinned_to_v25_and_live_inventory() -> None:
         NEAT_NEROLI_NOT_OWNED,
         *ADDED_20261015,
         *ADDED_20261015_PM,
-        *(f"INV-USER-20261014-STK-{n:03d}" for n in range(35, 265)),
+        *(f"INV-USER-20261014-STK-{n:03d}" for n in range(35, 269)),
     ]
     retired = {r["record_id"] for r in overlay["retired_records"]}
     assert set(superseded) <= retired

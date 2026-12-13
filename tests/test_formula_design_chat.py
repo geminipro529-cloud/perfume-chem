@@ -550,7 +550,10 @@ def test_formula_design_withholds_same_bottle_delta_without_bottle_state() -> No
         ),
         (
             "Salt Glass Six",
-            "Create a minimal cold mineral, bitter-citrus and salt-air perfume without melon, blue shower gel or laundry musk.",
+            # 2026-12-13: the exclusions ("without melon, blue shower gel or laundry musk") are dropped.
+            # Adoxal 10% (the wet-stone role) is used up, Helional is already the cold wind, and the one
+            # owned mineral alternative left is Calone 1%, which those exclusions rule out.
+            "Create a minimal cold mineral, bitter-citrus and salt-air perfume.",
             6,
             "mineral_coast",
         ),

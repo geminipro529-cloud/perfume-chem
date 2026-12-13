@@ -282,7 +282,7 @@ _CONCEPTS: tuple[ConceptSpec, ...] = (
         ("black tea", "tea cologne", "grapefruit and tea", "grapefruit, dry black-tea"),
         (
             _r("grapefruit_peel", "Bitter grapefruit peel", "top", "character", .17, "grapefruit fcf oil sicilian", required=True),
-            _r("grapefruit_pith", "Dry grapefruit pith", "top", "modifier", .08, "methyl pamplemousse", required=True),
+            _r("grapefruit_pith", "Dry grapefruit pith", "top", "modifier", .08, "methyl pamplemousse", "pamzest", required=True),
             _r("tea_leaf", "Tannic leaf illusion", "heart", "character", .14, "violet leaf absolute", "tobacco absolute"),
             _r(
                 "tea_air",
@@ -544,9 +544,9 @@ _CONCEPTS: tuple[ConceptSpec, ...] = (
         "mineral_coast",
         ("mineral coastal", "salt air", "wet stone", "mineral fresh", "storm-air", "mineral, bitter-citrus"),
         (
-            _r("bitter_peel", "Bitter citrus peel", "top", "character", .12, "grapefruit fcf oil sicilian", "methyl pamplemousse", required=True),
+            _r("bitter_peel", "Bitter citrus peel", "top", "character", .12, "grapefruit fcf oil sicilian", "methyl pamplemousse", "pamzest", required=True),
             _r("cold_wind", "Cold wind", "top", "volume", .18, "helional", "floralozone 10", "dihydromyrcenol", cap=.22),
-            _r("wet_stone", "Wet mineral stone", "heart", "character", .08, "adoxal 10", "helional 10", required=True),
+            _r("wet_stone", "Wet mineral stone", "heart", "character", .08, "adoxal 10", "helional 10", "calone 1", required=True),
             _r(
                 "salt_air",
                 "Saline air",
@@ -1370,6 +1370,7 @@ def _request_specific_roles(
                 .06,
                 "lemonile",
                 "methyl pamplemousse",
+                "pamzest",
                 "vetiveryl acetate",
                 cap=.10,
             )

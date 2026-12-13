@@ -140,3 +140,48 @@ def test_only_labdanum_is_50_percent_in_ethanol() -> None:
         assert (records[old]["state"], records[old]["stock"]) == ("NOT_OWNED", None)
     labdanum = [m for m in parse_current_inventory() if "labdanum" in m.identity_name.lower()]
     assert [(m.dilution, m.carrier, m.status) for m in labdanum] == [(0.5, "ethanol", "owned")]
+
+
+def test_alpha_terpineol_is_owned_neat_from_the_pw_order() -> None:
+    # Kenny, 13 Dec 2026 20:36:50 UTC (relayed to the Stock data thread): "I have alpha terpineol".
+    # No strength given; his only purchase is PerfumersWorld 3KL00430, 2 g, recorded neat as supplied.
+    record = _records()["INV-USER-20261014-STK-265"]
+    assert record["source_quote"] == "I have alpha terpineol"
+    assert record["supplier_product"]["sku"] == "3KL00430"
+    assert record["authority_limits"]["user_strength_asserted"] is False
+    terpineol = [m for m in parse_current_inventory() if m.identity_name == "Alpha Terpineol"]
+    assert [(m.dilution, m.fraction_basis, m.status) for m in terpineol] == [(1.0, "neat", "owned")]
+
+
+def test_adoxal_10_percent_is_used_up() -> None:
+    # Kenny, 13 Dec 2026: "Is there a replacement for Adoxal 10% in DPG" (19:49 UTC), then "So I need to
+    # rebuy adoxal, ..." (20:38 UTC). His only Adoxal, STK-035, is edited in place to not owned.
+    record = _records()["INV-USER-20261014-STK-035"]
+    assert (record["state"], record["stock"]) == ("NOT_OWNED", None)
+    assert record["used_up_stock"]["fraction"] == 0.1
+    assert not [m for m in parse_current_inventory() if "adoxal" in m.identity_name.lower()]
+
+
+def test_nympheal_and_methyl_pamplemousse_are_used_up() -> None:
+    # Kenny, 13 Dec 2026 20:43:09 UTC (Iris Suede thread, relayed): "Replace nympheal and methyl
+    # pamplemousse, I don't have those in my inventory anymore. ..."
+    records = _records()
+    for record_id, row in (("INV-USER-20261014-STK-266", 185), ("INV-USER-20261014-STK-267", 259)):
+        record = records[record_id]
+        assert (record["state"], record["stock"]) == ("NOT_OWNED", None)
+        assert record["requirement_overrides"][0]["source_row"] == row
+    left = [m for m in parse_current_inventory(unique=False)
+            if m.identity_name.lower().startswith(("nympheal", "methyl pamplemousse"))]
+    assert {m.status for m in left} <= {"gap"}
+
+
+def test_cis_3_hexenol_10_percent_in_dpg_is_owned_beside_the_1_percent() -> None:
+    # Kenny, 13 Dec 2026 20:53:30 UTC (relayed): "Tobacco abs, cis 3 hexenol is in 10% DPG, calone is
+    # in 1% DPG". Tobacco Absolute 10% in DPG and Calone 1% in DPG were already owned.
+    record = _records()["INV-USER-20261014-STK-268"]
+    assert record["source_quote"] == "Tobacco abs, cis 3 hexenol is in 10% DPG, calone is in 1% DPG"
+    hexenol = sorted(
+        (m.dilution, m.carrier) for m in parse_current_inventory(unique=False)
+        if m.identity_name == "cis-3-Hexenol" and m.status == "owned"
+    )
+    assert hexenol == [(0.01, "ethanol"), (0.1, "dpg")]

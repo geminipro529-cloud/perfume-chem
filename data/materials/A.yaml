@@ -2174,7 +2174,8 @@
   provenance:
     supplier.perfumersworld: knowledge/perfumersworld_stock.md
 - canonical_name: Alpha Terpineol
-  aliases: []
+  aliases:
+  - alpha-Terpineol
   cas: '98-55-5'
   smiles: 'CC1=CCC(C(C)(C)O)CC1'
   inchikey: null
@@ -2197,7 +2198,7 @@
   hedonic_valence: null
   ifra_max_pct_edp: null
   user_stock_dilution: null
-  user_in_inventory: false
+  user_in_inventory: true
   supplier:
     perfumersworld_sku: 3KL00430
     perfumersworld_price_usd_per_g: 0.15
@@ -2208,6 +2209,7 @@
   character: null
   notes: null
   provenance:
+    user_in_inventory: 'overlay INV-USER-20261014-STK-265 (Kenny, 13 Dec 2026: "I have alpha terpineol")'
     cas: 'PubChem Alpha-Terpineol; Perflavory doc1011252'
     density_25c_g_ml: 'TGSC specific gravity 0.930-0.936 @ 25 C, midpoint x 0.99705'
     vp_25c_pa: 'experimental-database value at 24 C on the EPI Suite page via TGSC (ep1011252), not an estimate'
