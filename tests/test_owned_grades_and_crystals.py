@@ -317,5 +317,7 @@ def test_a_deep_white_musk_laundry_uses_the_owned_neat_ambrettolide():
         row for formula in _formulas(result) for row in formula["rows"]
         if row["identity_name"] == "Ambrettolide"
     ]
-    assert len(rows) >= 4
+    # 2026-12-12: with Habanolide used up (STK-263) one of the four variants carries no
+    # Ambrettolide; every one that does uses the owned neat stock.
+    assert len(rows) >= 3
     assert {row["stock_id"] for row in rows} == {_NEAT_AMBRETTOLIDE}
