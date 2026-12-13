@@ -5259,6 +5259,19 @@
         "28664-35-9"
       ],
       "verified_on": "2026-12-11"
+    },
+    "Alpha Terpineol": {
+      "status": "no_standard",
+      "standard": null,
+      "aliases": [
+        "alpha-Terpineol"
+      ],
+      "note": "Checked against the saved index of every standard in the IFRA Standards Library (263 standards, all 11 pages, read 2026-10-08; /mnt/project-files/ifra-safety/research/ifra_std_index.json) by name and CAS on 2026-12-13; none covers alpha-terpineol. It is one of the EU allergens added by Regulation (EU) 2023/1545 (labelling, not an IFRA limit).",
+      "cas": [
+        "98-55-5"
+      ],
+      "source_url": "https://ifrafragrance.org/standards-library",
+      "verified_on": "2026-12-13"
     }
   },
   "group_rules": [
