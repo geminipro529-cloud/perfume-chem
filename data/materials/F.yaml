@@ -1711,38 +1711,51 @@
   provenance:
     supplier.perfumersworld: knowledge/perfumersworld_stock.md
 - canonical_name: Furaneol
-  aliases: []
-  cas:
-  smiles:
-  inchikey:
-  mw_g_mol:
+  aliases:
+  - Furaneol 10%
+  - Furaneol 10% in DPG
+  - Strawberry Furanone
+  - 4-Hydroxy-2,5-dimethyl-3(2H)-furanone
+  cas: '3658-77-3'
+  smiles: CC1C(=O)C(=C(O1)C)O
+  inchikey: INAXVXBDKKUCGI-UHFFFAOYSA-N
+  mw_g_mol: 128.13
   density_25c_g_ml:
-  logp:
-  functional_groups: []
-  chirality:
+  logp: 0.95
+  functional_groups:
+  - ketone
+  - enol
+  chirality: racemic
   vp_25c_pa:
   vp_source: null  # NIST, EPI, PubChem_exp, PubChem_pred, ingredient_intelligence, UNKNOWN
   antoine:
   dhvap_kj_mol:
   kaw_eff:
   hsp:
-  odt_air_ppb:
+  odt_air_ppb: 0.286
   odt_eth_ppm:
   stevens_n:
   or_targets: []
   trp_targets:
   hedonic_valence:
   ifra_max_pct_edp:
-  user_stock_dilution:
-  user_in_inventory: false
+  user_stock_dilution: 0.1
+  user_in_inventory: true
   supplier:
     perfumersworld_sku: 5VE09272
     perfumersworld_price_usd_per_g: 0.2
     perfumersworld_form: 10.0% in PG
     perfumersworld_snapshot_date: '2026-04-11'
     other: {}
-  families: []
-  character:
-  notes:
+  families:
+  - sweet / gourmand / balsamic
+  character: 'The Good Scents Company rw1000931: "at 1.00 % in propylene glycol. sweet cotton candy caramel strawberry sugar" (Luebke 1995); "at 0.10 %. Sweet, slightly burnt brown caramellic, cotton candy with a savory nuance" (Mosciano, P&F 21 No. 5, 1996)'
+  notes: 'Furaneol, 4-hydroxy-2,5-dimethyl-3(2H)-furanone (HDMF, strawberry furanone), CAS 3658-77-3. Kenny''s stock is Furaneol 10% in DPG (overlay STK-271, 15 Dec 2026; DPG and w/w by his rule, supplier not asserted). A crystalline solid: melting point 77-79 C (RIFM 1981, via RIFM 2020 and PubChem/HSDB), 78-81 C (TGSC), 75-82 C (Axxence SDS); moisture sensitive. Not sotolon (Caramel Furanone) and not ethyl/methyl furaneol. IFRA_STD_201 (Amendment 49) restricts it to 0.25 % in Category 4. Vapour pressure is held: the only non-EPI value, FMA 0.3 mm Hg at 20 C, is about 1000x the EPI estimates (0.000293 mm Hg at 20 C, 0.00058 mm Hg at 25 C) and implausible for a solid melting near 78 C; no measured value was found. Density not published (RIFM "Not Available", Axxence "not determined").'
   provenance:
     supplier.perfumersworld: knowledge/perfumersworld_stock.md
+    cas: 'PubChem CID 19309, https://pubchem.ncbi.nlm.nih.gov/compound/Furaneol; IFRA_STD_201, https://d3t14p1xronwr0.cloudfront.net/docs/standards/IFRA_STD_201.pdf'
+    smiles: 'PubChem CID 19309 (above)'
+    mw_g_mol: 'PubChem CID 19309 "128.13 g/mol"; RIFM 2020 (Api et al., Food Chem Toxicol, https://www.sciencedirect.com/science/article/abs/pii/S027869152030510X) "128.12"'
+    logp: 'PubChem CID 19309, HSDB section: "log Kow = 0.95 at 20 C", citing Chen & Sidisky, J Chromatogr A 2011 (PMID 21855074), method not stated in the excerpt; Axxence SDS 0,95. Estimates not used: RIFM 2020 "Log KOW: 0.82 (EPI Suite)", TGSC -0.076 (est).'
+    vp_25c_pa: 'HOLD. RIFM 2020 (above): "0.000293 mm Hg @ 20 C (EPI Suite v4.0), 0.3 mm Hg 20 C (FMA Database), 0.00058 mm Hg @ 25 C (EPI Suite)"; PubChem/HSDB 0.008 mm Hg at 25 C (EPI Suite 4.1); TGSC 0.032 mm Hg at 25 C (est). Sources disagree about 1000-fold and none is measured (stock thread, 15 Dec 2026).'
+    odt_air_ppb: 'Blank I., "Gas Chromatography-Olfactometry in Food Aroma Analysis" (1996), Table 11 "Odor Thresholds (ng/liter air)", GC-O with (E)-2-decenal as internal standard: Furaneol 0.5-1.5 ng/L air on FFAP (1-2 on OV-1701; partly lost on SE-54), http://www.imreblank.ch/GCO_1996_pp_293.pdf. Upper end used, as for sotolon: 1.5 ng/L x 24.45 / 128.13 = 0.286 ppb. Leffingwell (http://leffingwell.com/chirality/furaneol.htm) quotes Schieberle & Grosch 1994 "1 - 4 ppb (in air for the racemate)". Czerny 2008 (40 ug/L detection) is a water threshold and is not used.'

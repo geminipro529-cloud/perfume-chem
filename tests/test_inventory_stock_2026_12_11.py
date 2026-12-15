@@ -98,14 +98,16 @@ def test_amber_xtreme_is_used_up() -> None:
     assert [(m.status, m.stock_id) for m in amber] == [("gap", "requirement:v5:r23")]
 
 
-def test_ethyl_linalool_is_used_up() -> None:
+def test_ethyl_linalool_bottle_was_used_up() -> None:
     # Kenny, 11 Dec 2026 22:17:10 UTC (relayed to the Stock data thread): "There is no more ethyl
     # linalool". His only bottle (neat PerfumersWorld 4LL11499) is edited in place, the STK-040 way.
+    # He restocked on 15 Dec (STK-270), so the only owned Ethyl Linalool is the new record.
     record = _records()["INV-USER-20261014-STK-210"]
     assert (record["canonical_name"], record["state"], record["stock"]) == ("Ethyl Linalool", "NOT_OWNED", None)
     assert record["source_quote"] == "There is no more ethyl linalool"
     assert record["used_up_stock"]["fraction_basis"] == "neat"
-    assert not [m for m in parse_current_inventory() if m.identity_name == "Ethyl Linalool"]
+    linalool = [m for m in parse_current_inventory() if m.identity_name == "Ethyl Linalool"]
+    assert [(m.status, m.dilution) for m in linalool] == [("owned", 1.0)]
 
 
 def test_jasmine_sambac_is_used_up() -> None:
@@ -118,14 +120,15 @@ def test_jasmine_sambac_is_used_up() -> None:
     assert not [m for m in parse_current_inventory() if "sambac" in m.identity_name.lower() and m.status == "owned"]
 
 
-def test_habanolide_is_used_up() -> None:
+def test_habanolide_bottle_was_used_up() -> None:
     # Kenny, 12 Dec 2026 23:10:36 UTC (relayed to the Stock data thread): "There is no more
-    # Habanolide". His only bottle was the neat PerfumersWorld 3XA09821 on V5 row 126.
+    # Habanolide". His only bottle was the neat PerfumersWorld 3XA09821 on V5 row 126. He restocked
+    # on 15 Dec: STK-269 now carries row 126, so the row is owned again, not a gap.
     record = _records()["INV-USER-20261014-STK-263"]
     assert (record["canonical_name"], record["state"], record["stock"]) == ("Habanolide", "NOT_OWNED", None)
     assert record["source_quote"] == "There is no more Habanolide"
     habanolide = [m for m in parse_current_inventory() if m.identity_name == "Habanolide"]
-    assert [(m.status, m.stock_id) for m in habanolide] == [("gap", "requirement:v5:r126")]
+    assert [(m.status, m.source_rows) for m in habanolide] == [("owned", (126,))]
 
 
 def test_only_labdanum_is_50_percent_in_ethanol() -> None:
@@ -185,3 +188,37 @@ def test_cis_3_hexenol_10_percent_in_dpg_is_owned_beside_the_1_percent() -> None
         if m.identity_name == "cis-3-Hexenol" and m.status == "owned"
     )
     assert hexenol == [(0.01, "ethanol"), (0.1, "dpg")]
+
+
+_QUOTE_1215 = "Add to inventory: cedarwood Virginia from aroma&more, ethyl linalool, Habanolide, furaneol 10%"
+
+
+def test_habanolide_and_ethyl_linalool_restocked_neat() -> None:
+    # Kenny, 15 Dec 2026 19:56:09 UTC (project chat, relayed). Both ran out on 11-12 Dec (STK-210, STK-263).
+    records = _records()
+    assert records["INV-USER-20261014-STK-263"]["requirement_overrides"] == []
+    habanolide = records["INV-USER-20261014-STK-269"]
+    assert habanolide["source_quote"] == _QUOTE_1215
+    assert habanolide["requirement_overrides"][0]["source_row"] == 126
+    assert records["INV-USER-20261014-STK-270"]["source_quote"] == _QUOTE_1215
+    stocks = parse_current_inventory(unique=False)
+    for name in ("Habanolide", "Ethyl Linalool"):
+        owned = [(m.dilution, m.fraction_basis) for m in stocks if m.identity_name == name and m.status == "owned"]
+        assert owned == [(1.0, "neat")], name
+    assert not [m for m in stocks if m.identity_name == "Habanolide" and m.status == "gap"]
+
+
+def test_furaneol_10_percent_in_dpg_and_aroma_and_more_cedarwood_virginia() -> None:
+    records = _records()
+    furaneol = records["INV-USER-20261014-STK-271"]
+    assert furaneol["stock"]["carrier"] == "dpg"
+    assert furaneol["authority_limits"]["supplier_asserted"] is False
+    cedar = records["INV-USER-20261014-STK-272"]
+    assert cedar["supplier_product"]["botanical_name"] == "Juniperus virginiana"
+    stocks = parse_current_inventory(unique=False)
+    assert [(m.dilution, m.carrier) for m in stocks if m.identity_name == "Furaneol" and m.status == "owned"] == [
+        (0.1, "dpg")
+    ]
+    virginia = [m for m in stocks if m.identity_name == "Cedarwood Virginia" and m.status == "owned"]
+    assert [(m.dilution, m.source_rows) for m in virginia] == [(1.0, (64,))]
+    assert virginia[0].stock_id.startswith("inventory:user-20261014:")

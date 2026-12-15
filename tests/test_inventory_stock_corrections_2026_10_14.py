@@ -326,6 +326,8 @@ def test_v26_is_current_and_pinned_to_v25_and_live_inventory() -> None:
         "absolutely smell good and be liked by the masses.",
         # 2026-12-13 20:53 UTC: cis-3-Hexenol 10% in DPG (STK-268).
         "Tobacco abs, cis 3 hexenol is in 10% DPG, calone is in 1% DPG",
+        # 2026-12-15 19:56 UTC: Habanolide, Ethyl Linalool, Furaneol 10%, Cedarwood Virginia (STK-269..272).
+        "Add to inventory: cedarwood Virginia from aroma&more, ethyl linalool, Habanolide, furaneol 10%",
     ]
     superseded = [
         "INV-USER-20260830-010",
@@ -421,7 +423,7 @@ def test_v26_is_current_and_pinned_to_v25_and_live_inventory() -> None:
         NEAT_NEROLI_NOT_OWNED,
         *ADDED_20261015,
         *ADDED_20261015_PM,
-        *(f"INV-USER-20261014-STK-{n:03d}" for n in range(35, 269)),
+        *(f"INV-USER-20261014-STK-{n:03d}" for n in range(35, 273)),
     ]
     retired = {r["record_id"] for r in overlay["retired_records"]}
     assert set(superseded) <= retired

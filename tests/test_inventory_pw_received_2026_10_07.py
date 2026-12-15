@@ -33,10 +33,10 @@ def test_received_order_totals_and_all_stock_forms_are_visible() -> None:
     # The neat Allyl Amyl Glycolate is not owned since 2026-11-27 (STK-157): his only AAG is 10% in DPG.
     # Ambrofix Crystals and neat Allyl Amyl Glycolate ran out (STK-232, STK-157) and came back as new
     # PerfumersWorld bottles on 11 Dec 2026 (STK-256, STK-259), so their identities are visible again.
-    # Habanolide was used up on 2026-12-12 (STK-263).
+    # Habanolide was used up on 2026-12-12 (STK-263) and restocked on 2026-12-15 (STK-269), so it is
+    # visible again.
     used_up = {
         normalize_name("Orris Concrete Orris Butter"),
-        normalize_name("Habanolide"),
     }
     for row in receipt["records"]:
         visible = any(
