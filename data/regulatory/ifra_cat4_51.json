@@ -1708,6 +1708,23 @@
         "The natural contribution of cis-and trans-Asarone is determined by the sum of the natural contributions of each of its isomers.",
         "Added 2026-10-25 for the asarone PerfumersWorld's Carrot Seed certificate (7IS00086) prints; quoted from the standard PDF, which PerfumersWorld's own 3.55 % Category 4 figure for that oil matches (0.01 / 0.2818 %)."
       ]
+    },
+    "IFRA_STD_201": {
+      "name": "4-Hydroxy-2,5-dimethyl-3(2H)-furanone",
+      "cas": [
+        "3658-77-3"
+      ],
+      "kind": "restriction",
+      "amendment": "2020 (Amendment 49)",
+      "cat4_limit_pct": 0.25,
+      "cat4_quote": "Category 4 0.25 %",
+      "url": "https://d3t14p1xronwr0.cloudfront.net/docs/standards/IFRA_STD_201.pdf",
+      "notes": [
+        "Synonyms include Strawberry furanone, Furaneol (Commercial name), Neofuraneol (Commercial name) and Pineapple compound (Commercial name).",
+        "Implementation: for new creation February 10, 2021; for existing creation February 10, 2022.",
+        "CONTRIBUTIONS FROM OTHER SOURCES: NONE TO CONSIDER BEYOND TRACES",
+        "Read from the standard's PDF by the stock thread, 15 Dec 2026."
+      ]
     }
   },
   "materials": {
@@ -5272,6 +5289,22 @@
       ],
       "source_url": "https://ifrafragrance.org/standards-library",
       "verified_on": "2026-12-13"
+    },
+    "Furaneol": {
+      "status": "restricted",
+      "standard": "IFRA_STD_201",
+      "aliases": [
+        "Furaneol 10%",
+        "Furaneol 10% in DPG",
+        "Strawberry Furanone",
+        "4-Hydroxy-2,5-dimethyl-3(2H)-furanone"
+      ],
+      "note": "Furaneol is named in IFRA_STD_201 4-Hydroxy-2,5-dimethyl-3(2H)-furanone (CAS 3658-77-3): RESTRICTION, Amendment 49 (2020), Category 4 0.25 %. Kenny's stock is 10% in DPG (STK-271), so the bottle can be at most 2.5 % of a Category 4 product if the 10% is w/w. The limit applies to the furaneol content. Not the same compound as sotolon (Caramel Furanone) or ethyl/methyl furaneol (IFRA_STD_226).",
+      "source_url": "https://d3t14p1xronwr0.cloudfront.net/docs/standards/IFRA_STD_201.pdf",
+      "cas": [
+        "3658-77-3"
+      ],
+      "verified_on": "2026-12-15"
     }
   },
   "group_rules": [

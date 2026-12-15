@@ -48,6 +48,10 @@ HOLDS: dict[str, tuple[tuple[str, ...], str]] = {
                  "assessment (FCT 2019), IFRA_STD_032, TGSC rw1020401 and the web (2026-12-10)"),
     # New stock 2026-12-13 (STK-265): the 2025 odour-threshold review (PMC13420774, Table 1, No. 184)
     # lists alpha-terpineol in water only (330, 350, 500 ug/L); a water value is not an air threshold.
+    # New stock 2026-12-15 (STK-271, Furaneol 10% in DPG): MW, log Kow and a GC-O air threshold are sourced;
+    # the vapour pressure is held because RIFM 2020's FMA value and the EPI estimates differ about 1000-fold.
+    "Furaneol": (("vp",), "no measured vapour pressure; RIFM 2020 prints FMA 0.3 mm Hg and EPI 0.000293 mm Hg "
+                 "at 20 C, about 1000x apart, for a solid melting near 78 C (2026-12-15)"),
     "Alpha Terpineol": (("odt",), "no published human detection threshold in air found; the 2025 "
                         "odour-threshold review (PMC13420774, Table 1) gives water values only (2026-12-13)"),
     # (Peach Ketone and Pear Valerate left this list on 2026-10-28, group 7.)

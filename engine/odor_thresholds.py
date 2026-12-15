@@ -6275,6 +6275,38 @@ _refresh_normalized_odt_index()
 SOURCED_ODT_BATCH_2026_12_11 = True
 
 
+# Stock thread (15 Dec 2026): new stock STK-271 (Furaneol 10% in DPG). Source opened by the stock thread's
+# research agent; GC-O in air, upper end of the FFAP range, as for sotolon above.
+_SOURCED_ODT_2026_12_15 = {
+    "furaneol": (0.286, "PEER_SINGLE", [
+        "Blank I. (1996) 'Gas Chromatography-Olfactometry in Food Aroma Analysis', Table 11 'Odor Thresholds "
+        "(ng/liter air)': Furaneol 0.5-1.5 ng/L air (FFAP), 1-2 (OV-1701), GC-O with (E)-2-decenal as internal "
+        "standard, http://www.imreblank.ch/GCO_1996_pp_293.pdf. 1.5 ng/L x 24.45 / 128.13 = 0.286 ppb.",
+        "Leffingwell quotes Schieberle & Grosch 1994 '1 - 4 ppb (in air for the racemate)', "
+        "http://leffingwell.com/chirality/furaneol.htm. Water thresholds (Czerny 2008: 40 ug/L) are not air "
+        "and are not used.",
+    ]),
+}
+_refresh_normalized_odt_index()
+for _name, (_odt_air, _vfy, _sources) in _SOURCED_ODT_2026_12_15.items():
+    _key = lookup_odt_raw_name(_name) or _name
+    _entry = dict(ODT_DATA.get(_key) or {"odt_eth": None})
+    _entry["odt_air"] = _odt_air
+    for _field in ("vfy", "sources", "note"):
+        _entry.pop(_field, None)
+    ODT_DATA[_key] = _entry
+    _meta = {
+        "vfy": _vfy,
+        "sources": list(_sources),
+        "note": "Sourced threshold 2026-12-15 (stock thread, new stock of 15 Dec).",
+    }
+    if ODT_VERIFICATION.get(_key):
+        _meta["superseded"] = dict(ODT_VERIFICATION[_key])
+    ODT_VERIFICATION[_key] = _meta
+_refresh_normalized_odt_index()
+SOURCED_ODT_BATCH_2026_12_15 = True
+
+
 # (auditor CRITICAL C1: without this, batch ODT_DATA entries are unreachable via runtime lookup)
 MATERIAL_INTAKE_REMEDIATION_2026_08_07 = True
 _refresh_normalized_odt_index()

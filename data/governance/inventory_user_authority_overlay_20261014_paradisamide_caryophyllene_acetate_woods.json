@@ -712,6 +712,11 @@
         "message_timestamp_utc": "2026-12-13T20:53:30Z",
         "text": "Tobacco abs, cis 3 hexenol is in 10% DPG, calone is in 1% DPG",
         "context": "Kenny's own words in the Born in Roma thread, relayed to the Stock data thread. STK-268 records cis-3-Hexenol 10% w/w in DPG; Tobacco Absolute 10% in DPG and Calone 1% in DPG were already owned."
+      },
+      {
+        "message_timestamp_utc": "2026-12-15T19:56:09Z",
+        "text": "Add to inventory: cedarwood Virginia from aroma&more, ethyl linalool, Habanolide, furaneol 10%",
+        "context": "Kenny's own words in the project chat, relayed to the Stock data thread. STK-269 Habanolide (neat restock, takes V5 row 126 back), STK-270 Ethyl Linalool (neat restock), STK-271 Furaneol 10% w/w in DPG (new), STK-272 Cedarwood Virginia from Aroma & More (new bottle, replaces V5 row 64)."
       }
     ],
     "defaults_applied": "New dilutions are in DPG unless Kenny says otherwise; a strength with no recorded basis is w/w. Paradisamide (14 Oct) uses that default. On 15 Oct 19:27 UTC Kenny chose 'Load the rule' on the card 'Load your \"w/w in DPG\" rule for the 72 dilutions with nothing recorded?' (thread 'Update logs. Chimie Femme'), so the INV-USER-20261014-STK-0NN records that cite USER_WW_DPG_RULE_20261015 are w/w, in DPG or in the solvent his inventory line names. Every other record states where its strength and carrier came from."
@@ -812,7 +817,8 @@
     "alpha_terpineol_owned_20261213": true,
     "adoxal_10pct_used_up_20261213": true,
     "nympheal_methyl_pamplemousse_used_up_20261213": true,
-    "cis3_hexenol_10pct_dpg_owned_20261213": true
+    "cis3_hexenol_10pct_dpg_owned_20261213": true,
+    "restock_cedarwood_virginia_ethyl_linalool_habanolide_furaneol_20261215": true
   },
   "superseded_record_ids": [
     "INV-USER-20260830-010",
@@ -13421,15 +13427,7 @@
           "source_row": 126
         }
       ],
-      "requirement_overrides": [
-        {
-          "source_row": 126,
-          "disposition": "GAP",
-          "status": "NOT OWNED - USED UP (2026-12-12)",
-          "actual_stock_text": "User 12 Dec 2026: there is no more Habanolide; none owned",
-          "can_prepare": ""
-        }
-      ],
+      "requirement_overrides": [],
       "effective_date": "2026-12-12",
       "source_kind": "DIRECT_USER_CURRENT_STOCK_REMOVAL",
       "source_quote": "There is no more Habanolide",
@@ -13441,7 +13439,7 @@
         "safety_asserted": false,
         "release_authorized": false
       },
-      "note": "Kenny, 12 Dec 2026 23:10:36 UTC (another project thread, relayed to the Stock data thread): 'There is no more Habanolide'. His only Habanolide was the neat PerfumersWorld 3XA09821 bottle (10 g, order 261004-055451ce1, received 7 Oct; V5 row 126, inventory.txt L255), which this record retires. Historical formulas are unchanged. inventory.txt is not edited."
+      "note": "Kenny, 12 Dec 2026 23:10:36 UTC (another project thread, relayed to the Stock data thread): 'There is no more Habanolide'. His only Habanolide was the neat PerfumersWorld 3XA09821 bottle (10 g, order 261004-055451ce1, received 7 Oct; V5 row 126, inventory.txt L255), which this record retires. Historical formulas are unchanged. inventory.txt is not edited. On 15 Dec 2026 Kenny restocked Habanolide (STK-269), which now carries V5 row 126."
     },
     {
       "record_id": "INV-USER-20261014-STK-264",
@@ -13646,6 +13644,205 @@
         "release_authorized": false
       },
       "note": "Kenny, 13 Dec 2026 20:53:30 UTC (Born in Roma thread, relayed to the Stock data thread): 'Tobacco abs, cis 3 hexenol is in 10% DPG, calone is in 1% DPG'. Strength and carrier are his; the basis is w/w by his 15 Oct rule. The neat bottle he diluted is most likely the cis-3-Hexenol he ticked as bought on the 8 Dec buy-list page (MySkinRecipes 2614, per the other thread's reading of the ticks); no order mail was read, so no supplier or lot is asserted. His cis-3-Hexenol 1% in ethanol (STK-044) is a separate stock and stays owned. Tobacco Absolute 10% in DPG (V5 row 229) and Calone 1% in DPG were already recorded, so they need no new record. inventory.txt is not edited."
+    },
+    {
+      "record_id": "INV-USER-20261014-STK-269",
+      "canonical_name": "Habanolide",
+      "aliases": [
+        "Habanolide neat"
+      ],
+      "state": "OWNED",
+      "category": "musk",
+      "stock": {
+        "physical_form": "liquid",
+        "fraction": 1.0,
+        "fraction_basis": "neat",
+        "carrier": "",
+        "fraction_authority": "USER_STATED_NAME_NO_STRENGTH_NEAT_AS_SUPPLIED",
+        "execution_basis": "USER_STOCK_20261215_HABANOLIDE_RESTOCK_NEAT",
+        "execution_ready": true,
+        "execution_scope": "RAW_STOCK_VOLUME_TRANSFER_ONLY"
+      },
+      "supersedes_parent_stocks": [
+        {
+          "source_row": 126
+        }
+      ],
+      "requirement_overrides": [
+        {
+          "source_row": 126,
+          "disposition": "OWNED",
+          "status": "HAVE - NEAT (USER RESTOCK 2026-12-15); NEW BOTTLE",
+          "actual_stock_text": "Habanolide, neat as supplied (new bottle, supplier not recorded)",
+          "can_prepare": ""
+        }
+      ],
+      "effective_date": "2026-12-15",
+      "source_kind": "DIRECT_USER_STOCK_ADDITION",
+      "source_quote": "Add to inventory: cedarwood Virginia from aroma&more, ethyl linalool, Habanolide, furaneol 10%",
+      "source_message_timestamp_utc": "2026-12-15T19:56:09Z",
+      "authority_limits": {
+        "availability_confirmed": true,
+        "purity_assay_asserted": false,
+        "user_lot_asserted": false,
+        "density_asserted": false,
+        "remaining_quantity_asserted": false,
+        "formula_rebase_authorized": false,
+        "compounding_authorized": false,
+        "safety_asserted": false,
+        "release_authorized": false,
+        "supplier_asserted": false,
+        "fraction_from_user_message": false,
+        "neat_from_previous_stock_form": true
+      },
+      "note": "Kenny, 15 Dec 2026 19:56:09 UTC (project chat, relayed to the Stock data thread): 'Add to inventory: cedarwood Virginia from aroma&more, ethyl linalool, Habanolide, furaneol 10%'. A restock: his neat PerfumersWorld 3XA09821 bottle ran out on 12 Dec (STK-263). He gave no strength, so the new bottle is recorded neat as supplied, the form he always had; Habanolide (CAS 111879-80-2) is a liquid at room temperature. No order mail was found in his k3nnyw Gmail, so supplier and lot are not recorded. This record takes V5 row 126 back from STK-263. inventory.txt is not edited."
+    },
+    {
+      "record_id": "INV-USER-20261014-STK-270",
+      "canonical_name": "Ethyl Linalool",
+      "aliases": [
+        "Ethyl Linalool neat"
+      ],
+      "state": "OWNED",
+      "category": "floral",
+      "stock": {
+        "physical_form": "liquid",
+        "fraction": 1.0,
+        "fraction_basis": "neat",
+        "carrier": "",
+        "fraction_authority": "USER_STATED_NAME_NO_STRENGTH_NEAT_AS_SUPPLIED",
+        "execution_basis": "USER_STOCK_20261215_ETHYL_LINALOOL_RESTOCK_NEAT",
+        "execution_ready": true,
+        "execution_scope": "RAW_STOCK_VOLUME_TRANSFER_ONLY"
+      },
+      "supersedes_parent_stocks": [],
+      "requirement_overrides": [],
+      "effective_date": "2026-12-15",
+      "source_kind": "DIRECT_USER_STOCK_ADDITION",
+      "source_quote": "Add to inventory: cedarwood Virginia from aroma&more, ethyl linalool, Habanolide, furaneol 10%",
+      "source_message_timestamp_utc": "2026-12-15T19:56:09Z",
+      "authority_limits": {
+        "availability_confirmed": true,
+        "purity_assay_asserted": false,
+        "user_lot_asserted": false,
+        "density_asserted": false,
+        "remaining_quantity_asserted": false,
+        "formula_rebase_authorized": false,
+        "compounding_authorized": false,
+        "safety_asserted": false,
+        "release_authorized": false,
+        "supplier_asserted": false,
+        "fraction_from_user_message": false,
+        "neat_from_previous_stock_form": true
+      },
+      "note": "Kenny, 15 Dec 2026 19:56:09 UTC (project chat, relayed to the Stock data thread): 'Add to inventory: cedarwood Virginia from aroma&more, ethyl linalool, Habanolide, furaneol 10%'. A restock: his neat PerfumersWorld 4LL11499 bottle ran out on 11 Dec (STK-210, kept as history). He gave no strength, so the new bottle is recorded neat as supplied, the form he always had; Ethyl Linalool (CAS 10339-55-6) is a liquid. No order mail was found in his k3nnyw Gmail, so supplier and lot are not recorded. inventory.txt is not edited."
+    },
+    {
+      "record_id": "INV-USER-20261014-STK-271",
+      "canonical_name": "Furaneol 10% in DPG",
+      "aliases": [
+        "Furaneol 10%",
+        "Furaneol 10% DPG",
+        "Strawberry Furanone 10% in DPG"
+      ],
+      "state": "OWNED",
+      "category": "sweet / fruity",
+      "stock": {
+        "physical_form": "solution",
+        "fraction": 0.1,
+        "fraction_basis": "mass_fraction",
+        "carrier": "dpg",
+        "fraction_authority": "EXPLICIT_USER_STRENGTH_CARRIER_AND_BASIS_USER_WW_DPG_RULE_20261015",
+        "execution_basis": "USER_STOCK_20261215_FURANEOL_10PCT",
+        "execution_ready": true,
+        "execution_scope": "RAW_STOCK_VOLUME_TRANSFER_ONLY"
+      },
+      "supersedes_parent_stocks": [],
+      "requirement_overrides": [],
+      "effective_date": "2026-12-15",
+      "source_kind": "DIRECT_USER_STOCK_ADDITION",
+      "source_quote": "Add to inventory: cedarwood Virginia from aroma&more, ethyl linalool, Habanolide, furaneol 10%",
+      "source_message_timestamp_utc": "2026-12-15T19:56:09Z",
+      "authority_limits": {
+        "availability_confirmed": true,
+        "purity_assay_asserted": false,
+        "user_lot_asserted": false,
+        "density_asserted": false,
+        "remaining_quantity_asserted": false,
+        "formula_rebase_authorized": false,
+        "compounding_authorized": false,
+        "safety_asserted": false,
+        "release_authorized": false,
+        "supplier_asserted": false,
+        "fraction_from_user_message": true,
+        "carrier_from_user_ww_dpg_rule_20261015": true,
+        "basis_from_user_ww_rule_20261015": true,
+        "carrier_from_user_message": false
+      },
+      "note": "Kenny, 15 Dec 2026 19:56:09 UTC (project chat, relayed to the Stock data thread): 'Add to inventory: cedarwood Virginia from aroma&more, ethyl linalool, Habanolide, furaneol 10%'. New to his inventory (no V5 row). The strength is his; he named no solvent, so it is DPG, w/w, by his 15 Oct rule. That matches the 8 Dec buy list's pick, Simple Scents DIY 33636-32942 'Furaneol 10% in DPG' (15 mL), but no order mail was read, so the supplier is not asserted. PerfumersWorld's 5VE09272 is 10% in PG instead; if his bottle is that one, the carrier changes. Furaneol is 4-hydroxy-2,5-dimethyl-3(2H)-furanone, CAS 3658-77-3: IFRA_STD_201 (Amendment 49) restricts it to 0.25 % in Category 4, so a 10% stock is at most 2.5 % of the finished product. inventory.txt is not edited."
+    },
+    {
+      "record_id": "INV-USER-20261014-STK-272",
+      "canonical_name": "Cedarwood Virginia",
+      "aliases": [
+        "Cedarwood Virginia EO",
+        "Cedarwood Virginia (Rectified), USA",
+        "Cedarwood oil Virginia"
+      ],
+      "state": "OWNED",
+      "category": "woods_amber",
+      "stock": {
+        "physical_form": "liquid",
+        "fraction": 1.0,
+        "fraction_basis": "neat",
+        "carrier": "",
+        "fraction_authority": "SUPPLIER_LISTING_AS_SUPPLIED_USER_STOCK_INSTRUCTION",
+        "execution_basis": "USER_STOCK_20261215_AROMA_AND_MORE_CEDARWOOD_VIRGINIA",
+        "execution_ready": true,
+        "execution_scope": "RAW_STOCK_VOLUME_TRANSFER_ONLY"
+      },
+      "supplier_product": {
+        "supplier": "Aroma & More (Thailand)",
+        "product_name": "Cedarwood Virginia (Rectified), USA",
+        "url": "https://aromaandmore.com/en/essential-oil-100-pure/27-cedarwood-virginian-essential-oil-usa.html",
+        "botanical_name": "Juniperus virginiana",
+        "cas_on_listing": "85085-41-2",
+        "origin": "U.S.A.",
+        "extraction": "Steam distilled, wood",
+        "packs_listed": [
+          "10 ml 249 THB",
+          "30 ml 689 THB",
+          "100 ml 1,989 THB"
+        ],
+        "pack": "not recorded"
+      },
+      "supersedes_parent_stocks": [
+        {
+          "source_row": 64,
+          "fraction": 1.0
+        }
+      ],
+      "requirement_overrides": [],
+      "effective_date": "2026-12-15",
+      "source_kind": "DIRECT_USER_STOCK_ADDITION",
+      "source_quote": "Add to inventory: cedarwood Virginia from aroma&more, ethyl linalool, Habanolide, furaneol 10%",
+      "source_message_timestamp_utc": "2026-12-15T19:56:09Z",
+      "authority_limits": {
+        "availability_confirmed": true,
+        "purity_assay_asserted": false,
+        "user_lot_asserted": false,
+        "density_asserted": false,
+        "remaining_quantity_asserted": false,
+        "formula_rebase_authorized": false,
+        "compounding_authorized": false,
+        "safety_asserted": false,
+        "release_authorized": false,
+        "supplier_from_user_message": true,
+        "fraction_from_supplier_listing": true,
+        "supplier_asserted": true,
+        "lot_from_supplier_coa": false
+      },
+      "note": "Kenny, 15 Dec 2026 19:56:09 UTC (project chat, relayed to the Stock data thread): 'Add to inventory: cedarwood Virginia from aroma&more, ethyl linalool, Habanolide, furaneol 10%'. Supplier is his. Aroma & More lists it as 'Cedarwood Virginia (Rectified), USA', '100% Pure & Natural Essential Oil': Juniperus virginiana, CAS 85085-41-2, U.S.A., steam distilled from the wood, 'Woody, Earthy with a subtle smoky note' (product page read 15 Dec 2026). Neat as supplied. Pack size and lot not recorded. Like the new Grapefruit FCF bottle (STK-248), this new bottle replaces the V5 row 64 Cedarwood Virginia stock; whether the older bottle is also still on his shelf was not stated, and both are neat Virginia cedarwood. Separate from his Texas (STK-113), Himalayan, Chinese and Atlas cedarwood. inventory.txt is not edited."
     }
   ]
 }

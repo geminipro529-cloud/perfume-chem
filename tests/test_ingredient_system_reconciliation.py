@@ -201,7 +201,9 @@ def test_runtime_odt_numeric_map_is_unchanged():
     # Ahmed et al. PNAS 2018); without it the digest is 88c72690….
     # 2026-12-11 (new stock, SOURCED_ODT_BATCH_2026_12_11): sotolon 0.00382 (Blank & Schieberle 1993),
     # allyl caproate 24.8 and globanone 103.4 (Symrise data sheets); without them the digest is cdce27c1….
-    assert digest == "16fcf200aac307c13a1666c62bca38fe93774591efbed62ce68c8c9260dbc5e9"
+    # 2026-12-15 (new Furaneol 10% stock, SOURCED_ODT_BATCH_2026_12_15): furaneol 0.286 (Blank 1996 GC-O
+    # in air); without it the digest is 16fcf200….
+    assert digest == "0fa487fd7a9bc6281515403ab13a1f14296070e90b88b0ac801925cc96636a7a"
     # The receipt adds explicit unknowns; none is a measured threshold.
     assert all(row["odt_air"] is None and row["odt_eth"] is None
                for row in _INVENTORY_ODT_UNAVAILABLE_20261007.values())
